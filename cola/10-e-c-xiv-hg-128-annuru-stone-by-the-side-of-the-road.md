@@ -1,0 +1,17 @@
++++
+title = "10 (E.C. Xiv Hg. 128), Aṇṇūru: Stone by the side of the road leading to Doḍḍayyanahuṇḍi-māḷa"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.cola.10-e-c-xiv-hg-128-annuru-stone-by-the-side-of-the-road`](https://indike.org/pramana/inp.epigraphy.deccan.cola.10-e-c-xiv-hg-128-annuru-stone-by-the-side-of-the-road) · **Language:** `ta` · **Date:** 1115
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+१ स्व श्री कुलो २ त्तुङ्गशोऴ याण्डु नाऱ्पत्ता ३ ऱावदु वल्लुयाचारि जीयनु[म]लैना[ट्टु] ४ . ण्णिय[न्]नान्[पडै]क्कलरिगन् . ५ . . रि गामुण्णनु यारियगामुण्णनु [इव] ६ . तुऱुपरियिल् आयिर मरु ऎऱि[न्द] . त्तवर् . [गा] ७ मुण्णन् मगन् शोऴगामुण्णनिऱिशिद कल् त्रन्स्लितॆरतिऒन् १ स्व श्री कुलो २ त्तुङ्गशोऴ याण्डु नाड़्पत्ता ३ ड़ावदु वल्लुयाछारि जीयनु [म]लै-नाट्[टु] ४ . ण्णिय[ऩ्] नान [पड]क्[क]लरिगन् . ५ . . रिगामुण्डनु यारियगामुण्डनु [इव] ६ तुड़ुपरियिल् आयिर मरु ऎड़ि[न्द] . त्तवर् . [गा] ७ [मु]ण्डन् मगन् शोऴ-गामुण्डन्-इड़िशिद कल्
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+1 ಸ್ವ ಶ್ರೀ ಕುಲೋ 2 ತ್ತುಙ್ಗಶೋೞ ಯಾಣ್ಡು ನಾಱ್ಪತ್ತಾ 3 ಱಾವದು ವಲ್ಲುಯಾಚಾರಿ ಜೀಯನು[ಮ]ಲೈನಾ[ಟ್ಟು] 4 . ಣ್ಣಿಯ[ನ್]ನಾನ್[ಪಡೈ]ಕ್ಕಲರಿಗನ್ . 5 . . ರಿ ಗಾಮುಣ್ಣನು ಯಾರಿಯಗಾಮುಣ್ಣನು [ಇವ] 6 . ತುಱುಪರಿಯಿಲ್ ಆಯಿರ ಮರು ಎಱಿ[ನ್ದ] . ತ್ತವರ್ . [ಗಾ] 7 ಮುಣ್ಣನ್ ಮಗನ್ ಶೋೞಗಾಮುಣ್ಣನಿಱಿಶಿದ ಕಲ್ TRANSLITERATION 1 sva śrī Kulō 2 ttuṅgaśōḻa yāṇḍu nāṛpattā 3 ṛāvadu Valluyāchāri jīyanu [Ma]lai-nāṭ[ṭu] 4 . ṇṇiya[ṉ] nāna [paḍa]k[ka]larigan . 5 . . rigāmuṇḍanu yāriyagāmuṇḍanu [iva] 6 tuṛupariyil āyira maru eṛi[nda] . ttavar . [gā] 7 [mu]ṇḍan magan Śōḻa-gāmuṇḍan-iṛiśida kal
+</details>

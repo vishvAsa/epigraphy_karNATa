@@ -1,0 +1,17 @@
++++
+title = "Honnatti temple construction inscription (No. 302)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.dharwar.honnatti-temple-construction-inscription-no-302`](https://indike.org/pramana/inp.epigraphy.deccan.dharwar.honnatti-temple-construction-inscription-no-302) · **Language:** `kn` · **Date:** 1187
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ © नमस्तुंगशिरस्तुंगचंद्रचामर- ⟨२⟩ शंभवे त्रैलोक्यनगरारु(रं)भमूलस्तं- ⟨३⟩ बय संभवे || श्वस्ति समस्तप्रसस्तिसहितं श्री- ⟨४⟩ मम्माह प्रधानं सर्व्वाधिकारि बीचि[सॆ*]टिय- १ ⟨५⟩ र हेळिकॆयिं सर्व्वप्रधान ति[प्प*]रसरु हॊनवति- ⟨६⟩ य चामेश्वरदेवर समीपदलु राजेश्वरदे- ⟨७⟩ वर प्रतिष्टॆय माडिदनु देवरिगॆ स्तळव्रिति बे- ⟨८⟩ कॆंदु नाडिगॆ संतान[हॊ]नवति गौडंदु काव (?) ⟨९⟩ णिकॆ उडुगऱॆ कॊटु कळिहिदरु बीचिसॆटिय- ⟨१०⟩ रु || स्वस्ति समस्तप्रसस्तिसहितं श्रीमनुमा- १ ⟨११⟩ हमंडळेश्वरं चंद्रगुप्तान्वय गुत- ⟨१२⟩ कुलकमळमा[र्*]त्थंड कदनप्रचंड हनिबर ⟨१३⟩ गंड मं भैरव सरणगतवज्रपंजर श्रीप- २ ⟨१४⟩ रुशलिंग गळगनाथदेवर दिब्यश्रीपादप- ⟨१५⟩ दुमाराधकरुमप [जो]यिदेवरसरु ⟨१६⟩ [प्लॆ]वंगसौ[व*]त्सरद कार्त्थिक सुध पवुर्ण्न- ⟨१७⟩ मि सोमवार वितिपातदलु राजे- ⟨१८⟩ स्वरदेवर आचार्य्य विरूपाक्षदेव त्रिळोच- ⟨१९⟩ नदेवर कालं तॊळदु धारापूर्व्वकं म- ३ ⟨२०⟩ डि कॊटरु हॊनवतिय मूडण तॆंक- ⟨२१⟩ ण कीर्त्तिनारणदेवर कॆयिं मूडलु ⟨२२⟩ बडगण सीमॆ कंमाऱकॆयिं तॆंकल्- ⟨२३⟩ मूडलु सिंदनहळिय हॊलवेरॆयिं ⟨२४⟩ तॆंक बागुदॊणॆयिं बडगलु कॊट ⟨२५⟩ हिरिय जोयिदेव बीचिसॆटि तिपरसरु ⟨२६⟩ हॊनवतिय भास्करदेव बेळिसॆटि सावि- ⟨२७⟩ सॆटि मुं[था]द समस्त प्रजॆगळु यिदु ⟨२८⟩ राजेश्वरदेवरिगॆ कॊट व्रिति गंगन म- ⟨२९⟩ तलु नाकु मनॆय गदॆयिं पडुव- ⟨३०⟩ लु गदॆ क[ं*]ब १२ बडगण हॆबागिलु ⟨३१⟩ राजबीदियिं पडुवलु १६ गाणद ⟨३२⟩ मनॆ १ मूडण नुगुतॆयललि यिप- ⟨३३⟩ तु कयि मनॆ १ देवगॊळग कलिसॆटि मुं- ⟨३४⟩ मुरिदंड मुख्यवागि कॊट संतॆ- ⟨३५⟩ य आयव कॊटरु राजेश्व[र*]देवरिगॆ हि- ⟨३६⟩ रिय जोयिदेवरसरु कॊट व्रिति ©
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ © namastuṁgaśirastuṁgacaṁdracāmara- ⟨2⟩ śaṁbhavē trailōkyanagarāru(raṁ)bhamūlastaṁ- ⟨3⟩ baya saṁbhavē || śvasti samastaprasastisahitaṁ śrī- ⟨4⟩ mammāha pradhānaṁ sarvvādhikāri bīci[se*]ṭiya- 1 ⟨5⟩ ra hēḷikeyiṁ sarvvapradhāna ti[ppa*]rasaru honavati- ⟨6⟩ ya cāmēśvaradēvara samīpadalu rājēśvaradē- ⟨7⟩ vara pratiṣṭeya māḍidanu dēvarige staḷavriti bē- ⟨8⟩ keṁdu nāḍige saṁtāna[ho]navati gauḍaṁdu kāva (?) ⟨9⟩ ṇike Uḍugaṟe koṭu kaḷihidaru bīciseṭiya- ⟨10⟩ ru || svasti samastaprasastisahitaṁ śrīmanumā- 1 ⟨11⟩ hamaṁḍaḷēśvaraṁ caṁdraguptānvaya guta- ⟨12⟩ kulakamaḷamā[r*]tthaṁḍa kadanapracaṁḍa hanibara ⟨13⟩ gaṁḍa maṁ bhairava saraṇagatavajrapaṁjara śrīpa- 2 ⟨14⟩ ruśaliṁga gaḷaganāthadēvara dibyaśrīpādapa- ⟨15⟩ dumārādhakarumapa [jō]yidēvarasaru ⟨16⟩ [ple]vaṁgasau[va*]tsarada kārtthika sudha pavurṇna- ⟨17⟩ mi sōmavāra vitipātadalu rājē- ⟨18⟩ svaradēvara Ācāryya virūpākṣadēva triḷōca- ⟨19⟩ nadēvara kālaṁ toḷadu dhārāpūrvvakaṁ ma- 3 ⟨20⟩ ḍi koṭaru honavatiya mūḍaṇa teṁka- ⟨21⟩ ṇa kīrttināraṇadēvara keyiṁ mūḍalu ⟨22⟩ baḍagaṇa sīme kaṁmāṟakeyiṁ teṁkal- ⟨23⟩ mūḍalu siṁdanahaḷiya holavēreyiṁ ⟨24⟩ teṁka bāgudoṇeyiṁ baḍagalu koṭa ⟨25⟩ hiriya jōyidēva bīciseṭi tiparasaru ⟨26⟩ honavatiya bhāskaradēva bēḷiseṭi sāvi- ⟨27⟩ seṭi muṁ[thā]da samasta prajegaḷu yidu ⟨28⟩ rājēśvaradēvarige koṭa vriti gaṁgana ma- ⟨29⟩ talu nāku maneya gadeyiṁ paḍuva- ⟨30⟩ lu gade ka[ṁ*]ba 12 baḍagaṇa hebāgilu ⟨31⟩ rājabīdiyiṁ paḍuvalu 16 gāṇada ⟨32⟩ mane 1 mūḍaṇa nuguteyalali yipa- ⟨33⟩ tu kayi mane 1 dēvagoḷaga kaliseṭi muṁ- ⟨34⟩ muridaṁḍa mukhyavāgi koṭa saṁte- ⟨35⟩ ya Āyava koṭaru rājēśva[ra*]dēvarige hi- ⟨36⟩ riya jōyidēvarasaru koṭa vriti ©
+</details>

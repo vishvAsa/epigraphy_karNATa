@@ -1,0 +1,17 @@
++++
+title = "Mallēśvara grant inscription (No. 22)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.eastern-calukya.mallesvara-grant-inscription-no-22`](https://indike.org/pramana/inp.epigraphy.deccan.eastern-calukya.mallesvara-grant-inscription-no-22) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ वितस्ति विन्त्रुतेनापि सर्वै न्तुलिततेजुसा पितासेषा- ⟨२⟩ ब्धितोयेन कुंभजेनाप्यगस्तिना | पूर्वंक्ड़्तजयेशान ना- ⟨३⟩ मापि तदनंत्तरं आराध्य मल्लयुद्धेन फल्गुनेन क्ड़्ता- ⟨४⟩ भिदः | । मल्लेश्वर इतिख्यात सन्निधत्ते महेश्वरः श्रीमद्विज- ⟨५⟩ यवाटाख्यपुरे क्ड़्ष्णाविभूषणे | कला श्रीमच्चकाब्देब्धि- ⟨६⟩ शशिसायकसंम्मि [ते] राजा माधववर्म्माभूद्विख्यातो ध- ⟨७⟩ रणीतले || तत स्वपुत्रेण हते तिंत्रिणि जीविनि नुते धर्म्मस- ⟨८⟩ ंरक्षणार्त्ताय स्वपुत्र मवधीत्सराट् || ततो मल्लेश्वरः ⟨९⟩ प्रीतः स्वर्न्नव्ड़्ष्टिं ववर्षच शिशुपुत्रकयोः प्राणं दत्तवा- ⟨१०⟩ ंस्तस्यकीर्तये || तत श्री पंड्डिताराध्यनाम्ना भक्तोत्तमेन च ⟨११⟩ शिवभक्ता एव नूनं देवर्षिभ्योधिका इति चीनांब रेग्निं संस्ता- ⟨१२⟩ प्य शमीकोमलशाखया बद्धे मल्लेश्वरः प्रीतः प्रत्यक्ष स्सम- ⟨१३⟩ जायत ईद्ड़िग्विधं महादेवं भक्तवत्सल मव्ययं मल्लेश्व- ⟨१४⟩ रं समाराध्य रेजिरे प्रिधिवीभुज || स्वस्ति परमवंशोद्भव भार- ⟨१५⟩ द्वाजगोत्र खट्वांगध्वज व्रिषभलांछन कांचीपुरेश्वर कडु- ⟨१६⟩ वायुपऱघोषण पल्लवकुलतिलक पादांबुजसेवित अं- ⟨१७⟩ नुवकामकुलादिनायक अनेक बंद्धुजनाश्रय पतिहि- ⟨१८⟩ ताचरण पतिमॆच्चुगंड्ड नॊडुवडि साहसार्जुन नंग्राम- ⟨१९⟩ राम समरैकभीम डक्कुनूळ्लशासनाधिवि श्री बॆजवाडमल्ले- ⟨२०⟩ श्वरदेवदिव्यश्रीपादपद्माराधक परबलसाधक विप्रजना- ⟨२१⟩ श्रय श्रीवेंगिदेशचाळुक्यनंककाऱ परमंड्डलचूऱकाऱ ⟨२२⟩ पतिदेवगुरुद्विजपादभक्तुलु नुर्वररिपुजमुंडुनु नैन ⟨२३⟩ श्रीमन्महामंड्डलेश्वर पल्लकेतभूपालुंडु निखिललोकप्र ⟨२४⟩ • • • • काड्वॆट्टिमहीपालु वंशमुन नवतरिंचि भुवनविज्ड़् ⟨२५⟩ • • • • • तप्रताप (बॆलॊw थिस् थॆ स्तॊनॆ इस् ब्रॊकॆन्)
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ vitasti vintrutēnāpi sarvai ntulitatējusā pitāsēṣā- ⟨2⟩ bdhitōyēna kuṁbhajēnāpyagastinā | pūrvaṁkṛtajayēśāna nā- ⟨3⟩ māpi tadanaṁttaraṁ Ārādhya mallayuddhēna phalgunēna kṛtā- ⟨4⟩ bhidaḥ | [|*] mallēśvara Itikhyāta sannidhattē mahēśvaraḥ śrīmadvija- ⟨5⟩ yavāṭākhyapurē kṛṣṇāvibhūṣaṇē | kalā śrīmaccakābdēbdhi- ⟨6⟩ śaśisāyakasaṁmmi [tē] rājā mādhavavarmmābhūdvikhyātō dha- ⟨7⟩ raṇītalē || tata svaputrēṇa hatē tiṁtriṇi jīvini nutē dharmmasa- ⟨8⟩ ṁrakṣaṇārttāya svaputra mavadhītsarāṭ || tatō mallēśvaraḥ ⟨9⟩ prītaḥ svarnnavṛṣṭiṁ vavarṣaca śiśuputrakayōḥ prāṇaṁ dattavā- ⟨10⟩ ṁstasyakīrtayē || tata śrī paṁḍḍitārādhyanāmnā bhaktōttamēna ca ⟨11⟩ śivabhaktā Ēva nūnaṁ dēvarṣibhyōdhikā Iti cīnāṁba rēgniṁ saṁstā- ⟨12⟩ pya śamīkōmalaśākhayā baddhē mallēśvaraḥ prītaḥ pratyakṣa ssama- ⟨13⟩ jāyata Īdṛigvidhaṁ mahādēvaṁ bhaktavatsala mavyayaṁ mallēśva- ⟨14⟩ raṁ samārādhya rējirē pridhivībhuja || svasti paramavaṁśōdbhava bhāra- ⟨15⟩ dvājagōtra khaṭvāṁgadhvaja vriṣabhalāṁchana kāṁcīpurēśvara kaḍu- ⟨16⟩ vāyupaṟaghōṣaṇa pallavakulatilaka pādāṁbujasēvita Aṁ- ⟨17⟩ nuvakāmakulādināyaka Anēka baṁddhujanāśraya patihi- ⟨18⟩ tācaraṇa patimeccugaṁḍḍa noḍuvaḍi sāhasārjuna naṁgrāma- ⟨19⟩ rāma samaraikabhīma ḍakkunūḷlaśāsanādhivi śrī bejavāḍamallē- ⟨20⟩ śvaradēvadivyaśrīpādapadmārādhaka parabalasādhaka viprajanā- ⟨21⟩ śraya śrīvēṁgidēśacāḷukyanaṁkakāṟa paramaṁḍḍalacūṟakāṟa ⟨22⟩ patidēvagurudvijapādabhaktulu nurvararipujamuṁḍunu naina ⟨23⟩ śrīmanmahāmaṁḍḍalēśvara pallakētabhūpāluṁḍu nikhilalōkapra ⟨24⟩ • • • • kāḍveṭṭimahīpālu vaṁśamuna navatariṁci bhuvanavijṛ ⟨25⟩ • • • • • tapratāpa (Below this the stone Is broken)
+</details>

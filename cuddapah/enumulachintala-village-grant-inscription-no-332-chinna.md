@@ -1,0 +1,17 @@
++++
+title = "Ēnumulachintala village grant inscription (No. 332): Chinna Timmā Nāyuḍu"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.cuddapah.enumulachintala-village-grant-inscription-no-332-chinna`](https://indike.org/pramana/inp.epigraphy.deccan.cuddapah.enumulachintala-village-grant-inscription-no-332-chinna) · **Language:** `kn` · **Date:** 1549
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ शुभमस्तु | स्वस्ति श्री जयाभ्युदय शालिवाहन शक वरुषंबु- ⟨२⟩ लु १४७३ अगुनेंटि सौम्य संवत्सर चैत्र ब ३० शु श्रीमन्महा- ⟨३⟩ राजाधिराज राजपरमेश्वर श्रीवीरप्रताप श्री सदासिवदे- ⟨४⟩ व महारायलु विजयनगरमंद्दु वज्रसिंह्वासना- ⟨५⟩ डुंडै प्ड़्थिवि सांब्राज्यमु सेयुचुंडंगानु मुसळ ⟨६⟩ गोत्ड़्लैन पॆंमसानि तिंमानायनिगारि कुमारुंडु ⟨७⟩ चिन तिंमानायनिगारु ताडिपर्ति चिंतल तिरुवॆंगळ- ⟨८⟩ नाथदेवुनिकि दंडं समर्पिंचि श्री सदासिवदेवमहारा- ⟨९⟩ यलु माकु नायंकरानकु पालिंचिन गुत्ति मा- ⟨१०⟩ गाणिकि चॆल्ले ताड्लपॊदटूरि सीमलोनि चिरबडिसीम ⟨११⟩ यनमल जिंतल ग्राममु ई तथातिथिनिसूर्य- ⟨१२⟩ ग्रहण पुंण्यकालमंद्दु तुंगभद्रातीरमंदु ⟨१३⟩ श्री विठलेश्वरुनि संनिधिनि | श्रीसदासिव महाराय- ⟨१४⟩ लकु पुंण्यमुगानुंन्नु अळिय रामप्पय्यदेव म- ⟨१५⟩ हाराजुलु गारिकि पुंण्यमुगानुंन्नुतम तल्लितं- ⟨१६⟩ द्ऱ्लु तिंमानायंडु माचमंमगारिकि पुंण्य- ⟨१७⟩ मुगानुंन्नु ताडिपरति चिंतल श्री तिरुवॆंगळ- ⟨१८⟩ नाथदेवुनिकि अम्ड़्तपडिकुंनु अंग्गरंगवैभ- ⟨१९⟩ वालकु यनमल जिंतल ग्रामं धारवोसि समर्पिं- ⟨२०⟩ स्तिमि ई यनमल जिंतल ग्रामानकु चॆल्ले चॆतुसीम- ⟨२१⟩ ललोनैन निधि निक्षेप जलपाषाण अक्षिणि आगामि ⟨२२⟩ सिदसाध्यंबुलनियॆडि अष्टभोगतेजस्वाम्यालुंन्नु ⟨२३⟩ धारवोसि समर्पिंस्तिमि || अनि इच्चिन ग्राम धर्मशास- ⟨२४⟩ नमु || ई धर्मानकु यव्वरु विघ्नमु दलचिनानु कासि- ⟨२५⟩ लोनु गोवध ब्रांह्मणवध सेशिन पापानं बो·इनवा- ⟨२६⟩ रु तम मातापिताड्लनु वधिंचिन पापानबोयि- ⟨२७⟩ नवारु | स्वदत्ता द्विगुणं पुण्यं परदत्तानुपालनं ⟨२८⟩ परदत्तापहारेण स्वदत्तं निष्फलं भवेत् | मंगळ श्री ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śubhamastu | svasti śrī jayābhyudaya śālivāhana śaka varuṣaṁbu- ⟨2⟩ lu 1473 Agunēṁṭi saumya saṁvatsara caitra ba 30 śu śrīmanmahā- ⟨3⟩ rājādhirāja rājaparamēśvara śrīvīrapratāpa śrī sadāsivadē- ⟨4⟩ va mahārāyalu vijayanagaramaṁddu vajrasiṁhvāsanā- ⟨5⟩ ḍuṁḍai pṛthivi sāṁbrājyamu sēyucuṁḍaṁgānu musaḷa ⟨6⟩ gōtṛlaina peṁmasāni tiṁmānāyanigāri kumāruṁḍu ⟨7⟩ cina tiṁmānāyanigāru tāḍiparti ciṁtala tiruveṁgaḷa- ⟨8⟩ nāthadēvuniki daṁḍaṁ samarpiṁci śrī sadāsivadēvamahārā- ⟨9⟩ yalu māku nāyaṁkarānaku pāliṁcina gutti mā- ⟨10⟩ gāṇiki cellē tāḍlapodaṭūri sīmalōni cirabaḍisīma ⟨11⟩ yanamala jiṁtala grāmamu Ī tathātithinisūrya- ⟨12⟩ grahaṇa puṁṇyakālamaṁddu tuṁgabhadrātīramaṁdu ⟨13⟩ śrī viṭhalēśvaruni saṁnidhini | śrīsadāsiva mahārāya- ⟨14⟩ laku puṁṇyamugānuṁnnu Aḷiya rāmappayyadēva ma- ⟨15⟩ hārājulu gāriki puṁṇyamugānuṁnnutama tallitaṁ- ⟨16⟩ dṟlu tiṁmānāyaṁḍu mācamaṁmagāriki puṁṇya- ⟨17⟩ mugānuṁnnu tāḍiparati ciṁtala śrī tiruveṁgaḷa- ⟨18⟩ nāthadēvuniki Amṛtapaḍikuṁnu Aṁggaraṁgavaibha- ⟨19⟩ vālaku yanamala jiṁtala grāmaṁ dhāravōsi samarpiṁ- ⟨20⟩ stimi Ī yanamala jiṁtala grāmānaku cellē cetusīma- ⟨21⟩ lalōnaina nidhi nikṣēpa jalapāṣāṇa Akṣiṇi Āgāmi ⟨22⟩ sidasādhyaṁbulaniyeḍi Aṣṭabhōgatējasvāmyāluṁnnu ⟨23⟩ dhāravōsi samarpiṁstimi || Ani Iccina grāma dharmaśāsa- ⟨24⟩ namu || Ī dharmānaku yavvaru vighnamu dalacinānu kāsi- ⟨25⟩ lōnu gōvadha brāṁhmaṇavadha sēśina pāpānaṁ bō·inavā- ⟨26⟩ ru tama mātāpitāḍlanu vadhiṁcina pāpānabōyi- ⟨27⟩ navāru | svadattā dviguṇaṁ puṇyaṁ paradattānupālanaṁ ⟨28⟩ paradattāpahārēṇa svadattaṁ niṣphalaṁ bhavēt | maṁgaḷa śrī [||*]
+</details>
