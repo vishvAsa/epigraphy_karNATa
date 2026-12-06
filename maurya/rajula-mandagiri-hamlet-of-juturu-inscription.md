@@ -1,0 +1,17 @@
++++
+title = "Rājula-Maṇḍagiri (Hamlet Of Jūṭūru) inscription"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.maurya.rajula-mandagiri-hamlet-of-juturu-inscription`](https://indike.org/pramana/inp.epigraphy.deccan.maurya.rajula-mandagiri-hamlet-of-juturu-inscription) · **Language:** `pra` · **Date:** -250
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ (इ) देवानंपिये हेवा[ह] । (इइ) अधिक्[आ]नि [छ अ] • • • • • • • • • • • • • • • क्[ए] । (इइइ) नो तु [खु] ⟨२⟩ ए[कं] संव[छ्हर प]कंते हुसं । (इव्) [सा]तिरे[के] • • • • • • • • • • • • • • • [पया]ते बा- ⟨३⟩ ढं छ मे पक[ं]ते । (व्) [इ]मिना [छु] का[ले]न अमि • • • • • • • • • • • [भू]ता । (वि) [प]क[म]- ⟨४⟩ • • • • • • • • • • • फले । (विइ) नो हीयं महप्तेन्[ए]व सकिये । (विइइ) [खु]दाक्[ए] . • • • • • • • • • • [स]किये वि[पू] • • • • • • • • • • ⟨५⟩ • • • • • • [त]वे । (इx) एताय्[ए] छ अठाय • • • • • [सावने] साव्[इते] । (x) • • • • • • • • • • • • • • • [ल]का • • • • • • • • • • ⟨६⟩ • • • • • • [त्]आ छ मे जाने[यु छि]रठिति[क छ इ]यं पकमे होत व्[इ] • • • • • • • • • • • • • • • • • • • • ⟨७⟩ • • • • • • (xइ) • • • • • [छ स्]आवने सा[वापि]ते [व्य्]ऊथेन [२००] ५० [६] । (इ) [हेवं दे]वानंप्[इये आ]ह । (इइ) [यथा देवानंपि]- [ब्. मिनोर् रोच्क् एदिच्त् इइ.] ⟨८⟩ • • • • • • • • • • • ये । (इइइ) रजू[के आ]न[पे]त[विये] । (इव्) से दा[नि जान]पदा [नि] [आ]नपयि[सति र]ठिका[नि]छ । (व्) [मा]ता ⟨९⟩ • • • • • • • • • • • । (वि) गु[रुसु] • • • • • • • • • • । (विइ) र्पान्[एसू] [द]यितवि[ये] । (विइइ) स [छ वतवि]य । (इx) • • • • • • • • • • ⟨१०⟩ • • • • • • • • • • • तवि[य] । (x) हे[वं तु]फे आन[प*]याथ देवानं[पिय]-वछने-[न] । (xइ) • • • • • • • • • • ⟨११⟩ थ [ह] • • • • • • • • • • [क]रनकानि [यूग्]याछरियानि [ब]ं[भना]कि(नि) [छ] तु[फे] । (xइइ) • • • • • • • • • • ⟨१२⟩ [अं]ते • • • • • • • • • • पकिति । (xइइइ) • • • • • • • • • • [वि]ये । (xइव्) [अप]छाय • • • • • • • • • • से [अछ]-
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ (I) Devānaṁpiye hevā[ha] [|*] (II) Adhik[ā]ni [cha A] • • • • • • • • • • • • • • • k[e] [|*] (III) no tu [khu] ⟨2⟩ E[kaṁ] saṁva[chhara pa]kaṁte husaṁ [|*] (IV) [sā]tire[ke] • • • • • • • • • • • • • • • [payā]te bā- ⟨3⟩ ḍhaṁ cha me paka[ṁ]te [|*] (V) [i]minā [chu] kā[le]na Ami • • • • • • • • • • • [bhū]tā [|*] (VI) [pa]ka[ma]- ⟨4⟩ • • • • • • • • • • • phale [|*] (VII) no hīyaṁ mahapten[e]va sakiye [|*] (VIII) [khu]dāk[e] . • • • • • • • • • • [sa]kiye vi[pū] • • • • • • • • • • ⟨5⟩ • • • • • • [ta]ve [|*] (IX) Etāy[e] cha Aṭhāya • • • • • [sāvane] sāv[ite] [|*] (X) • • • • • • • • • • • • • • • [la]kā • • • • • • • • • • ⟨6⟩ • • • • • • [t]ā cha me jāne[yu chi]raṭhiti[ka cha I]yaṁ pakame hota v[i] • • • • • • • • • • • • • • • • • • • • ⟨7⟩ • • • • • • (XI) • • • • • [cha s]āvane sā[vāpi]te [vy]ūthena [200] 50 [6] [|*] (I) [hevaṁ De]vānaṁp[iye ā]ha [|*] (II) [yathā Devānaṁpi]- [B. Minor Rock Edict II.] ⟨8⟩ • • • • • • • • • • • ye [|*] (III) rajū[ke Ā]na[pe]ta[viye] [|*] (IV) se dā[ni jāna]padā [ni] [ā]napayi[sati ra]ṭhikā[ni]cha [|*] (V) [mā]tā ⟨9⟩ • • • • • • • • • • • [|*] (VI) gu[rusu] • • • • • • • • • • [|*] (VII) rpān[esū] [da]yitavi[ye] [|*] (VIII) sa [cha vatavi]ya [|*] (IX) • • • • • • • • • • ⟨10⟩ • • • • • • • • • • • tavi[ya] [|*] (X) he[vaṁ tu]phe Āna[pa*]yātha Devānaṁ[piya]-vachane-[na] [|*] (XI) • • • • • • • • • • ⟨11⟩ tha [ha] • • • • • • • • • • [ka]ranakāni [yūg]yāchariyāni [ba]ṁ[bhanā]ki(ni) [cha] tu[phe] [|*] (XII) • • • • • • • • • • ⟨12⟩ [aṁ]te • • • • • • • • • • pakiti [|*] (XIII) • • • • • • • • • • [vi]ye [|*] (XIV) [apa]chāya • • • • • • • • • • se [acha]-
+</details>

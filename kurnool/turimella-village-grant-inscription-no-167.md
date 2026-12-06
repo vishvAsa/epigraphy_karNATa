@@ -1,0 +1,17 @@
++++
+title = "Turimella village grant inscription (No. 167)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.kurnool.turimella-village-grant-inscription-no-167`](https://indike.org/pramana/inp.epigraphy.deccan.kurnool.turimella-village-grant-inscription-no-167) · **Language:** `te`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री जयाभ्युदय शालिवाहन शख वर्षंबुलु • • • • • ⟨२⟩ अगुनेटि हेमळंबि संव्वत्सर जेष्ट शु १५ [गु] • • • ⟨३⟩ श्रीमदखिल जगदारादकुंडैन श्रीसुर[भेश्वर] • • • • • ⟨४⟩ • श्रीपादपद्मंबुलकु श्रीमंम • • • • • ⟨५⟩ • • • रगंड कठारि साळुवराय • • • • • • • • • • ⟨६⟩ • महाराजुलुंगारु सविनय भ • • • • • ⟨७⟩ • • नदंडमुलु समर्पिं • • • • • ⟨८⟩ धर्मशासन पत्रिक श्रीमन्म • • • • • राज राज- ⟨९⟩ [मे]श्वर श्री वीरप्रताप श्री·अच्युतदेवमहारा- ⟨१०⟩ • • • • • सेयुचुंड • • श्री • • • • • ⟨११⟩ • न [·आन्वपक] धारदान • • • • • र्मनिरम • • ⟨१२⟩ • • • • • रिकि पालिंचिन वुदयगिरि शीम • ⟨१३⟩ • नु • • • • • माकुनु अमरान • • • ⟨१४⟩ • पा • [·इयसहि] • • यॆरुव • • • • • ⟨१५⟩ • • • • • सीमलोनि • • • • • नि • • • ⟨१६⟩ • • नांटि सोमग्रहण पुण्यकालमंदु [सुर]- ⟨१७⟩ [भे]श्वर देवुनि संनितिनि अच्युतरायमहाराय[लकु] ⟨१८⟩ पुण्यमुगानुंन्नु रामाभट्लय्यवारिकिंबु[ण्य]- ⟨१९⟩ ंगानुंन्नु मातंड्रि तिंम्मराजुगारिकिं बुण्यं[गा]- ⟨२०⟩ नुंन्नु सहिरण्योदकदानदारापूर्वकमुगानुन्नु[·इ]- ⟨२१⟩ स्तिमग्ना इ ग्रामं निधिनिक्षेपालु • व्रिक्षालु मोदल • • ⟨२२⟩ भोगतेजस्वाम्यमुनु अंदुफलं सुरभेश्वरदेवुनि अम्ड़्तप- ⟨२३⟩ ·अ • • • चि माकुनु आयुरारोग्य अ·इश्वर्याभिव्ड़्धिगानुन्नु ⟨२४⟩ • • • • • || स्वदत्ताद्विगुणं पुण्यं परदत्तानु पालनं परदत्ताप- ⟨२५⟩ हारेण स्वदत्तं निष्फलं भवेत् | स्वदत्तां परदत्तां वा यो हरे- ⟨२६⟩ ति वसुंधरा षष्टिर्वर्षसहस्राणि विष्टायां जायते क्रिमि | ⟨२७⟩ इ धर्मानकु यव्वरु तप्पिनानु गंगकर्तनु गोवु ब्रांह्मण- ⟨२८⟩ • • • • • • • • • • वधिंचिन पापान बो[दुरु] • • • ⟨२९⟩ • • • • • अडगिंचि • • • • • ⟨३०-३२⟩ लिनॆस् अरॆ wऒर्नॊउत्
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī jayābhyudaya śālivāhana śakha varṣaṁbulu • • • • • ⟨2⟩ Agunēṭi hēmaḷaṁbi saṁvvatsara jēṣṭa śu 15 [gu] • • • ⟨3⟩ śrīmadakhila jagadārādakuṁḍaina śrīsura[bhēśvara] • • • • • ⟨4⟩ • śrīpādapadmaṁbulaku śrīmaṁma • • • • • ⟨5⟩ • • • ragaṁḍa kaṭhāri sāḷuvarāya • • • • • • • • • • ⟨6⟩ • mahārājuluṁgāru savinaya bha • • • • • ⟨7⟩ • • nadaṁḍamulu samarpiṁ • • • • • ⟨8⟩ dharmaśāsana patrika śrīmanma • • • • • rāja rāja- ⟨9⟩ [mē]śvara śrī vīrapratāpa śrī·acyutadēvamahārā- ⟨10⟩ • • • • • sēyucuṁḍa • • śrī • • • • • ⟨11⟩ • na [·ānvapaka] dhāradāna • • • • • rmanirama • • ⟨12⟩ • • • • • riki pāliṁcina vudayagiri śīma • ⟨13⟩ • nu • • • • • mākunu Amarāna • • • ⟨14⟩ • pā • [·iyasahi] • • yeruva • • • • • ⟨15⟩ • • • • • sīmalōni • • • • • ni • • • ⟨16⟩ • • nāṁṭi sōmagrahaṇa puṇyakālamaṁdu [sura]- ⟨17⟩ [bhē]śvara dēvuni saṁnitini Acyutarāyamahārāya[laku] ⟨18⟩ puṇyamugānuṁnnu rāmābhaṭlayyavārikiṁbu[ṇya]- ⟨19⟩ ṁgānuṁnnu mātaṁḍri tiṁmmarājugārikiṁ buṇyaṁ[gā]- ⟨20⟩ nuṁnnu sahiraṇyōdakadānadārāpūrvakamugānunnu[·i]- ⟨21⟩ stimagnā I grāmaṁ nidhinikṣēpālu • vrikṣālu mōdala • • ⟨22⟩ bhōgatējasvāmyamunu Aṁduphalaṁ surabhēśvaradēvuni Amṛtapa- ⟨23⟩ ·a • • • ci mākunu Āyurārōgya A·iśvaryābhivṛdhigānunnu ⟨24⟩ • • • • • || svadattādviguṇaṁ puṇyaṁ paradattānu pālanaṁ paradattāpa- ⟨25⟩ hārēṇa svadattaṁ niṣphalaṁ bhavēt | svadattāṁ paradattāṁ vā yō harē- ⟨26⟩ ti vasuṁdharā ṣaṣṭirvarṣasahasrāṇi viṣṭāyāṁ jāyatē krimi | ⟨27⟩ I dharmānaku yavvaru tappinānu gaṁgakartanu gōvu brāṁhmaṇa- ⟨28⟩ • • • • • • • • • • vadhiṁcina pāpāna bō[duru] • • • ⟨29⟩ • • • • • Aḍagiṁci • • • • • ⟨30-32⟩ lines are wornout
+</details>

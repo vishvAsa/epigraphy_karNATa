@@ -1,0 +1,23 @@
++++
+title = "Maleyur hill praise of Bhattakalanka-munipa (EC 4 Ch 146)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.maleyur.maleyur-hill-praise-of-bhattakalanka-munipa-ec-4-ch-146`](https://indike.org/pramana/inp.epigraphy.deccan.maleyur.maleyur-hill-praise-of-bhattakalanka-munipa-ec-4-ch-146) · **Language:** `kn` · **Date:** 1813
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+Śrīmad-dēvara-dēva-vandita-Jināṅghri-dvandva-sandhārita- ।
+
+prēmam betta samasta-bhavya-janariṃdaṃ śōbhitam sad-guṇō- ।
+
+ddāmam Postuka-gaccha-Dēśi-gaṇadoḷ vibhrājitaṃ sat-kalā- ।
+
+rāmam Bhaṭṭākalaṅka-munipam trailōkya-sampūjitaṃ ॥
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1898)</summary>
+
+Praise of Bhaṭṭâkalaṅka-munipa, of the Postuka-gachcha and Dêśi-gaṇa.
+</details>
