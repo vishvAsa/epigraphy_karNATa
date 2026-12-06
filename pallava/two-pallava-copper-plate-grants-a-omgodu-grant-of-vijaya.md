@@ -1,0 +1,17 @@
++++
+title = "Two Pallava Copper-plate Grants - A. Ōmgōdu Grant Of Vijaya-skandavarman Ii: The 33rd Year"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.pallava.two-pallava-copper-plate-grants-a-omgodu-grant-of-vijaya`](https://indike.org/pramana/inp.epigraphy.deccan.pallava.two-pallava-copper-plate-grants-a-omgodu-grant-of-vijaya) · **Language:** `sa`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+फ़िर्स्त् प्लते; फ़िर्स्त् सिदे. १ स्वस्ति विजय-ताम्ब्राप-स्थानात् भारद्वाज-सगोत्रस्य पल्लवानाम्-अश्व- २ मेध-याजिनह् महाराजस्य श्री-कुमारविस्ह्नोः प्रपौत्रस्य्=ओत्स- ३ ह-प्रभु-मन्त्र-शक्ति-सम्पन्नस्य स्व-विर्य्-आधिगत-राज्यस्य महाराजस्य सेचोन्द् प्लते; फ़िर्स्त् सिदे. ४ श्री-स्कन्दवर्म्मनह् पौत्रस्य अनेक-समर-लब्ध-विजय-यशः-प्रताप- ५ स्य प्रताप्-ओपनत-राज-मन्दलस्य श्री-विरवर्म्मनः पुत्रस्य शि- ६ लवतो-नुमत्-आछार्-आलम्क्रितस्य सत्य-प्रतिज्ञस्य अनेक-गो-हिरन्य-भूम्य्-आदि- सेचोन्द् प्लते; सेचोन्द् सिदे. ७ दनैर्=अहर्=अहर्=अभिवर्द्धमान-धर्म्म-सम्छयस्य देव-द्विज-शुश्रूस्ह्-आभिरत- ८ स्य सर्व्व-शास्त्र्-आर्त्थ-निर्न्नय-तत्व-ज्ञस्य महाराजस्य श्री-विजय- ९ स्कन्दवर्म्मनह् वछनेन कर्म्म-रस्ह्त्रे अधिक्रिताः आयुक्तकाः थिर्द् प्लते; फ़िर्स्त् सिदे. १० ओन्गोदु ग्रामश् छ वक्तव्याह् अस्मै काश्यपाय द्विवेदाय स्हद्-अन्ग- ११ पारगाय गोलशर्म्मणे एस्हह् ओम्गोदु-ग्रामः सात्विकेन १२ दानेन देव-भोग-हल-वर्ज्जह् ब्रह्मदेयिक्रित्य अस्ह्तादश-विध-परि- थिर्द् प्लते; सेचोन्द् सिदे. १३ हारैस्-सह सम्प्रत्तह् तस्मात्स् सर्व्व-परिहारैः परिहर्त्तव्यह् यो-स्मछ्-छ्हासन- १४ म्=अतिक्रामेत्=तद्-अनुरूपम् दन्दम्-अर्हति विजय-सम्वत्सरे त्रय- १५ स्त्रिंशे ३० ३ हेमन्त-पक्स्हे त्रितिये ३ त्रयोदश्याम् लिखितम् इदम् शासनम् फ़ोउर्थ् प्लते. १६ अत्र छ द्वौ श्लोकाव्=उदाहरन्ति स्व-दत्ताम् पर-दत्ताम् वा यो हरेत वसुन्धराम् १७ गवाम् शत-सहस्रस्य हन्तुह् पिबति दुस्ह्क्रित[म्] ब्रह्म-स्वम् तु १८ न विस्हम् घोरम् विस्हम् विस्हम्=उछ्यते विस्हन्-त्व्-एकाकिनम् हन्ति ब्रह्म-स्वम् पुत्र-पौत्रिक[म्]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+First Plate; First Side. 1 Svasti vijaya-Tāmbrāpa-sthānāt Bhāradvāja-sagōtrasya Pallavānām-Aśva- 2 medha-yājinah mahārājasya śrī-Kumāravishnōḥ prapautrasy=ōtsa- 3 ha-prabhu-mantra-śakti-sampannasya sva-viry-ādhigata-rājyasya mahārājasya Second Plate; First Side. 4 śrī-Skandavarmmanah pautrasya anēka-samara-labdha-vijaya-yaśaḥ-pratāpa- 5 sya pratāp-opanata-rāja-mandalasya śrī-Viravarmmanaḥ putrasya śi- 6 lavato-numat-āchār-ālamkritasya satya-pratijñasya anēka-gō-hiranya-bhūmy-ādi- Second Plate; Second Side. 7 danair=ahar=ahar=abhivarddhamāna-dharmma-samchayasya dēva-dvija-śuśrūsh-ābhirata- 8 sya sarvva-śāstr-ārttha-nirnnaya-tatva-jñasya mahārājasya śrī-Vijaya- 9 Skandavarmmanah vachanēna Karmma-rashtrē adhikritāḥ āyuktakāḥ Third Plate; First Side. 10 Ōngōdu grāmaś cha vaktavyāh Asmai Kāśyapāya dvivēdāya shad-anga- 11 pāragāya Golaśarmmaṇē ēshah Ōmgōdu-grāmaḥ sātvikēna 12 dānēna dēva-bhoga-hala-varjjah brahmadēyikritya ashtādaśa-vidha-pari- Third Plate; Second Side. 13 hārais-saha samprattah tasmāts sarvva-parihāraiḥ pariharttavyah yo-smach-chhāsana- 14 m=atikrāmēt=tad-anurūpam dandam-arhati Vijaya-samvatsarē traya- 15 striṃśē 30 3 hēmanta-pakshē tritiyē 3 trayōdaśyām likhitam idam śāsanam Fourth Plate. 16 Atra cha dvau ślōkāv=udāharanti Sva-dattām para-dattām vā yō harēta vasundharām 17 gavām śata-sahasrasya hantuh pibati dushkrita[m] Brahma-svam tu 18 na visham ghoram visham visham=uchyate vishan-tv-ēkākinam hanti brahma-svam putra-pautrika[m]
+</details>
