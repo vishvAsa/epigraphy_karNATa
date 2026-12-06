@@ -1,0 +1,17 @@
++++
+title = "Lakkuṇḍi inscription (No. 202)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.kalyana-calukya.lakkundi-inscription-no-202`](https://indike.org/pramana/inp.epigraphy.deccan.kalyana-calukya.lakkundi-inscription-no-202) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ © नमस्तुंगशिरश्चुंबिचंद्रचामरचारवे त्रैळोक्यनगरारंभमूलस्तंभाय शंभवे || गणपतये नमः ⟨२⟩ नमस्तस्मै वराहाय लीलया चरते महीं खुरान्तरगतो यस्य मेरुः कणकणा यॆते © सरस्वत्यै नमः ⟨३⟩ © स्वस्ति समस्तभुवनाश्रय श्रीप्रिथ्वीवल्लभ महाराजाधिराज परमेश्वरं परम भट्टारकं सत्याश्रयकुळतिळकं चाळु- ⟨४⟩ [क्याभरणं श्रीम]त्त्रिभुवनमल्लदेवर विजयराज्य मुत्तरोत्तराभिव्रिद्धिप्रवर्द्ध मान चंद्रार्क्कतारं • • • • त्तमिरॆ || ⟨५⟩ • • • • • यमस्वाध्यायध्यानधारणमौनानुष्ठानपरायण जपसमाधिशीळ संपन्न र्स्समस्त गुणगणा • • • • • • ⟨६⟩ • • • • • • • त र्स्सप्तसोमसंस्थावभ्रितावगाहनपवित्रीक्रितशरीर र्च्च तुर्व्वेदपारग रष्टा • • • • • • • ⟨७⟩ • • • • • क्य रचळितधैर्य्यस्थैर्य्यपराक्रम राश्रितजनकल्पव्रिक्ष रहितपक्ष क्षय • • • • • • • ⟨८⟩ • • • • • • • राहवधुरन्धर र्स्सापानुग्रहसमर्त्थ र्क्कार्य्यब्ढ़स्पति ग ळेकैक • • • • • • ⟨९⟩ • • • • • • • • • [की]र्त्तिमनो[ह]र र्प्पापभीरुगळु परनारी दूर र्द्दुष्टविध्वम्सक र्व्विशिष्टजनाश्रय र्क्कामक्रो- ⟨१०⟩ [धलोभमोह] • • • • र्द्वात्रिंशत्सहस्रसमया • • • द्विजकुळतिळक र्श्शरणागतव्रजपंजर र्स्स- ⟨११⟩ मस्तगुणविशेषोन्नतरप्प | श्रीरामरदत्ति महाग्रामं श्रीमल्लॊक्किगुण्डियूरॊडॆय प्रमुख महा- ⟨१२⟩ जनं श्रीसासिर्व्वरुं समस्तगोलॆ गोब्राह्मण र्म्मॊदलागि सबालव्रिद्धर्न्नॆरॆदु धर्म्मंगळं स्वधर्म्मदिम् रक्षिसुत्त मिरॆ © ⟨१३⟩ © सरसिजयोनि • • • ऱिय ल्कमरावति लॊक्किगुंडि यॆंबॆरडुम नॆय्दॆ तूगल मरावति मुट्टिदुदू- ⟨१४⟩ र्ध्व • • • धरयॊळु लॊक्किगुंडि नॆलसित्तॆनॆ बण्निपरा र्जग क्कळंकरिसुव लॊक्किगुण्डिय महत्वमुमम् ⟨१५⟩ दॊरवॆत्त • • • • • • • • • • र्च्चारुचारित्र रंबुरुह • • द्भवसंनिभर्व्वि-
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ © namastuṁgaśiraścuṁbicaṁdracāmaracāravē traiḷōkyanagarāraṁbhamūlastaṁbhāya śaṁbhavē || gaṇapatayē namaḥ ⟨2⟩ namastasmai varāhāya līlayā caratē mahīṁ khurāntaragatō yasya mēruḥ kaṇakaṇā yetē © sarasvatyai namaḥ ⟨3⟩ © svasti samastabhuvanāśraya śrīprithvīvallabha mahārājādhirāja paramēśvaraṁ parama bhaṭṭārakaṁ satyāśrayakuḷatiḷakaṁ cāḷu- ⟨4⟩ [kyābharaṇaṁ śrīma]ttribhuvanamalladēvara vijayarājya muttarōttarābhivriddhipravarddha māna caṁdrārkkatāraṁ • • • • ttamire || ⟨5⟩ • • • • • yamasvādhyāyadhyānadhāraṇamaunānuṣṭhānaparāyaṇa japasamādhiśīḷa saṁpanna rssamasta guṇagaṇā • • • • • • ⟨6⟩ • • • • • • • ta rssaptasōmasaṁsthāvabhritāvagāhanapavitrīkritaśarīra rcca turvvēdapāraga raṣṭā • • • • • • • ⟨7⟩ • • • • • kya racaḷitadhairyyasthairyyaparākrama rāśritajanakalpavrikṣa rahitapakṣa kṣaya • • • • • • • ⟨8⟩ • • • • • • • rāhavadhurandhara rssāpānugrahasamarttha rkkāryyabṛhaspati ga ḷēkaika • • • • • • ⟨9⟩ • • • • • • • • • [kī]rttimanō[ha]ra rppāpabhīrugaḷu paranārī dūra rdduṣṭavidhvamsaka rvviśiṣṭajanāśraya rkkāmakrō- ⟨10⟩ [dhalōbhamōha] • • • • rdvātriṁśatsahasrasamayā • • • dvijakuḷatiḷaka rśśaraṇāgatavrajapaṁjara rssa- ⟨11⟩ mastaguṇaviśēṣōnnatarappa | śrīrāmaradatti mahāgrāmaṁ śrīmallokkiguṇḍiyūroḍeya pramukha mahā- ⟨12⟩ janaṁ śrīsāsirvvaruṁ samastagōle gōbrāhmaṇa rmmodalāgi sabālavriddharnneredu dharmmaṁgaḷaṁ svadharmmadim rakṣisutta mire © ⟨13⟩ © sarasijayōni • • • ṟiya lkamarāvati lokkiguṁḍi yeṁberaḍuma neyde tūgala marāvati muṭṭidudū- ⟨14⟩ rdhva • • • dharayoḷu lokkiguṁḍi nelasittene baṇniparā rjaga kkaḷaṁkarisuva lokkiguṇḍiya mahatvamumam ⟨15⟩ doravetta • • • • • • • • • • rccārucāritra raṁburuha • • dbhavasaṁnibharvvi-
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Kallūr land grant inscription (No. 105)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.kalyana-calukya.kallur-land-grant-inscription-no-105`](https://indike.org/pramana/inp.epigraphy.deccan.kalyana-calukya.kallur-land-grant-inscription-no-105) · **Language:** `kn` · **Date:** 1142
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ © स्वस्ति समस्त भुवनाश्रय श्री प्ड़्थ्वीवल्लभ महाराजाधिराज ⟨२⟩ परमेश्वर परम भट्टारक सत्याश्रय कुळतिळकं चाळुक्याभ- ⟨३⟩ रणं श्रीमत्प्रताप चक्रवर्ति (श्री)जगदेकमल्लदेवर विजयराज्य ⟨४⟩ मुत्तरोत्तराभिव्ड़्द्धि प्रवर्द्धमानमाचंद्रार्क्क तारंबरं सलुत्तमिरॆ ज- ⟨५⟩ यन्तीपुरद नॆलॆवीडिनॊळु सुखसंकथा विनोददिं राज्यंगॆय्युत्तमिरॆ ⟨६⟩ तत्पाद पद्मोपजीविगळप्प श्रीमत्पट्टसाहणॆ हिरिय दंडनाय- ⟨७⟩ कं बीमणय्यंगळ हॆग्गडॆ यॆडॆदॊऱॆयिच्छासिरद दंडनायकं का- ⟨८⟩ वराजय्यंगळु समस्त प्रशस्ति सहितं श्रीमन्माहामंडळेश्वरं भू- ⟨९⟩ चिदेवरसरु श्रीमत्सर्ब्बनमस्यदग्रहारं कल्लूरशेष महाजनंगळ दि- ⟨१०⟩ न्तिबर संनिधानदलु श्रीमत्प्रताप चक्रवर्त्ति जगदेकमलवर्ष ⟨११⟩ (दा) ५ नॆय दुंदुभि संवत्सरद पुष्य शुद्ध ७ शुक्रवार दुत्तरायण ⟨१२⟩ संक्रमण निमित्तवागि सातिकव्वॆगळु ताव्माडिसिद श्रीकेशवदेवरंग भोग ⟨१३⟩ नैवेद्य नंदादीविगॆगं चैत्रपवित्रक्कवॆंदु बल्लकब्बॆगलु वीसकदल्लि बडगण क- ⟨१४⟩ डॆयलॊंदु व्ड़्त्तिय कळॆदल्लि • तॆंकण तम्मदॊंदु व्रित्तिय कॆय्यं ⟨१५⟩ समस्त बळि सहितवागि धारापूर्बकं माडिकॊट्टरु ई धर्म्ममं प्र- ⟨१६⟩ पाळिसिदवर्ग्गॆ श्री वारणाशियलु साविर कविलॆगळ कॊडुं ⟨१७⟩ कॊळगु मंगलवन्कदलु कट्टिसि चतुर्व्वेद पारगरप्प ब्राह्मणर्ग्गॆ दानं ⟨१८⟩ कॊट्ट पलमकु | इदम्ममं कॆडिसिदवर्ग्गॆ वारणाशियला कविलॆ- ⟨१९⟩ गळ्मना ब्राह्मणरुमं कॊंद दोषवक्कु | सामन्योयं धर्म्म सेतुं न्रिपा- ⟨२०⟩ णं काले काले पालनियो भवद्भिः सर्ब्वानेतान्बागिनः पार्त्थि वेंद्रान् भूयो ⟨२१⟩ भूयो याचतॆ राम भद्रां | स्वदत्तां परदत्ता वायो (ह) ⟨२२⟩ रेति वसुंधरां षष्टिव्वर्ष सहस्राणि विष्ठायां जायते क्रिमि(ः) ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ © svasti samasta bhuvanāśraya śrī pṛthvīvallabha mahārājādhirāja ⟨2⟩ paramēśvara parama bhaṭṭāraka satyāśraya kuḷatiḷakaṁ cāḷukyābha- ⟨3⟩ raṇaṁ śrīmatpratāpa cakravarti (śrī)jagadēkamalladēvara vijayarājya ⟨4⟩ muttarōttarābhivṛddhi pravarddhamānamācaṁdrārkka tāraṁbaraṁ saluttamire ja- ⟨5⟩ yantīpurada nelevīḍinoḷu sukhasaṁkathā vinōdadiṁ rājyaṁgeyyuttamire ⟨6⟩ tatpāda padmōpajīvigaḷappa śrīmatpaṭṭasāhaṇe hiriya daṁḍanāya- ⟨7⟩ kaṁ bīmaṇayyaṁgaḷa heggaḍe yeḍedoṟeyicchāsirada daṁḍanāyakaṁ kā- ⟨8⟩ varājayyaṁgaḷu samasta praśasti sahitaṁ śrīmanmāhāmaṁḍaḷēśvaraṁ bhū- ⟨9⟩ cidēvarasaru śrīmatsarbbanamasyadagrahāraṁ kallūraśēṣa mahājanaṁgaḷa di- ⟨10⟩ ntibara saṁnidhānadalu śrīmatpratāpa cakravartti jagadēkamalavarṣa ⟨11⟩ (dā) 5 neya duṁdubhi saṁvatsarada puṣya śuddha 7 śukravāra duttarāyaṇa ⟨12⟩ saṁkramaṇa nimittavāgi sātikavvegaḷu tāvmāḍisida śrīkēśavadēvaraṁga bhōga ⟨13⟩ naivēdya naṁdādīvigegaṁ caitrapavitrakkaveṁdu ballakabbegalu vīsakadalli baḍagaṇa ka- ⟨14⟩ ḍeyaloṁdu vṛttiya kaḷedalli • teṁkaṇa tammadoṁdu vrittiya keyyaṁ ⟨15⟩ samasta baḷi sahitavāgi dhārāpūrbakaṁ māḍikoṭṭaru Ī dharmmamaṁ pra- ⟨16⟩ pāḷisidavargge śrī vāraṇāśiyalu sāvira kavilegaḷa koḍuṁ ⟨17⟩ koḷagu maṁgalavankadalu kaṭṭisi caturvvēda pāragarappa brāhmaṇargge dānaṁ ⟨18⟩ koṭṭa palamaku | Idammamaṁ keḍisidavargge vāraṇāśiyalā kavile- ⟨19⟩ gaḷmanā brāhmaṇarumaṁ koṁda dōṣavakku | sāmanyōyaṁ dharmma sētuṁ nripā- ⟨20⟩ ṇaṁ kālē kālē pālaniyō bhavadbhiḥ sarbvānētānbāginaḥ pārtthi vēṁdrān bhūyō ⟨21⟩ bhūyō yācate rāma bhadrāṁ | svadattāṁ paradattā vāyō (ha) ⟨22⟩ rēti vasuṁdharāṁ ṣaṣṭivvarṣa sahasrāṇi viṣṭhāyāṁ jāyatē krimi(ḥ) [||*]
+</details>

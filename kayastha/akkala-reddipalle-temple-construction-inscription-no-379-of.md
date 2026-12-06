@@ -1,0 +1,17 @@
++++
+title = "Akkala-Reḍḍipalle temple construction inscription (No. 379) of the time of Tripurāridēva"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.kayastha.akkala-reddipalle-temple-construction-inscription-no-379-of`](https://indike.org/pramana/inp.epigraphy.deccan.kayastha.akkala-reddipalle-temple-construction-inscription-no-379-of) · **Language:** `und` · **Date:** 1283
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+[फ़िर्स्त् फ़चे.] ⟨१⟩ © ॐ स्वस्ति श्री शुभ शकवर्षंबुलु ⟨२⟩ १२०५ अय्दव अगुनेंटि स्वबा[भा]- ⟨३⟩ नु संवत्सरद वैशाख सिध सप्तमि सो- ⟨४⟩ मवारान स्वस्ति श्री मन्महामंड- ⟨५⟩ ऌएश्वर मंडऌइक ब्रह्मराक्षस ना- ⟨६⟩ यक नारायण गंड पेंडारु ⟨७⟩ चलमेत्तु गंड कीर्त्तिकाम्नि वल्लभ ⟨८⟩ त्रिपुरारिदेव महाराजुलु ⟨९⟩ प्रिथिवी राज्यमुसेयंगा- ⟨१०⟩ नु महाराजुलकुंबुंण्य- ⟨११⟩ मुगानु गौरेश्वर बायंम्मं- ⟨१२⟩ गारु एत्तिंचिन शिवाल्यमु ॥ ⟨१३⟩ गोश्रिंगदेवर १ ⟨१४⟩ कु अंगरंग[भो]- ⟨१५⟩ भोगानकु न • • २ ⟨१६⟩ आचंद्रार्क्कस्थायिगानु इ- ⟨१७⟩ चेनु ॥ दीनिनि एव्वरैना सधर्म्म- ⟨१८⟩ वु नडपेडदि नडपकुंन्ननु गं- ⟨१९⟩ गकऱतं गविलं जंपिन दो- ⟨२०⟩ षानं बोवुवारु । स्वदत्तां पर- ⟨२१⟩ दत्तं वा । ओ हरेति वसुंधरा । षष्टिव्वर्ष ⟨२२⟩ सहस्राणां विष्टायां जायते [क्रि]- ⟨२३⟩ मिः ३ [सेचोन्द् फ़चे.] ⟨२४⟩ ई योक्कदेवब्राह्मण व्रित्तुलु स- ⟨२५⟩ धर्म्मवुन नडपि पुण्यमुसेसेदि ॥ ⟨२६⟩ सामंतनल्ले नारायणस्वामि सी- ⟨२७⟩ सरक्षपालनलेभूलेत्यांबामुला- ⟨२८⟩ मूल साहणपागारु रायरा- ⟨२९⟩ [हुत्त] • • • • • [गोम्मराहुत्तु] ४ ⟨३०⟩ नकु [त्रिपुरारिदे[व*] महाराजुल्कु जेल्ले ⟨३१⟩ • • • • • वटुव्रित्तिगानिच्चे ब्रा- ⟨३२⟩ ह्मलकु भक्तुलकु श्री पर्व्वत दक्षि- ⟨३३⟩ ण मलयावति गंग पश्चिम ⟨३४⟩ वाहिनि समीप उमापर्व्वतमु ⟨३५⟩ नंदु गोश्रिंगदेवर महा- ⟨३६⟩ थानमु हिम पर्व्वतमु श्री ⟨३७⟩ पव्वतमु उमापर्व्वत- ⟨३८⟩ मुनंदु सेसिन दानफल- ⟨३९⟩ ·अक्षयफलमु ॥ स्वदत्तं द्विगु- ⟨४०⟩ णंपुण्यं पूर्व्वदत्तानुपालया ⟨४१⟩ पूर्व्वदत्तेनपहरेणं स्वद- ⟨४२⟩ तं निः फलं भवेत् ओंनमः शिवाय
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+[First Face.] ⟨1⟩ © Ōm svasti śrī śubha śakavarṣaṁbulu ⟨2⟩ 1205 Aydava Agunēṁṭi svabā[bhā]- ⟨3⟩ nu saṁvatsarada vaiśākha sidha saptami sō- ⟨4⟩ mavārāna svasti śrī manmahāmaṁḍa- ⟨5⟩ ḷēśvara maṁḍaḷika brahmarākṣasa nā- ⟨6⟩ yaka nārāyaṇa gaṁḍa peṁḍāru ⟨7⟩ calamettu gaṁḍa kīrttikāmni vallabha ⟨8⟩ tripurāridēva mahārājulu ⟨9⟩ prithivī rājyamusēyaṁgā- ⟨10⟩ nu mahārājulakuṁbuṁṇya- ⟨11⟩ mugānu gaurēśvara bāyaṁmmaṁ- ⟨12⟩ gāru Ettiṁcina śivālyamu || ⟨13⟩ gōśriṁgadēvara 1 ⟨14⟩ ku Aṁgaraṁga[bhō]- ⟨15⟩ bhōgānaku na • • 2 ⟨16⟩ Ācaṁdrārkkasthāyigānu I- ⟨17⟩ cenu || dīnini Evvarainā sadharmma- ⟨18⟩ vu naḍapeḍadi naḍapakuṁnnanu gaṁ- ⟨19⟩ gakaṟataṁ gavilaṁ jaṁpina dō- ⟨20⟩ ṣānaṁ bōvuvāru | svadattāṁ para- ⟨21⟩ dattaṁ vā | Ō harēti vasuṁdharā | ṣaṣṭivvarṣa ⟨22⟩ sahasrāṇāṁ viṣṭāyāṁ jāyatē [kri]- ⟨23⟩ miḥ 3 [Second Face.] ⟨24⟩ Ī yokkadēvabrāhmaṇa vrittulu sa- ⟨25⟩ dharmmavuna naḍapi puṇyamusēsēdi [||*] ⟨26⟩ sāmaṁtanalle nārāyaṇasvāmi sī- ⟨27⟩ sarakṣapālanalēbhūletyāṁbāmulā- ⟨28⟩ mūla sāhaṇapāgāru rāyarā- ⟨29⟩ [hutta] • • • • • [gommarāhuttu] 4 ⟨30⟩ naku [tripurāridē[va*] mahārājulku jellē ⟨31⟩ • • • • • vaṭuvrittigānicce brā- ⟨32⟩ hmalaku bhaktulaku śrī parvvata dakṣi- ⟨33⟩ ṇa malayāvati gaṁga paścima ⟨34⟩ vāhini samīpa Umāparvvatamu ⟨35⟩ naṁdu gōśriṁgadēvara mahā- ⟨36⟩ thānamu hima parvvatamu śrī ⟨37⟩ pavvatamu Umāparvvata- ⟨38⟩ munaṁdu sēsina dānaphala- ⟨39⟩ ·akṣayaphalamu || svadattaṁ dvigu- ⟨40⟩ ṇaṁpuṇyaṁ pūrvvadattānupālayā ⟨41⟩ pūrvvadattēnapaharēṇaṁ svada- ⟨42⟩ taṁ niḥ phalaṁ bhavēt Ōṁnamaḥ śivāya
+</details>

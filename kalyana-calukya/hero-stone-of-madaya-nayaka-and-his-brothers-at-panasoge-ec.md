@@ -1,0 +1,41 @@
++++
+title = "Hero stone of Mādaya-Nāyaka and his brothers at Panasoge (EC 4 Yd 30)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.kalyana-calukya.hero-stone-of-madaya-nayaka-and-his-brothers-at-panasoge-ec`](https://indike.org/pramana/inp.epigraphy.deccan.kalyana-calukya.hero-stone-of-madaya-nayaka-and-his-brothers-at-panasoge-ec) · **Language:** `kn` · **Date:** 1110
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+………………………………… janam |
+
+māt ēm meccisi kondaṇ ā-baḍivanaṃ munnar baḷkk eḷdan inġ |
+
+d ātaṃ balpina-vairiyaṃ kolutam Indrāvāsamaṃ porddidaṃ ||
+
+ant ā-Mādaya-Nāyakaṅge kīṟiyaṁ Hōjāmbikā-garbha-sañ- ।
+
+jātaṁ gaṇḍara-gaṇḍa Nāriganaṁ ā-Permmāḍi-Dēvaṁ jaya- ।
+
+śrīyaṁ tāḷd uṟe Hoysaḷōgra-balamaṁ ninnindoḍ ākṣēpadin- ।
+
+d ātaṁ śrī-Hosaviḍinoḷ subhaṭaraṁ kond eydidaṁ svarggamaṁ ॥
+
+tanag āṇmaṁ raṇa-dhīran ī-puruṣa-māṇikyam nijāgrātmajar ।
+
+vvinutar mMādaya-Nāyakāriyamanant ī-mūvaram vīra-śā- ।
+
+sanadiṁ svarggaman eydipantu paḍedaḷ Mōcavve sat-putraraṁ ।
+
+Panasōgādhipa-Vāsudēva-śubhakṟit-Tōtayyaṇaṁ susthiraṁ ॥
+
+Panasōgeyalli dharmma-sthānav allad uḷda samasta-bhūmige koṭṭude vṟitti kaṭṭite paṭṭa ...
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1898)</summary>
+
+Praise of Mâdaya-Nâyaka, who fell in fighting the enemy and went to svarga. His younger brother, Nârigaṇa, when Permmâḍi-Dêva gained the victory over the great Hoysaḷa army, at his command fell upon them in Hosavîḍu and went to svarga.
+These three,—the eldest son Mâdaya-Nâyaka, Ariyama (i.e. ? Nâriga), and Tôṭayya, who was in the service of Vâsudêva, the chief of Panasôge,—who by bravery went to svarga, did Môchavve bear.
+Except the land in Panasôge belonging to the temple, all the remaining land was given (? to her)
+</details>

@@ -1,0 +1,9 @@
++++
+title = "Arasibīḍi inscription of Vikramāditya VI, year 31"
+unicode_script = "devanagari"
++++
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.kalyana-calukya.arasibidi-inscription-of-vikramaditya-vi-year-31`](https://indike.org/pramana/inp.epigraphy.deccan.kalyana-calukya.arasibidi-inscription-of-vikramaditya-vi-year-31) · **Language:** `kn` · **Date:** 1106
+- **Published edition:** [No. 5 — (B.K. No. 36 of 1928–29)](/epigraphy_corpora/sii/v15/no_005_b_k_no_36_of_1928_29/)
+
+<div class="js_include" url="/epigraphy_corpora/sii/v15/no_005_b_k_no_36_of_1928_29" newLevelForH1="2"></div>

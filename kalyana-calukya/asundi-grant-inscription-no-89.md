@@ -1,0 +1,17 @@
++++
+title = "Asuṇḍi Grant inscription (No. 89)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.kalyana-calukya.asundi-grant-inscription-no-89`](https://indike.org/pramana/inp.epigraphy.deccan.kalyana-calukya.asundi-grant-inscription-no-89) · **Language:** `kn` · **Date:** 1053
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति समस्तभुवनाश्रय श्रीप्रिथ्वीवल्लभ महाराजा • • • • ⟨२⟩ रमेश्वर परमभट्टारकं सत्याश्रयकुळतिळकं चा[ळु] • • • • • ⟨३⟩ श्रीमत् त्रैलोक्यमल्लदेव[र] विजयराज्यमुत्तरोत्त • • • • • ⟨४⟩ र्द्धमान माचंद्रार्क्कतारं सलुत्तमिरॆ तत्पादपद्मोपजी[वि] • • • • • • ⟨५⟩ [णा]ळंक्रितं सत्यशौचाचारचारि[त्रं] नयविनयशीळ • • • • • • • • ⟨६⟩ • सन्नं सत्ययुधिष्ठिरं शौचगांगेयं नामादिसम • • • • • • • • • • • ⟨७⟩ • श्रीमन्महासाहणाधिवति सौचय्यनायक • • • • • • • • ⟨८⟩ • ळगण भत्तगावॆ ऎलॆयपसुण्डियं दुष्टनिग्रॆ • • • • • • • • ⟨९⟩ दिनाळ्दु सुखदिनिरॆ सकवर्ष ९७५ नॆय विज • • • • • • • • ⟨१०⟩ • कदमावाश्यॆ आदित्यवार सूर्य्यग्रहण • • • • • • • • ⟨११⟩ रेश्वरद देवसिंगि पण्डितर शिष्यं यमनिय • • • • • • • • • ⟨१२⟩ रणमौनानुष्टाणपरायणरप्प धर्म्म • • • • • • • • • ⟨१३⟩ धारापुर्वकं पॊंबुऴ्चद बट्टॆयिं मूड गंगॆ • • • • • • • ⟨१४⟩ यिं तॆंक सर्व्वनमश्यमागॆ श्रीसोमेश्वरदेवर्ग्गॆ गन्ध • • • • • • • ⟨१५⟩ • र्प्पत्तॆंटु गेण ग[ळॆ]यॊळु बिट्ट मत्त र्न्नाल्कु देगुलद • • • • • • ⟨१६⟩ ल्लिय नैष्टिकतपोधनर्ग्गं बिट्ट मत्त र्न्नाल्कु सत्रक्कॆ बिट्ट[म] • • • • • ⟨१७⟩ बाधापरिहारमागॆ बिट्ट मत्त र्प्पन्नॆरडुम नल्लिया • • • • • • • • • • ⟨१८⟩ • ण्णनुं प्रतिपाळिसुवरिन्ती धर्म्ममं कादु नडॆयि • • • • • • • • • ⟨१९⟩ • • • ळं कुरुक्षेत्रदॊळं ब्राह्मणर्ग्गमॆऴ्को • • • • • ⟨२०⟩ • • • विलॆयु नुभयमुखिगॊट्ट पळ • • • • • ⟨२१⟩ • • • • • • तीर्त्थस्थानदॊळु सासिर ब्राह्म • • • • • • ⟨२२⟩ • • • • • • पंचमहापात[क] • • • • • ⟨२३⟩ • • • • • • रादिभिः यस्य • • • • • • ⟨२४⟩ • • • • • • • •
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti samastabhuvanāśraya śrīprithvīvallabha mahārājā • • • • ⟨2⟩ ramēśvara paramabhaṭṭārakaṁ satyāśrayakuḷatiḷakaṁ cā[ḷu] • • • • • ⟨3⟩ śrīmat trailōkyamalladēva[ra] vijayarājyamuttarōtta • • • • • ⟨4⟩ rddhamāna mācaṁdrārkkatāraṁ saluttamire tatpādapadmōpajī[vi] • • • • • • ⟨5⟩ [ṇā]ḷaṁkritaṁ satyaśaucācāracāri[traṁ] nayavinayaśīḷa • • • • • • • • ⟨6⟩ • sannaṁ satyayudhiṣṭhiraṁ śaucagāṁgēyaṁ nāmādisama • • • • • • • • • • • ⟨7⟩ • śrīmanmahāsāhaṇādhivati saucayyanāyaka • • • • • • • • ⟨8⟩ • ḷagaṇa bhattagāve Eleyapasuṇḍiyaṁ duṣṭanigre • • • • • • • • ⟨9⟩ dināḷdu sukhadinire sakavarṣa 975 neya vija • • • • • • • • ⟨10⟩ • kadamāvāśye Ādityavāra sūryyagrahaṇa • • • • • • • • ⟨11⟩ rēśvarada dēvasiṁgi paṇḍitara śiṣyaṁ yamaniya • • • • • • • • • ⟨12⟩ raṇamaunānuṣṭāṇaparāyaṇarappa dharmma • • • • • • • • • ⟨13⟩ dhārāpUrvakaṁ poṁbuḻcada baṭṭeyiṁ mūḍa gaṁge • • • • • • • ⟨14⟩ yiṁ teṁka sarvvanamaśyamāge śrīsōmēśvaradēvargge gandha • • • • • • • ⟨15⟩ • rppatteṁṭu gēṇa ga[ḷe]yoḷu biṭṭa matta rnnālku dēgulada • • • • • • ⟨16⟩ lliya naiṣṭikatapōdhanarggaṁ biṭṭa matta rnnālku satrakke biṭṭa[ma] • • • • • ⟨17⟩ bādhāparihāramāge biṭṭa matta rppanneraḍuma nalliyā • • • • • • • • • • ⟨18⟩ • ṇṇanuṁ pratipāḷisuvarintī dharmmamaṁ kādu naḍeyi • • • • • • • • • ⟨19⟩ • • • ḷaṁ kurukṣētradoḷaṁ brāhmaṇarggameḻkō • • • • • ⟨20⟩ • • • vileyu nubhayamukhigoṭṭa paḷa • • • • • ⟨21⟩ • • • • • • tīrtthasthānadoḷu sāsira brāhma • • • • • • ⟨22⟩ • • • • • • paṁcamahāpāta[ka] • • • • • ⟨23⟩ • • • • • • rādibhiḥ yasya • • • • • • ⟨24⟩ • • • • • • • •
+</details>

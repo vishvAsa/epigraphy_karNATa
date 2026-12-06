@@ -1,0 +1,25 @@
++++
+title = "Medakerepura revenue grant of Kasturi Nayaka (EC 11 Jl 23)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.jagalur.medakerepura-revenue-grant-of-kasturi-nayaka-ec-11-jl-23`](https://indike.org/pramana/inp.epigraphy.deccan.jagalur.medakerepura-revenue-grant-of-kasturi-nayaka-ec-11-jl-23) · **Language:** `kn` · **Date:** 1654
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+namas tuṅga &c. ॥
+
+svasti śrī jayābhyudaya-Śālivāhana-śaka-varuṣaṅgaḷu 1576 Manmatha-saṃvatsara-Caitra-śu 10 lu
+
+śrīman-mahā-nāyakācāryya Kastūri .. .. ... Nāyakaru । Uruvakonde-Bommaiyyage (names of
+
+villages) 5 grāmada madhyadallu । Kaṇakupe-Daḷavāyi Cinnaya pārupatyagāṟa Timmapa । Bommayage
+
+kańke-bhūmi . . . . .! Bommanahaḷḷ . . . . koṭṭa bōjage āya umbaḷy aidu . .
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1903)</summary>
+
+Praise of S'ambhu. (On the date specified), the mahâ-nâyakâchâryya Kastûri ....... Nâyaka gave to Uruvakoṇḍe Bommaiya the revenue of Bommanahaḷḷi, situated in the middle of the five villages (named), the Kaṇakupe daḷavâyi being Chinnaya, and the pârupatyagâra Timnapa.
+</details>

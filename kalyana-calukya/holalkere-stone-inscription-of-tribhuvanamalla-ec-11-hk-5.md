@@ -1,0 +1,35 @@
++++
+title = "Holalkere stone inscription of Tribhuvanamalla (EC 11 Hk 5)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.kalyana-calukya.holalkere-stone-inscription-of-tribhuvanamalla-ec-11-hk-5`](https://indike.org/pramana/inp.epigraphy.deccan.kalyana-calukya.holalkere-stone-inscription-of-tribhuvanamalla-ec-11-hk-5) · **Language:** `kn` · **Date:** 1100
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+śrī- .. rādhara .. ra .... ।
+
+..... Puruṣōttama ........ ।
+
+.. dhareyoḷage .. negaḷda .. ।
+
+Mādhavāya .. namō namō ॥
+
+svasti samasta-bhuvanāśraya śrī-prithvī-vallabha mahārājādhirāja paramēśvara parama-bhaṭṭāraka
+
+Satyāśraya-kuḷa-tiḷaka Cāḷukyā ...... śrīmat-Tribhuvanamalla-Dēvara vijaya ......... pravard-
+
+dhamānam ā-candrā .. .. salutta Kalyāṇa-purada neleviḍinoḷu su...............
+
+............ tam .. ra-Nāyaka ............ bijayaṅ-geydu Poḷalakereya .............
+
+dēvara pū ....... vina lekkade tiṅgaḷṅge .........
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1903)</summary>
+
+Obeisance to Mâdhava-Râya.
+Be it well. When, (with usual Châḷukya titles), Tribhuvanamalla-Dêva's victorious kingdom was extending &c., and he was in the residence of Kalyâṇa-pura, ruling the kingdom in peace and wisdom :—
+. . . . . . . ? Mâra-Nâyaka . . . . paid a visit to Poḷalakere and made a grant of a monthly allowance for the god . . . . . . . . . .
+</details>
