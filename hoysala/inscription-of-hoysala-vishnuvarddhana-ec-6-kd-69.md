@@ -1,0 +1,197 @@
++++
+title = "Inscription of Hoysaḷa Vishṇuvarddhana (EC 6 Kd 69)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.hoysala.inscription-of-hoysala-vishnuvarddhana-ec-6-kd-69`](https://indike.org/pramana/inp.epigraphy.deccan.hoysala.inscription-of-hoysala-vishnuvarddhana-ec-6-kd-69) · **Language:** `kn` · **Date:** 1160
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+śrīmat-parama-gambhīra-syādvādāmōgha-lāñcchanaṁ ।
+
+jīyāt traiḷōkya-nāthasya śāsanaṁ Jina-śāsanaṁ ॥
+
+svasti samadhigata-pañca-mahā-śabda-mahā-maṇḍaḷēśvaranum । Dvārāvatīpura-varādhīśvaranum । Ś'a-
+
+śāṅkapura-ni[vāsa]-Vāsantikā-dēvī-labdha-vara-prasādanum । nijāsi-daṇḍa-khaṇḍita-pracaṇḍa-dāyāda-
+
+num । svētātapatra-śitakiraṇa-vikasita-sakaḷa-jana-nayana-kuvaḷayanum । nija-bhuja-Bhujaṅgarāja-
+
+sandhārita-vasundharā-vaḷayanum । Yadu-kuḷa-kamala-kamalịnī-kamanīya-taruṇa-taraṇiyum । samyakt-
+
+va-cūḍāmaṇiyum । kanaka-dhārā-varṣa-paripūrita-sakaḷa-yācaka-cātaka-cakravāḷa-vāñcchana-
+
+num । śārddūḷa-lāñchananum । Hara-hasita-viśada-kīrtti-varttita-brahmāṇḍanum । maleparoḷ gaṇḍa-
+
+num । mada-mudita-madhukara-nikurumba-cumbita-kaṭa-taṭa-virājamāna-sāmaja-samājanum । male-
+
+rāja-rājanum । Lakṣmīramaṇa-ramaṇīya-caraṇa-sarasiruha-sañcaraṇa-catura-ṣaṭcaraṇanum ।
+
+nija-vijaya-rājya-lakṣmī-maṇimayābharaṇanum । su-kavi-sūkti-saṅkathākarṇṇanōdīrṇṇa-puḷaka-dantu-
+
+rita-kapōḷa-phaḷakanum । nīti-nitambinī-lalāṭa-tiḷakanum । su-rucira-caraṇa-nakhara-maṇi-darppaṇa-
+
+pratiphaḷta-vinata-ripu-nṛpōttaṁāṅganuv । antu pogaḷtegaṁ negaḷtegaṁ janma-bhūmiy āgi ।
+
+madadiṁ mēl ettid ā-Māḷavana padakamaṁ koṇḍavaṁ Cakrakūṭaṁ ।
+
+bedaṟal beṅkoṇḍu Sōmēśvarana karigaḷaṁ koṇḍavaṁ māṇbanē pēḷ- ।
+
+dudan embō geyvud ill end Adigaṇan uṟe beṅkoṇḍu koṇḍaṁ jaya-śrī- ।
+
+sadanaṁ tad-dēśamaṁ tat-Taḷavana-puramaṁ jiṣṇu-Viṣṇu-kṣitīśaṁ ॥
+
+Taḷakāḍoḷ suḷd āḍi tuṅga-nagav app Uccaṅgiyaṁ sārdd anā- ।
+
+kuḷa-cittaṁ Banavāsey āge naḍed ārppiṁ Beḷvalaṁ goṇḍu niś- ।
+
+caḷtaṁ Perddoṟegem sa-tōṣad osed ā-Hānuṅgal oddattu Hoy- ।
+
+saḷa-bhūpāḷana śauryya-siṁhav asuhṛd-bhūpar bhayan-goḷvinaṁ ॥
+
+ant enisid āścaryya-śauryyadiṁ Koṅgu-Naṅgali-Gaṅgavāḍi-Noṇambavāḍi-Banavāse-Hānuṅgallu-Halasi-
+
+ge-Beḷvalav oḷagāgi Kāñciy-ādiyāgi Herddoṟe-paryyantav āda sa . . . . . . saṅgaḷaṁ duṣṭa-nigraha-
+
+śiṣṭa-pratipāḷanaṁ māḍi bhuja-baḷa Vīra-Gaṅga Tribhuvana-malla Hoysaḷa-Viṣṇuvarddhana-Dēva..
+
+. . . . . . . . . . . . rājadhāni-Dōrasamudradoḷu sukha-saṅkathā-vinōdadiṁ rājyaṁ geyyuttum ire tat-pāda-
+
+padmōpajīvi ।
+
+Sarasati ninag initu kaḷā- । pariṇate negaḷd-Ajitasēna-bhaṭṭārakariṁ ।
+
+dorevettu dēviy ādir- । piriyatanaṁ ninnad altud avara mahatvaṁ ॥
+
+sale sand ā-yōgyatey- । aggalisida durddhara-tapō-vibhūtiya pempiṁ ।
+
+Kali-yuga-gaṇadharar embudu । nelan ellaṁ Malliṣēṇa-maladhārigaḷaṁ ॥
+
+āvana viṣayamo paṭu-ta- | rkkāvīḷa-bahu-bhaṅgi-saṅgata Śrīpāla- |
+
+Traividya-gadya-padya-va- | cō-vinyāsaṁ nisargga-vijaya-viḷāsaṁ ||
+
+āḷāpaṁ bēḍa mān mār-maleyad ir ele nīm vādi band irddapaṁ bhū- |
+
+pāḷōdyad-mauḷ-māḷā-viḷasita[. . . . . . . . . . ]padāmbhōja-yugmaṁ |
+
+Cōḷa-kṣatrādi-bhūbhṛt-sabheyoḷu palaraṁ geldu beṅkoṇḍan ī-Śrī- |
+
+pāḷa-Traividya-Devam para-mata-kudharānīka-dambhōḷ-daṇḍaṁ ||
+
+Jina-dharmmāmbara-tigma-rōci su-caritraṁ bhavya-nīrēja-nan- |
+
+dana-mitraṁ mada-māna-māya-vijitaṁ Candraprabhēndrātmajaṁ |
+
+vinayāmbhōnidhi-varddhanaṁ jana-nutaṁ tān endu saṁvarṇṇisal |
+
+muni-nāthaṁ saḷe Vāsupūjyan esedaṁ siddhānta-ratnākaraṁ ||
+
+śrī-Bhūtabaḷ-Puṣpadanta-Bhaṭṭārakariṁ | Samantabhadra-svāmigaḷnd Akaḷaṅka-Dēvariṁ | Va-
+
+kragrīvācāryyariṁ | Vajraṇandi-Baṭṭārakariṁ Kanakasēna-Vādirāja-Dēvariṁ | śrī-Vijaya-Bhaṭṭāraka-
+
+riṁ | Dayāpāḷa-Bhaṭṭārakariṁ | śrī-Vādirāja-Dēvarind | Ajitasēna-Bhaṭṭārakariṁ | Malliṣēṇa-
+
+Maladhāri-svāmigaḷṁ | Śrīpāḷa-Traividya-Dēvariṁ | śrī-Vāsupūjya-Siddhānta-Dēvariṁ | uttarōtta-
+
+ram āgi banda śrīmad-Draviḷa-saṅghad Aruṅgaḷānvayada guḍḍar appa śrīmatu-Nārasiṅgha-Hoysaḷa-
+
+Gāvuṇḍaṁ ||
+
+padan aṟid āse dappisade bēḷpara bēḷpudan ittu sad-guṇā- |
+
+spadan enisalke ninna pesar ēṁ gaḷa Hoysaḷa-Gauṇḍan embudē |
+
+[.. ]Śibiy embudē Khacara-nāyakan embude Cārudattan em- |
+
+bude Baliy embudē Ravitanūbhavan embude Guttan embudē ||
+
+Jina-pati-bhaktiy ānta pati-bhaktiv udārate śakti sajjana- |
+
+[.. ]kṛta-yuktiy ayde guṇav ayde-guṇaṅgaḷan āvagaṁ poga- |
+
+ḷd anavarataṁ nimirccut ire Hoysaḷa-Gauṇḍana citta-vārddhi-var- |
+
+ddhana-kara-candra-lakṣmiy ene baṇṇisal oppade Keḷḷe-Gauṇḍiyaṁ ||
+
+kula-dhātṛīdhara-dhairyyan abdhi-vara-gāmbhiryyaṁ samastāvanī- |
+
+vaḷaya-vyāpita-cāru-kīrtti vanitā-Kāmaṁ guṇa-stōman uj- |
+
+jaḷa-vāṇī-stana-hāran arthy-atisayādhāraṁ karaṁ pempan int |
+
+eḷeyoḷ tāḷdidanō jagan-nuta-guṇaṁ śrī-Kadamba-Śeṭṭi-prabhu ||
+
+ātana citta-priye vi- | khyātiyan ānt Adrisutegam Ambudhisutegaṁ |
+
+Sītā-vadhugaṁ Ratigav a- | d ēteradiṁ Caṭṭiyakkan aggaḷav enipaḷ ||
+
+Ratigav Arundhatigaṁ Sara- | satigaṁ Rēvatigaṁ eseva Pārvvatigaṁ Śrī- |
+
+satigaṁ saman enisi mahā- | sati Caṭṭiyakka toḷagi beḷagidaḷ īḷeyaṁ ||
+
+bhāvakan endu sac-caritran endu samunnatan endu sat-puruṣan endu samujjvaḷa-kīrttiy endu sar-
+
+vvāvani santataṁ sale pogaḷvudu Nanni-Śeṭṭiyaṁ | Lōka-Gāvuṇḍaṅgaṁ Mākave-Gavuṇḍigaṁ huṭṭida
+
+magaḷu Caṭṭave-Gavuṇḍiya magaṁ Hoysaḷa-Gavuṇḍaṁ tamm avvege parōkṣav āgi basadiyaṁ māḍisi-
+
+daṁ | Hoysaḷa-Gavuṇḍanuṁ ūra samasta-praje-gāvuṇḍugaḷuv irddu basadigaṁ dēvālyakkam bhūmi sa-
+
+mānavāgi basadige uttarāyaṇa-saṅkramaṇa-byatīpātadandu Hahōbala-Paṇḍitarige kālaṁ karcci dhārā-
+
+pūrvvakaṁ māḍi koṭṭa gadde salage nālku beddale mattaru nālku mane yeraḍu kaḷan ondu keṟeya
+
+keḷagaṇa tōṇṭa ondu gāṇa ondu || 1082 neya Pramādi-saṁvatsarada Pausya-māsa-uttarāyaṇa-saṅ-
+
+krānti-byatīpātadandu Nārasiṁha-Hoysaḷa-Dēvara kayyalu dhārā-pūrvvakaṁ māḍisi-koṇḍu basadige
+
+bhūmiyam biṭṭaru || (4 lines following contain usual final verses) Kabbaḷya bhūmi-putrakar appa gauḍu-
+
+gaḷa pesaraṁ pēḷve (after a few names) samasta-prajey ellav irddu basadige dhārā-pūrvvakaṁ māḍi-
+
+daru | int ivar-ubhayānumatadim bareda Nelkudareya-ūr-oḍeya Kali-Dēvu Māṇi-vōja ||
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1901)</summary>
+
+Praise of the Jina śâsana. Various titles and epithets of Vishṇuvarddhana.
+
+He seized the central ornament of the neckace of Mâlava, swollen with pride ; terrifying Chakrakûṭa, he pursued and captured Sômêśvara’s
+
+elephants; and then did he stop?—pursuing after Adiga, who hesitated, thinking “He will not do what he says”—he captured his country and his (capital)
+
+Taḷavana-pura, the abode of the goddess of victory.
+
+The lion of the Hoysaḷa king’s valour, having sported in plunder at Talakâḍ, attacked the lofty elephant Uchchaṅgi, calmly marched by Banavâse, with daring seized Beḷvala, and sprang forward with joy to the Perddore unshaken, planting his foot on Hânuṅgal, thus striking fear into the hostile kings.
+
+When, with such astounding valour, the strong-armed Vîra-Gaṅga Tribhuvana-malla Hoysaḷa Vishṇuvarddhana-Dêva, putting down the evil and upholding the good in all the countries beginning from Kañchi as far as the Herddore, including Koṅgu, Naṅgali, Gaṅgavâḍi, Noṇambavâḍi, Banavâse, Hânuṅgal, Halasige and Beḷvala,—was in the capital Dôrasamudra, ruling the kingdom in peace and wisdom:—
+
+A dweller at his lotus-feet,—Sarasvati, so much of whose perfection in the fine arts was derived from the celebrated Ajitasêna-bhaṭṭâraka that you became a goddess: this exaltation is not yours, it is due to his greatness.
+
+Adding to the worth so acquired, by the glory of severe penance, called by all the world the gaṇadhara of the Kali-yuga, was Mallishêṇa-Maladhâri.
+
+Whose opinions would lead him to encounter the skillful oft-refuting logician, S’rîpâla-traividya, commentator on prose and poetry, rejoicing in unbroken victory?
+
+At the courts of the Chôḷa and other kings had he defeated many and put them down, S’rîpâla-traividya-dêva, a thunderbolt to the mountains other creeds.
+
+A brilliant light in the sky of the Jina-dharmma, of good life, a friend to the blessed (and so on), was the son of Chandraprabha, the muninâtha Vâsupûjya, an ocean of the siddhânta.
+
+A lay disciple of the Aruṅgalânvaya of the Dramila-saṅgha, which had come down increasing from Bhûtabali and Pushpadanta-bhaṭṭâraka, from Samantabhadra-svâmi and Akalaṅka-Dêva, from Vakragrîvâchâryya, from Vajranandi-bhaṭṭâraka, and Kanakasêna-Vâdiraja-Dêva, from Vijayabhaṭṭâraka, from Dayâpâla-bhaṭṭâraka, from Vâdirâja-Dêva, from Ajitasêna-bhaṭṭâraka, from Mallishêṇa-Maladhâri-svâmi, from S’rîpâla-traividya-dêva, from Vâsupûjya-siddhânta-dêva,—was Nârasiṅgha-Hoysaḷa-Gâvuṇḍa.
+
+(His praises).
+
+His wife was Keḷḷe-Gauṇḍi. Praise of Kadamba-Seṭṭi, whose wife was Chaṭṭiyakka.
+
+Praise of Nanni-Seṭṭi.
+
+Hoysaḷa-Gavuṇḍa, son of Chaṭṭave-Gavuṇḍi, the daughter born to Lôka-Gâvuṇḍa and Mâkave- Gavuṇḍi, in memory of his mother’s death, erected a basadi, and in the presence of all the residents and farmers of the town, divided certain land (specified) equally to the basadi and the temple, washing the feet of Ahôbala-Paṇḍita.
+
+And (on the date specified) endowed the basadi with land obtained from the hands of Nârasiṃha-Hoysaḷa-Dêva.
+
+(Usual final verses) Here follow names of the farmers of Kabbaḷi.
+
+Written with the approval of both parties by the chief of Nelkudare, Kalidêva Mâṇivôja.
+</details>

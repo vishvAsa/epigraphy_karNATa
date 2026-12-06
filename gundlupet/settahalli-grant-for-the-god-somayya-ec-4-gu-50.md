@@ -1,0 +1,47 @@
++++
+title = "Seṭṭahaḷḷi grant for the god Sōmayya (EC 4 Gu 50)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.gundlupet.settahalli-grant-for-the-god-somayya-ec-4-gu-50`](https://indike.org/pramana/inp.epigraphy.deccan.gundlupet.settahalli-grant-for-the-god-somayya-ec-4-gu-50) · **Language:** `kn` · **Date:** 1488
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+Namas tuṅga-śiraś-cumbi-candra-cāmara-cāravē ।
+
+trailōkya-nagarārambha-mūla-stambhāya Śambhavē ॥
+
+svasti śrī vijayābhyudaya-Śālivāhana-śaka-varuṣa 1400 sanda Kīlaka-saṁvatsarada Kārttika-śu 1 lu
+
+śrīman-mahā-maṇḍalēśvara gēṇaṅka-cakrē . . . . arasaṅka-sūnegāṟa . . . . . . Hanuma javādi . . . . . . .
+
+gaja-bēṇṭekāṟāda vīra-Hanumappa-Oḍeyara kumāra Immaḍi-Rāyara kumāraru Dēvaṇṇa-Oḍeyara tamma
+
+. . . . beddeya Nañja-Rāya-Oḍeyara dharmmadinda Hoyisaṇa-dēśada Komāra-maṭhada Terakaṇāmbīya-
+
+paṭṭaṇadalli āgnēya-bhāgadali prasiddhavāgi nelasidauthā Sōmayya-dēvara aṅga-raṅga-bhōga amṛta-
+
+paḍige Kēte-Daṇāyakara darmadali salūdu yendu ā-Sōmayya-dēvara maṇṭapada munde neḍisi idda
+
+śilā-śāsanadali hogaḷda Seṭṭahaḷya grāmada sarva-sōmyada gade bedalu tōṭa tuḍike haḷ . . . . . . āru
+
+muntāgi . . . . . . sandu bahudu endu Sōmahaḷya catus-sīmēyali liṅga-mudreya sīme-gallugaḷu neṭṭu
+
+iralāgi anantaradali rājika-daivikadinda ā-Seṭṭahaḷya-grāmavanu aramannege . . . . takkoṇḍu . . . . . yalū
+
+nānu ā-Sōmayya-dēvara mundaṇa śilā-śāsanavanū māḍi ā-śāsanavu bahaḷa-kāladd-ādakāraṇa sitilavāg-
+
+iralāgi ā-Seṭṭihaḷḷya-grāmā ā-Sōmayya-dēvara aṅga-raṅga-bhōga-amṛta-paḍīge saluvudu endu ā-
+
+Sōmayya-dēvara śrī-pādake samarpisi ā-dēvara . . . . ya haḷya ūra munde śilā-śāsanavanū hākisi ī-
+
+dharmavu ā-candrārka-sthāyiyāgi naḍeyali endu neḷsi koṭṭa śilā-śāsana (usual final verse and
+
+imprecatory phrases)
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1898)</summary>
+
+Whereas, by the grant of Nañja-Râya-Oḍeyar, younger brother of Dêvaṇṇa-Oḍeyar, the son of Immaḍi-Râya, son of vîra-Hanumappa-Oḍeyar (with titles as in No. 2), the decorations and offerings for the god Sômayya, publicly set up in the south-east quarter of the city of Terakaṇâmbi, belonging to the Komâra-maṭha of the Hoysaṇa country, were to be provided from Kête-Daṇâyaka’s grant ; and whereas in the stone charter set up before the maṇṭapa of that god Sômayya it is declared that the village of Seṭṭahaḷḷi therein praised, with all its taxes and lands, belong to the same, and stones marked with the liṅga were set up at the four boundaries of Sômahaḷḷi :—and whereas, afterwards, by the act of the king and God, that village of Seṭṭahaḷḷi was to be attached to the palace, and I set up a stone charter in front of that god Sômayya, which stone by lapse of time had become ruined;—[now], presenting that village of Seṭṭihaḷḷi at the feet of that god Sômayya, in order that the decorations and offerings of that god Sômayya may be continued as long as sun and moon endure, this stone charter is caused to be set up in front of the village.
+</details>

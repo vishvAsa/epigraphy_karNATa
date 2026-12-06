@@ -1,0 +1,27 @@
++++
+title = "Chennamambapura stone inscription (EC 7 Hl 104)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.honnali.chennamambapura-stone-inscription-ec-7-hl-104`](https://indike.org/pramana/inp.epigraphy.deccan.honnali.chennamambapura-stone-inscription-ec-7-hl-104) · **Language:** `kn` · **Date:** 1685
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+śrī-Vāmana-dēvara mudre-kalu ।
+
+namas tuṅga-&c. ॥
+
+svasti śrī jayābhyudaya-Śālivāhana-śaka-varṣa 1607 Krōdhana-saṁ-Mārgaśira-śu 2 lu Bhāgānagarada
+
+Matu-Śāhaji .. duru-Śāhaji.. Bīrayana Gaṇa-Śāhaji. .. vaḷagaṇa Cennamāmbāpura.. agrahārakke
+
+koṭu nirūpa .. li nirūpa haṇau .. .. pradhāni śāsana-māḍi koṭu catu-śīme .... Vāmana-mudre śilā-
+
+sthāpaneyanu .......anu ॥
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1902)</summary>
+
+Praise of S'ambhu. Be it well. (On the date specified), Matur-Shâhaji of Bhâgânagara, .. duru- Shâhaji, .. Bîraya's Gaṇa-Shâhaji and others granted a nirûpa to the Chennâmâmbâpura agrahâra, giving certain land marked out by stones stamped with the Vâmana.
+</details>
