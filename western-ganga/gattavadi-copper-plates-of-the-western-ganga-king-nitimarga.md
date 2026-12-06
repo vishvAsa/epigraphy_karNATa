@@ -1,0 +1,405 @@
++++
+title = "Gattavadi copper plates of the Western Ganga king Nitimarga Ereganga (EC 12 Pg 269)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.western-ganga.gattavadi-copper-plates-of-the-western-ganga-king-nitimarga`](https://indike.org/pramana/inp.epigraphy.deccan.western-ganga.gattavadi-copper-plates-of-the-western-ganga-king-nitimarga) · **Language:** `sa` · **Date:** 904
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+[II a] .. Nārāyaṇa-caraṇānudhyātaḥ śrīmān Viṣṇugopa-mahādhirājaḥ tat-putras Tryambaka-
+
+caraṇāmbhoruha-rajaḥ-pavitrīkṛtottamāṅgaḥ sva-bhuja-bala-parākrama-kraya-krīta-rājyaḥ Kali-
+
+yuga-bala-paṅkāvasanna-dharmma-vṛṣoddharaṇa-nitya-sannaddhaḥ śrīmān Mādhava-mahādhirājaḥ
+
+tat-putraḥ śrīmat-Kadamba-kula-gagana-gabhastimālinaḥ Kṛṣṇavarmma-mahādhirājasya priya-
+
+bhāgineyo vidyā-vinayātiśaya-paripūritāntarātmā niravagraha-pradhāna-śauryyo vidvatsu prathama-
+
+gaṇyaḥ śrīmān Koṅgaṇi-mahārājaḥ Avinīta-nāmā tat-putro vijṛmbhamāṇa-śakti-trayaḥ Andariy-
+
+Āḷattūr-pPoruḷaṟe-Pernnagarādy-aneka-samara-mukha-makha--huta-prahata--śūra--puruṣa--paśūpa-
+
+hāra-vighasa-vihastīkṛta-Kṛtāntāgni-mukhaḥ Kirātārjjunīya-pañcadaśa-sargga-ṭīkā-kāro [II b]
+
+Durvvinīta-nāmadheyaḥ tasya putraḥ durddānta-vimardda-vimṛdita-viśvambharādhipa-mauli-
+
+mālā-makaranda-puñja-piñjarīkriyamāṇa-caraṇa-yugaḷa-naḷno Muṣkara-nāmadheyaḥ tasya
+
+putraḥ caturddaśa-vidyā-sthānādhigata-vimala-matiḥ viśeṣato'navaśeṣasya nīti-śāstrasya vaktṛ-
+
+prayoktṛ-kuśalo ripu-timira-nikara-nirākaraṇodaya-bhāskaraḥ Śrīvikrama-prathita-nāmadheyaḥ
+
+tasya putraḥ aneka-samara-sampādita-vijṛmbhita-dvirada-radana-kuliśābhighāta-(h)vraṇa samrūḍha-
+
+bhāsvad-vijaya-lakṣaṇa-lakṣīkṛta-viśāla-vakṣasthalaḥ samadhigata-sakala-śāstrārttha-tatvas sa-
+
+mārādhita-trivarggo niravadya-caritaḥ pratidinam abhivarddhamāna-prabhāvo Bhūvikrama-nāma-
+
+dheyaḥ api ..
+
+........ .. pravighaṭita-bhaṭoraḥ-kavāṭotthitāsṛg-
+
+dhārāsvāda-pramatta-dvipa-śata-caraṇa-kṣoda-sammardda-bhīme |
+
+[IV a].. ta-caraṇāravinda-yugaḷo nija-bhuja-virājita-niśita-khaḷga-paṭṭa-samākṛṣṭāniṣṭa-dharā-
+
+pāla-Vallabha-jaya.. samāliṅgita-samara-mukha-sammukhāgata-ripu-nṛpati-gaja-ghaṭā-kumbha-nir-
+
+bhedanoccalita-rakta-cchaṭā-pāṭali....ja-bhuja-stambhaḥ ā-karṇṇa-samākṛṣṭa-cāpa-cakra-
+
+vinirmmukta-nārāca-paramparā-pāta-pātitārāti-maṇḍalo ba .. mara-samārjjita-jaya-patākā-śata-
+
+śabalita-nabhastalaḥ api ca |
+
+yasmin prayātavati kopa-vaśaṃ mahīśe
+
+yānti kṣaṇād ahita-bhūmibhujo raṇāgre |
+
+āntrāvalī-valaya-bhīṣaṇam Antakasya
+
+vaktrāntaraṃ kṣataja-karddama-durnnirīkṣam ||
+
+sa tu śiśirakara-nikara-nirmmala-nija-yaśo-rāśi-viśadīkṛta-daśāśā-cakra ......... lakṣito nira-
+
+pekṣa-paropakāra-sampādanaika-vyasanaḥ pra .. ta-nyāya-ba .... ........ [IV b] .... to
+
+nipuṇaḥ | api ca | sa tu vikhyāta-vimala-Gaṅgānvaya-nabhasthala-gābhastimā ... mahārājādhirāja-
+
+parameśvara-śrī-Śivamāra-Devaḥ Saygoṭṭāpara-nāmā kanīyānuja .. vinyasta ... r jjayāṅganā-sam-
+
+śliṣṭa-vakṣas saṅkṣipta-Kāleya-carito balāt |
+
+Bharata iva kaḷatram medinīm agra ..
+
+prayata-matir agamyām manyate' .. agarhyā |
+
+sa tu sakala-dharāyām dhāriṇīnātha-saṁsat-
+
+prathita-Vijaya . . . . . pi premavān sad-guṇaughaiḥ ||
+
+tat-putraḥ śaśadhara-kara-nikara-viśada-nija-yaśo-rāśi-viśadīkṛta-viśva-viśvambharā-cakravālaḥ sam-
+
+adhigata-sakala-rājya-lakṣmī-samāliṅgitottuṅga-vakṣaḥ api ca |
+
+dāne Kānīnam urvvī-bhara-bharaṇa-vidhau Śeṣam ājau ca Pārttnam
+
+gāmbhīryye vāhinīśaṁ Kali-yuga-caritodanvataḥ śoṣaṇe ca |
+
+dakṣaṁ sad-bāḍavāgniṁ śaraṇam upagatasyāvane vajra-baddhaṁ
+
+prākāram prāṇabhājām sthi[ti]karaṇa-vidhau yaṁ vadanti prajeśam ||
+
+[V a] sa tu Satyavākya-Koṅgaṇivarmma-dharmma-mahārājādhirāja-Rājamalla-prathama-nāmadheyaḥ
+
+tat-putraḥ nija-bhujoddaṇḍa-Mandarācala-pramathita-viśva-vidviḍ-balārṇṇavoddhṛta-rāja-lakṣmī-
+
+samāśliṣṭa-samabhirūḍha-vakṣaḥ api ca |
+
+cāponmukta-śarotkarāgra-pṛṣite caṇḍāsi-vidyut-tatau
+
+kopoddāma-gajendra-nīla-jalade rakta-pravāhāśanau |
+
+bhīme yuddha-ghanāgame haya-mahā-vāte ripūn ūrjjitān
+
+Rājārāmaḍi-nāmni yas samajayad rājāgraṇīr llīlayā ||
+
+Pallava-Rāṣṭrakūṭa-Kuru-Māgadha-Māḷava-vācāḷa-Lāla-san-
+
+ma[. .]Caḷukhya . . . . ja-mahā-nṛpati-pramukhair adhiṣṭhitaṁ |
+
+Vallabha-sainyam unnata-mataṅgaja-vāji-bhaṭākulaṁ ca yas
+
+tal-lalanākṣi-vāri-nivahena samaṁ samare nyapātayat ||
+
+sa tu Nītimārgga-Koṅguṇivarmma-dharmma-mahārājādhi [V b] rājo bhagavad-Arha-bhaṭṭāraka-
+
+caraṇā[ra]vinda-madhupāyamāna-mānasaḥ Eṟeyaṅga-Devaḥ tat-putraḥ samasta-sāmanta-mauli-
+
+mālā-makaranda-rajaś-śabalita-caraṇāravinda-yugaḷas sukhābhigata-samasta-vidyā-vikhyā .. rāt-
+
+mā api ca |
+
+yaḥ prodyat-Kali-kāla-vṛtti-vimukhaḥ kāmaṁ guṇānām gaṇair
+
+Māndhātṛ-pramukhādhirāja .. tais sambhūṣitas sarvvathā |
+
+kopotkhāta-kṛpāṇa-khaṇḍita-ripu-kṣmāpaḥ kula-dyotakṛn
+
+Mārākāratayā manassu vicaran kāntā-janānām bhuvi ||
+
+ime Vaṅgāḥ Pauṇḍrā Magadha-narapāḥ Kośaḷa-nṛpāḥ
+
+amī Kāḷṅgendrā Draviḍa-naranāthās tv asuhṛdaḥ |
+
+viśīrṇṇāś śastraughair nnarapati-vimuktair iti jana(ḥ)-
+
+praśaṁsā yasyālaṁ nija-dhura-. . .. -Remiya-raṇe ||
+
+sa tu Satyavākya-Koṅguṇivarmma-dharṁma-mahārājādhirājo Rājamalla-prathama-nāmā(ḥ)
+
+tasyānujo [VI a] vijita-durjjaya-Rājarājo
+
+Lakṣmīpatir mMuram iva prathitaṁ Harir vvā |
+
+dviṣṭaṁ Mahendram ajayadd Hiriyūri Sūḷūryy
+
+anyatra Sāmiya-raṇe'py atha Būtugendraḥ ||
+
+api ca
+
+kope yaḥ praḷayānalas surakujas tyāge satīṣv Aṅgajaḥ
+
+Sarvvajñas sakaḷāgame gaja-mahā-śāstre Kareṇv-ātmajaḥ |
+
+*Koṅgān vāraṇa-bandha-vāraṇa-karāñ chitvā raṇe pañca-vār-
+
+yyukta-prāktana-yogatāñ kari-gaṇā … grahīd durgrahe ||
+
+tasya sudūrotsārita-sakaḷa-Kāḷeya-kaḷaṅkasya nāma-śravaṇa-mātreṇaī … … ta-garvva-gaḷagraha-
+
+graha-gṛhīta-vigrahi-bhūbhṛn-maṇḍalasya | samasta-śāstrārtthānugāmi-satya ….… rtthasya ,
+
+parama-Jainasya Guṇaduttaraṅgāpara-nāmadheyasya | svasty Amoghavarṣa-śrī-pṛthvī-vallabha-
+
+su .. śubha-lakṣaṇa-nikhiḷāvayava-śobhitāyām | api ca |
+
+āśīrvvāda-paramparā-pariṇatā kalyāṇa-kalyorjjitā
+
+śrī-hrī-kīrtti-viśiṣṭa-śīla-samitau nṛttādi-vidyā-tatau ।
+
+śaktau sidhy-udayā yad-añjala-tatau Candrobbelabbā pṛthu
+
+[VI b] śrī-vadhhvām Eṟegaṅga-bhūtalapatir jjātas suto vā nidhiḥ ॥
+
+sa tu pratipat-kalādhara iva pratidinam askhalo dalayā praṇarddamāna-kalābhir api varddhamānas
+
+sva-pitṛvyeṇa Rājamalla-Devena śrīmad-Eṟeyappa[ḥ]paṭṭa-baddhaḥ api ca
+
+yuddhe nṛ. .. ttritayam anugatāśeṣa-rakṣaṣ-piśācā
+
+yad-yodhais samprahārāt patita-gaja-tater ddhūta-rakta-prasi.. ।
+
+... rakta-vṛṣṭe ciram iva bhavataṟ pāpa-nāśe sva sadyo
+
+dyāgarjjad-bhūta-varggo Hari-kuliśa-hatād bhūbhṛtaḥ.. rato vā ॥
+
+svenāyudhyan-Mahendram Balam iva Balabhid yo jaghānāryy-avāryyam
+
+bhṛtyājñātātma-yuddhaṃ kari-ripu-bala-vikrānti-saṅkṛtta-bhāvaḥ ।
+
+durggāṃs Tipperu-Sūṟūr ggagana-gata-lasat-Peñjaṟūn apradhṛṣyān
+
+nigrāhyān agrahīd yo jhaḍiti parigaḷad-durggavad garvva-jāḷaṃ ॥
+
+tena śarat-samaya-samudita-viśadatara-sisirakiraṇa-kiraṇa-nikāra-nikāra-kāraṇa-paṭutara-yaśaṟ-
+
+payaṟ-payonidhi-nimajjano[n]-majjanomūḷkṛta-sakaḷa-Kaḷ-[VII a] maḷena geya-vādya-nṛtta-vi-
+
+dyopavidyā-Bharatena mahā-vaiyākaraṇa-prāmāṇikena svasti sāmantābhigāmi-kavi-jigīyu-guṇa-
+
+maṇi-vibhūṣaṇa-bhrājamāna-śrīman-Nītimārggeṇa svasti Satyavākya-Koṅguṇivarmma-dharmma-
+
+mahārājādhirāja-Rājamalla-Devānujñayā ॥
+
+Ahicchatrāt Padmodbhava-nilayam āsīd yati-yutād
+
+avāg-deśaṃ pūtaṃ vṛjina-rahitaṃ puṇya-bahulam ।
+
+prakartuṃ prārabhyāgata iva samājaḥ kṛtadhiyāṃ
+
+samāpad viprāṇāṃ mahita-Vanavāsākhya-viṣayaṃ ॥
+
+tatrādhyāsta mahā-grāmaṃ Tāṇagundūru-saṃjñitaṃ ।
+
+sa samājaḥ samagro'pi bahu- padmāsanāspadaṃ ॥
+
+yad-viprādhyayana-dhvana-prahasitaḥ pāpaḥ Kalir ddhvaṃsito
+
+yasminn adhvana dhūma- 'hūmna vapuṣo grāmopakaṇṭhe drumāḥ ।
+
+yaś cānukṣaṇam ātma-śāstra-jaladheḥ pāran vivṛtsūdyata-
+
+vyākhyānādya-ravair mmahārṇṇava-ravaṃ jñātvā sthitas santataḥ ॥
+
+niyatāḥ kāmyā yā vā naimittika-saṃjñitāḥ kriyāsv etāḥ ।
+
+yad-viprecchā-bhraṣṭāḥ pratyādiṣṭāḥ pradṛśyante ॥
+
+tad-grāma-tilaka-bhū [VII b]taḥ Kauśika-gotra.. .. prabhāvā-Pṛthuvāmaḥ ।
+
+Ellaṇa-kulāmbaraṃ pratatinan-nṛpa-mahitaṃ samabhavat pūtaṃ ॥
+
+Viśvāmitrāgham arṣaṇa-pravaras tatra sat-kriyaḥ ।
+
+Tettarīyāhya-śākhātta-caritaḥ pūjitas satāṃ ॥
+
+kaḥ .. Bodhāyanākhyo nirata-nija-matiḥ kāmukaḥ kāmitānām
+
+artthānām nitya-dātyaḥ sakala-jana-nutas sammataḥ pārtthivānām ।
+
+trayyāś śeṣārtha-gantānvita-pada-ya.. -saṃvīta-vaktrāmbujo'bhūt
+
+Dhīvāro Srīdharākhyaḥ śikari-vara iva śrī-dharas sevya-vṛttaḥ ॥
+
+Keśavo'sya tanayaḥ kara......
+
+kāsam ātma-jana-mānasaṃ diśi ।
+
+Pāśivāma viḷasan-nigamārttham
+
+rāsir avyavahitaṃ yajanaṃ abhāt ॥
+
+tat-putras sambhṛto lghāmaḷa-nija-caritaḥ pāpa-hīnātma-cittaḥ
+
+pūjyaḥ pūrṇṇa-tri.. rggas Tridaśa-guru-naya ...... nṛpā.. .. ।
+
+Gaṅgānāṃ rājya-yāna-praṇayana-caturaḥ karṇṇadhāraḥ Kales tu
+
+kālepy amnāna-dhairyyaḥ samajani janatādhāra .. śrī-Śivāryyaḥ ||
+
+Kṛta-yuga-vihita-guṇānām nivaḥas saṁbhūta-Kali-yuge yasmin |
+
+viśrānta-sphurita-maṇi-vrāta ivābdhau mahā-satvaḥ ||
+
+sa tu Kāṇvo mahidevo ... grāsārtthaṁ mahāraṇya-Maṅgaliya Bidirimaṁ Pūḷvaḷḷam Māvamam-
+
+man iti kṣu[VIIIa]dra-nadī-traya-paripūryya- .. -mahā-samudra-parihāsi-mahā-taṭākam kāri-
+
+tavān tat-taṭāka-nāthasya samantataḥ pradeśasya Śiva-Ayyaṁmaṅgaḷaṁ iti nāma-sa[mā]khyātaṁ sa
+
+ca grāmaḥ tena rājñā Eregaṅga-nāmnā sarvvārtthi-jana-manaḥ-prīṇana-dāna-nirata-vṛttitvād abhi-
+
+ṣṭuta-Kāmada-nāmadheyena nirantara-saṁgrāma-nija-bhujārjjita-jaya-patākā-śata-samāvṛta-dig-
+
+antarāḷatvāt samasta-lokopalālita-Jayadaṅkakāra-nāmnā nija-prājñatādhikya-yathā-sthāna-niyojita-
+
+sāmādy-upāyais samadhika-phala-prāpaṇa-paṭiṣṭhair ati-nipuṇaṁ anekadhā nītābhir abhinuta-
+
+tantrāvāpa-siddhi bhir ātmīyeṣu janeṣv anavaratam abhiprāpitodayatvād adhigata-Janodayākhyena
+
+Kali-kāla-malinīkṛtāny api tri-bhuvanāni [VIII b] svakīya-guṇa-vibhūṣaṇa-vibhūṣita-niratiśaya-
+
+śobhām prāpitānīti khyāta-Tribhuvanābharaṇābhidhānena Kāleya-mahā-duṣṭa-nṛpa-kumāra-ma-
+
+lina-vṛttetara-nija-śubhatara-budha-jana-manohara-carita-prabodhana-prakaṭita-saundaryyātiśaya-
+
+tvād abhinuta-Kumāra-beḍeṅga-nāmnā Ka.. -Māḷdūra-viniveśita-vijaya-skandhāvāreṇa ṣaḍ-viṁ-
+
+saty-uttarāṣṭa-śateṣu Saka-varṣeṣv atīteṣu Mārggaśirṣa-māse paurṇṇamāsyām Mṛgaśirasi
+
+nakṣatre Sūryyavāre grahaṇa-velāyām tasmai Śivāryyāya sva-pitāmahāviśeṣa-gauravaṁ sva-
+
+rājya-yānapātra-karṇṇa lhāratvaṁ śubhatara-vṛttatvañ ca tasyāpekṣya so lakaṁ dattaṁ tañ ca
+
+grāmaṁ sa Śivāryyaḥ viṁśaty-uttara-śata-vibhāgaṁ kṛtvā tatra ṣaṣṭi-bhāgān yuktācārebhyo
+
+mahā-Brāhmaṇebhyo'dāt śeṣān bhāgān sva-putra-pautra-bhogyān akarot || (here follow details of
+
+boundaries in the Kannada language)
+
+bahubhir bbasudhā bhuktā rājabhīs *Saka-rājabhiḥ |
+
+yasya [yasya] yadā bhūmis tasya tasya tadā phalaṁ ||
+
+Vramma-svan tu viṣaṁ ghoraṁ na viṣaṁ viṣam ucyate |
+
+viṣam ekākinaṁ hanti Vramma-svam putra-pautrikaṁ ||
+
+saivvān etām bhāvinaḥ pārtthivendrān bhūyo bhūyo yācate Rāma-devaḥ |
+
+sāmānyo'yaṁ dharmma-setuṁ nṛpāṇāṁ kāle kāle pālanīyo bhavadbhiḥ ||
+
+Viśvakarmmācāryyeṇedaṁ śāsanaṁ likhitaṁ
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1904)</summary>
+
+.... meditating on the feet of Nârâyaṇa, was śrîmân Vishṇugôpa-mahâdhirâjaḥ. His son, whose head was purified by the pollen from the lotuses the feet of Tryambaka, having by personal strength and valour purchased his kingdom, daily eager to extricate the ox of merit from the thick mire of the Kali-yuga in which it had sunk, was śrîmân Mâdhava-mahâdhirâjaḥ.
+
+His son, the beloved sister’s son of Kṛishṇavarmma-mahâdhirâja,—who was the sun in the firmament of the Kadamba-kula,—his mind illumined with the increase of learning and modesty, of indomitable bravery, reckoned the first among the learned, was śrîmân Koṅgaṇi-mahârâjaḥ, named Avinîta.
+
+His son, having the three powers of increase, who had brought anxiety to the face of Yama on account of the smallness of the residue left after the countless animals offered to him as a tribute (namely) the brave men consumed in the sacrifice of the face of the many wars waged for Andari, Âlattûr, Poruḷaṟe, Pernnagara and other places, author of a commentary on fifteen sarggas of the Kirâtârjunîya, was named Durvvinîta.
+
+His son, the lotuses whose feet were yellow with the swarming bees the lines of the crowns of savage kings rubbing against one another, was named Mushkara.
+
+His son, of a pure wisdom acquired from his being the abode of fourteen branches of learning, distinguished for his skill among those who teach and practise the science of politics in all its branches, a rising sun in dispersing the clouds of darkness his enemies, had the famous name S'rîvikrama.
+
+His son, whose broad chest bore on itself the tokens of victory in the shining scars of wounds received in many battles inflicted by the tusks darting like lightning of huge elephants, possessed of the essence of all the sciences, having gained the three objects of worldly pursuit, of virtuous life and daily increasing glory, was named Bhûvikrama.
+
+Who, moreover, [had conquered the Pallavêndra king] in a terrible battle [in the place named Vilanda] trodden to dust by the feet of a hundred elephants maddened with streams of blood issuing from the door of the breasts of warriors forced open by all manner of weapons; ....
+
+(3rd plate missing)  ... his two lotus feet ; the sharp bright sword in his arm embraced by the goddess of victory on pulling down his enemy the king Vallabha with its band ; the pillar his arm streaked red with the drops of blood oozing from the temples of the elephants of opposing hostile kings split open in the front of battle ; having his enemies overthrown with showers of arrows from his bent bow drawn back to his ear ; the sky filled with hundreds of banners won by victory in war ; a king who on his becoming angry the hostile kings go in a moment into the mouth of Antaka (Yama), horrid to behold, filled with twining entrails and streams of blood ; lighting up also the ten cardinal points with the glory of his fame as unspotted as the rays of the moon ; distinguished by all the marks of an emperor ; desirous only of benefitting others without seeking any benefit for himself ; having by his administration of justice rooted out the evil practices of the Kali age.
+
+Moreover, a sun in the sky of the renowned and spotless Ganga race, (was) the mahârâjâdhirâja paramêśvara śrî-S'ivamâra-Dêva, with another name Saygoṭṭa.
+
+— He established his younger brother [in the kingdom], whose breast was embraced by the goddess of victory, the (evil) habits of Kali restrained by his power, (who) like Bharata knowing the earth (or land) to be his elder brother’s wife refrained from enjoying her, and was praised also by the kings in all the world, the renowned king Vijayâ[ditya], beloved for his good qualities.
+
+His son, illuminating all the world with the rays of his fame as bright as those of the moon, his high chest embraced by the Lakshmî of all the kingdoms he had conquered, — moreover, in generosity Kânina (Karna), in bearing up the burden of the world Sêsha, and in war Pârttha (Arjuna), in depth the ocean, in drying up the ocean the evil deeds of the Kali-yuga a true submarine fire, a cage of adamant in protecting refugees, a rampart in defending his subjects, — thus do they describe the ruler of his people.
+
+He then (was) Satyavâkya Konganivarmma dharmma-mahârâjâdhirâja, with the first name Râjamalla.
+
+His son, embracing and holding fast to his breast the royal Lakshmî produced from the churning of the ocean the forces of his enemies with the lofty Mandara mountain of his own arm, — who, moreover, with showers of arrows from his bow like a deluge of rain, the flashes of his sword like lightning, the infuriated elephants like rain-clouds, the streams of blood like (the path of) thunderbolts, in a terrible battle resembling the burst of the rains, with a great wind of horses, — the foremost of kings, — defeated as in sport his powerful enemies in (the place) called Râja-
+
+râmadi,—the Vallabha army, which was commanded by the Pallava, Râshṭrakûṭa, Kuru, Mâgadha, Mâḷava, the talkative (vâchâḷa)
+
+Lâḷa, the honoured (saṇma) Châḷukya [prince], and other great kings, with towering elephants and hosts of horse and foot,—he caused to fall down, together with the tears of their company of women ;—Nîtimârgga Koṅgaṇivarmma dharmma-mahârâjâdhirâja, a bee at the lotus feet of the holy Arha-bhaṭṭâraka, Ereyanga-Dêva.
+
+His son, his lotus feet tinted with the honey pollen from the chaplets in the crowns of all the feudatories, famous for all learning acquired without trouble,—moreover, averse from the greatly grown bad character of the Kali time, in every way adorned with the good qualities of Mândhâtṛi and other great kings, the hostile kings being cut down by his sword when drawn in anger, a light to his family, pervading the minds of women in the world in the form of Mârâ (the god of love).
+
+These are the Vaṅgas, Pauṇḍras, the Magadha kings, the Kôśala kings, and these the Kaliṅga kings and Draviḍa kings, his enemies, pierced by the collection of weapons discharged by this king,—thus was he greatly praised by the people for his own fighting in the Rêmiya battle ;—he then (was)
+
+Satyavâkya Koṅgaṇivarmma dharmma-mahârâjâdhirâja, whose first name was Râjamalla.
+
+His younger brother, (who) having conquered Râjarâja difficult to conquer,—even as Lakshmipati the celebrated Mura, or Hari, so conquered his enemy Mahêndra in Hiriyû and Sûḷûr, and also in another place the Sâmiya battle,—was Bûtugêndra.
+
+Moreover, in anger like the fire of the last day, a tree of plenty in giving, to women Aṅgaja (the god of love), omniscient in all learning, in the great science of elephants the son of Karênu, he five times overcame in battle the Kongas who resisted his tying up elephants, and according to ancient customs captured herds of elephants difficult to catch,—put far from him all the evils of the Kali age, from merely hearing his name the evil spirit of pride which had seized by the throat the circle of hostile kings fled,—understanding the meaning of all sciences, in truth . . . . , a parama Jaina,—he had the other name Guṇaduttaraṅga.
+
+By whom,—Be it well. Amôghavarsha-śrî-prithvî-vallabha's daughter of auspicious qualities, beautiful in all her person, reared with a succession of blessings, grown great from an auspicious family, possessed of fortune, modesty, fame and all virtue, skilled in dancing and other accomplish ments, success in affairs in her hand,—Chandrobbelabbâ, was the distinguished wife from whom theking Ereganga was born as a son or treasure.
+
+He daily increased in wisdom as the moon its rays, and by his uncle (pitṛivya, father's brother)
+
+Râjamalla-Dêva, was crowned as Eṛeyappa. Moreover, in battle, seeing the streams of blood from the hosts slain by his forces, the pis'âchas exclaimed—our sin of many days is now washed away,— while the slain bodies of mighty elephants appeared like the mountains whose wings were cut off by the discus of Indra.
+
+Mahêndra, who made war against him,—even as Balabhit (Iidra) slew Bala, so he slew, invincible by his enemies, though he had learned from his servants the orders for the battle,—having strength and courage surpassing that of a lion, he quickly captured the forts of Tippêru, Sûgûr, and Penjaru, which was praised up to the skies,—and brought down the pride of the hill-forts.
+
+By him,—whose surpassing fame, in brightness the autumn moon, was like an ocean in which the evil practices of the Kali age were drowned ; a Bharata in knowledge of singing, playing the drum, dancing and associated arts; a distinguished grammarian,—Be it well.
+
+Followed by feudatories, adorned with the gems of good qualities, praised by the poets,—by Nitimârgga—at the command of—Be it well.
+
+Satyavâkya Koṅguṇivarmma dharmma-mahârâjâdhirâja Râjamalla-Dêva,—
+
+From Ahichchhatra, the abode of yatis, in which was the temple of Padmôdbhava (Brahmâ), there came originally to the south country, in order to make it pure, free from sin, and filled with merit, companies of learned Brahmans, to the honoured district (vishaya) named Vanavâsi.
+
+There the whole company settled in the great village called Tânagundûr, where were many lotus ponds.
+
+From the sound of the recitation (of the vêdas) by which Brahmans the sinner Kali was bought to shame and slain; by the smoke of whose sacrifices the trees of that village appeared of the colour of smoke.
+
+Which (company) also was every moment striving to reach the farther shore of the ocean of the science of spirit, and the noise from the continual repetition of commentaries on it was like the roar of the great ocean.
+
+Distinguished was it for the (performance of the) daily, voluntary and necessary rites, which, even without the intention of the Brahmans, were witnessed again and again (as if spontaneous).
+
+A glory to that village, of the Kauśika-gôtra, of great renown, was Pṛithuvâma, born in the famous Ellana-kula, honoured by kings, pure.
+
+He was of the Viśvâmitrâghamarshana-pravara, and performer there of the rites, follower of the śâkhâ called Tettarîya, honoured by the good.
+
+He who was a Bôdhâyana, ever of self-possessed wisdom, ever giving away things that were asked for, praised by all people, agreeable to kings, well versed in the whole meaning of the three vêdas, his lotus mouth adorned with suitable and grammatical words,—was Dhîvâma, named S'rîdhara, like a great mountain bearing wealth (s'rî dhara), of honourable character.
+
+Kêśava his son, enlightening the minds of his own people, was Pâśivâma, acquainted with the meaning of all the nigamas, and distinguished for the performance of all the sacrifices.
+
+His son, of pure character, free from sin, the supreme spirit in his mind, worthy of worship, having fully realized the three objects of human desire, in policy like the guru of the gods (Brihaspati), which he imparts to kings, a skilful pilot in steering the ship the kingdom of the Gaṅgas, even in the Kali age not losing his courage,—S'ivâryya, was born a refuge for all people, above the reach of slander, an abode in the Kali age of all the good qualities of the Kṛita age, the chief possessor of rare great qualities like mighty fishes found only in the deep ocean.
+
+This Kâṇva Brahman, for the food of .......... made a big tank, which, fed by the three small rivers Bidirima, Pâḷivaḷḷa, and Mâvamamma, from the great Mangali forest, put to shame the great ocean.
+
+And to the tract around that lordly tank he gave the name S'iva-Ayyaṁangala.—
+
+That village, his king named Ereganga,—who, from his mind being ever intent on gratifying the desires of the people, was honoured with the name Kâmada; from all the points of the compass being filled with the flags of victory won by his own arm in incessant wars, was honoured by all the world with the name Jayadankakâra; from promoting the welfare of his people by well devised schemes prepared by his great wisdom, the results of which he exactly calculated and foresaw, was called Janôdaya; from adorning the three worlds with the virtues which had been lost in the Kali age, had acquired the name Tribhuvanâbharaṇa; from the beauty of the character pleasing to the wise with which he counteracted the evil courses of the wicked princes of the Kali age, was renowned by the name Kumâra-beḍenga;—eight hundred and twenty six S'aka years having expired, in the month Mârggaśîrsha, on full moon day, under the constellation Mṛigaśira, on Sunday, at the time of an eclipse,—to that S'ivâryya,—observing that he paid the same honour to him as was paid to his grandfather, his skill in steering the ship of his own State, and his excellent character,— granted, with (pouring of) water.
+
+And that village that S'ivâryya having made into one hundred and twenty shares, gave sixty to worthy Brahmans, and retained the remainder for the enjoyment of his sons and grandsons.
+
+Boundaries. Usual imprecatory and benedictive verses.
+
+By Viśvakarmma was this śâsana written (or engraved).
+</details>

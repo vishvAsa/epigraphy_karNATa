@@ -1,0 +1,17 @@
++++
+title = "Kondapalli inscription (No. 661)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.varia.kondapalli-inscription-no-661`](https://indike.org/pramana/inp.epigraphy.deccan.varia.kondapalli-inscription-no-661) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ श्रीणां सम्ड़्द्दिं ⟨२⟩ वितनोतु शाश्वती[ं] ॥ ⟨३⟩ कल्याणायास्तु ⟨४⟩ वो नित्यं कल्यमूर्तिर्गणाधिप[ः] ⟨५⟩ करस्समगमद्यस्य जगज्जलजना- ⟨६⟩ ळतां || १ || अभूद्विधाता जग- ⟨७⟩ तां विधाता | ⟨८⟩ श्रीमानत्रिर्विलोचनो- ⟨९⟩ दितसुधाभानोः ⟨१०⟩ कुले कीर्त्तिमान् सं- ⟨११⟩ जातो भुवि विष्णुव- ⟨१२⟩ र्धनन्ड़्पो यः ⟨१३⟩ सर्वलोकाश्रयः ⟨१४⟩ तद्वंशे धरणीव- ⟨१५⟩ राहबिरुदे ⟨१६⟩ चाळुक्यभीमां- ⟨१७⟩ चिते भूपाला ⟨१८⟩ बहवो बभू- ⟨१९⟩ वुरमला भू- ⟨२०⟩ षायमाणा भुवः || ⟨२१⟩ तेष्वासीत्क- ⟨२२⟩ रवालभैरवम- ⟨२३⟩ हाकीर्ति[ः] प्र- ⟨२४⟩ तापोज्वलो ⟨२५⟩ यॆऱ्ऱक्ष्माप- ⟨२६⟩ तिरुन्नतोन्न- ⟨२७⟩ तगुणस्तस्या- ⟨२८⟩ त्मज[ः*] श्रीनिधिः । श्री- ⟨२९⟩ सिंहक्षितिपो ⟨३०⟩ बिभर्ति धरणी- ⟨३१⟩ ं श्रीशिंगमांब्बा- ⟨३२⟩ सुतः शौर्यैः ⟨३३⟩ दूरितवैरिराज- ⟨३४⟩ निकरो यस्त्याग- ⟨३५⟩ भोगोन्नतः || ⟨३६⟩ आनंदे चापवेद्ये श- ⟨३७⟩ कशरदि दिने नाट्यवे- ⟨३८⟩ दार्थरुष्ट्यै ज्ये- ⟨३९⟩ ष्टमासे व्ड़्- ⟨४०⟩ षस्थे सवि- ⟨४१⟩ तरि [धि]षणोल्ला- ⟨४२⟩ निते सिंहलग्ने । ⟨४३⟩ ताराया- ⟨४४⟩ मुत्तरा[या]- ⟨४५⟩ ं शशिसुतदिवसे ⟨४६⟩ सिद्धियोगे दशम्या[ं*] ⟨४७⟩ श्रीधर्मेशाय ⟨४८⟩ सिंहक्षितिपति- ⟨४९⟩ रददात्सर्व- ⟨५०⟩ भोगाय ⟨५१⟩ भूमिं || ३ || ⟨५२⟩ स्वस्ति ॥ श्रीशकवरु- ⟨५३⟩ षंबुलु १४१६ ⟨५४⟩ नेंटि आन- ⟨५५⟩ ंदसंपत्सर ज्ये- ⟨५६⟩ ष्ठ शु १० गु श्री- ⟨५७⟩ धर्मेश्वरलिंगा- ⟨५८⟩ नकु सोमकु- ⟨५९⟩ लेश्वर सर्वलो- ⟨६०⟩ काश्रय श्रीविष्णु- ⟨६१⟩ वर्धनमहा- ⟨६२⟩ राजुलैन श्रीकु- ⟨६३⟩ मारयॆऱ्ऱभू- ⟨६४⟩ पतिकुंनु श्रीशिंग- ⟨६५⟩ मांबकुंनु सुपु- ⟨६६⟩ त्रुलैन श्रीशिंगरा- ⟨६७⟩ जमहापात्रुलु ⟨६८⟩ उमामहेश्वर- ⟨६९⟩ प्रीतिगानुंनु तमकु ⟨७०⟩ आयुरारोग्यै- ⟨७१⟩ श्वर्याभिव्ड़्- ⟨७२⟩ द्धिगानुंनु ⟨७३⟩ समर्प्पणं चेसिन भो[गं]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śrīṇāṁ samṛddiṁ ⟨2⟩ vitanōtu śāśvatī[ṁ] [||*] ⟨3⟩ kalyāṇāyāstu ⟨4⟩ vō nityaṁ kalyamūrtirgaṇādhipa[ḥ] ⟨5⟩ karassamagamadyasya jagajjalajanā- ⟨6⟩ ḷatāṁ || 1 || Abhūdvidhātā jaga- ⟨7⟩ tāṁ vidhātā | ⟨8⟩ śrīmānatrirvilōcanō- ⟨9⟩ ditasudhābhānōḥ ⟨10⟩ kulē kīrttimān saṁ- ⟨11⟩ jātō bhuvi viṣṇuva- ⟨12⟩ rdhananṛpō yaḥ ⟨13⟩ sarvalōkāśrayaḥ ⟨14⟩ tadvaṁśē dharaṇīva- ⟨15⟩ rāhabirudē ⟨16⟩ cāḷukyabhīmāṁ- ⟨17⟩ citē bhūpālā ⟨18⟩ bahavō babhū- ⟨19⟩ vuramalā bhū- ⟨20⟩ ṣāyamāṇā bhuvaḥ || ⟨21⟩ tēṣvāsītka- ⟨22⟩ ravālabhairavama- ⟨23⟩ hākīrti[ḥ] pra- ⟨24⟩ tāpōjvalō ⟨25⟩ yeṟṟakṣmāpa- ⟨26⟩ tirunnatōnna- ⟨27⟩ taguṇastasyā- ⟨28⟩ tmaja[ḥ*] śrīnidhiḥ [|*] śrī- ⟨29⟩ siṁhakṣitipō ⟨30⟩ bibharti dharaṇī- ⟨31⟩ ṁ śrīśiṁgamāṁbbā- ⟨32⟩ sutaḥ śauryaiḥ ⟨33⟩ dūritavairirāja- ⟨34⟩ nikarō yastyāga- ⟨35⟩ bhōgōnnataḥ || ⟨36⟩ Ānaṁdē cāpavēdyē śa- ⟨37⟩ kaśaradi dinē nāṭyavē- ⟨38⟩ dārtharuṣṭyai jyē- ⟨39⟩ ṣṭamāsē vṛ- ⟨40⟩ ṣasthē savi- ⟨41⟩ tari [dhi]ṣaṇōllā- ⟨42⟩ nitē siṁhalagnē [|*] ⟨43⟩ tārāyā- ⟨44⟩ muttarā[yā]- ⟨45⟩ ṁ śaśisutadivasē ⟨46⟩ siddhiyōgē daśamyā[ṁ*] ⟨47⟩ śrīdharmēśāya ⟨48⟩ siṁhakṣitipati- ⟨49⟩ radadātsarva- ⟨50⟩ bhōgāya ⟨51⟩ bhūmiṁ || 3 || ⟨52⟩ svasti [||*] śrīśakavaru- ⟨53⟩ ṣaṁbulu 1416 ⟨54⟩ nēṁṭi Āna- ⟨55⟩ ṁdasaṁpatsara jyē- ⟨56⟩ ṣṭha śu 10 gu śrī- ⟨57⟩ dharmēśvaraliṁgā- ⟨58⟩ naku sōmaku- ⟨59⟩ lēśvara sarvalō- ⟨60⟩ kāśraya śrīviṣṇu- ⟨61⟩ vardhanamahā- ⟨62⟩ rājulaina śrīku- ⟨63⟩ mārayeṟṟabhū- ⟨64⟩ patikuṁnu śrīśiṁga- ⟨65⟩ māṁbakuṁnu supu- ⟨66⟩ trulaina śrīśiṁgarā- ⟨67⟩ jamahāpātrulu ⟨68⟩ Umāmahēśvara- ⟨69⟩ prītigānuṁnu tamaku ⟨70⟩ Āyurārōgyai- ⟨71⟩ śvaryābhivṛ- ⟨72⟩ ddhigānuṁnu ⟨73⟩ samarppaṇaṁ cēsina bhō[gaṁ]
+</details>

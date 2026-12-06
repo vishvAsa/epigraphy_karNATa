@@ -1,0 +1,17 @@
++++
+title = "Kannelūru land grant inscription (No. 221) of the time of Achyutadēva"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.vijayanagara.kanneluru-land-grant-inscription-no-221-of-the-time-of`](https://indike.org/pramana/inp.epigraphy.deccan.vijayanagara.kanneluru-land-grant-inscription-no-221-of-the-time-of) · **Language:** `und` · **Date:** 1539
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ सुभमस्तु ॥ स्वस्ति श्री जयाभ्युदय शालिवाहन शकवरुषंबुलु ⟨२⟩ १४६२ अगुनेंटि विकारि संवत्सर कार्तिक शु १२ लु श्रीमंन्म- ⟨३⟩ हाराजाधिराज राजपरमेश्वर श्री वीरप्रताप श्रीवीर अच्यु- ⟨४⟩ तदेव महारायलु विद्येनगरमंदु रत्न सिंहासनारूढु- ⟨५⟩ डै पृथिवि राज्यं सेयुचुंड्डगानु वाकिटि सिरप्रतानुलयिन ⟨६⟩ रायलकु मरंदुतुलैन श्रीमंन्महामंडलेश्वर सलक- ⟨७⟩ राजु पेद तिरुमलय्य देवमहाराजुलु गोडुगु मऱिबू- ⟨८⟩ मिनायनि कुमार चिनपापिना[य*]निकि यिचिन भूदान धर्म शा- ⟨९⟩ सनक्रममेट्लंननु अच्युतरायमहारायलु माकु ना- ⟨१०⟩ यंकरानकु पालिंचिन चेरुनूरि सिमलोनि कंनेलूरने ग्रा- ⟨११⟩ माननु नीवु वूरि मुंद[र] नडभावि त्रव्विंचि रातिकट्टं गटिंचि ⟨१२⟩ पंड्लवनमु वेयिंचिन निमित्यं आग्रामान तूर्पु नडिमि रेग- ⟨१३⟩ टि चेनु केसरिपाटि चेनु ख १ न्नु यी वनं वेशिन वेलिपाटि चेनु • १ न्नु • • ⟨१४⟩ • • वेलिपाटि चेनु ख १७१ न्नु • • • ततातिधि पुण्यकालमंदु ⟨१५⟩ तुंगभद्रातीरभास्करक्षेत्र विरूपाक्ष विठलेश्वरुल संनि ⟨१६⟩ धिनि तनतंड्रि सलकराजुंगारिकि पुंण्यंगानु धरवोसि यिस्ति ⟨१७⟩ [मि] गनक यी चेनु पुत्र पौत्र पारं पर्यमयि • आचंद्रा- ⟨१८⟩ क्कस्तायिगानु अनुभविंच्चेदि ब्रतिकेदि यीधर्मानकु यव्वरु ⟨१९⟩ दप्पिरि वारु गंगकर्तनु गोब्रांह्मल वधिंचिन पापान पोतुरु ⟨२०⟩ अनि यिचिन भूदान धर्म्म शासनं ॥ दानपालनयोर्मध्ये दा- ⟨२१⟩ नाच्छेयोनुपालनं दानात् स्वर्ग्गमवाप्नोति पालनादच्युतं प- ⟨२२⟩ दं स्वदत्ता द्विगुणं पुण्यं । परदत्तानु पालनं । [परदत्ता] ⟨२३⟩ [नुपालनं] । परदत्तापहारेण स्वदत्तं निष्फलं भवेत् । मंगऌअ ⟨२४⟩ महा श्री श्री श्री जेयुनु ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ subhamastu [||*] svasti śrī jayābhyudaya śālivāhana śakavaruṣaṁbulu ⟨2⟩ 1462 Agunēṁṭi vikāri saṁvatsara kārtika śu 12 lu śrīmaṁnma- ⟨3⟩ hārājādhirāja rājaparamēśvara śrī vīrapratāpa śrīvīra Acyu- ⟨4⟩ tadēva mahārāyalu vidyenagaramaṁdu ratna siṁhāsanārūḍhu- ⟨5⟩ ḍai pṛthivi rājyaṁ sēyucuṁḍḍagānu vākiṭi sirapratānulayina ⟨6⟩ rāyalaku maraṁdutulaina śrīmaṁnmahāmaṁḍalēśvara salaka- ⟨7⟩ rāju peda tirumalayya dēvamahārājulu goḍugu maṟibū- ⟨8⟩ mināyani kumāra cinapāpinā[ya*]niki yicina bhūdāna dharma śā- ⟨9⟩ sanakramameṭlaṁnanu Acyutarāyamahārāyalu māku nā- ⟨10⟩ yaṁkarānaku pāliṁcina cerunūri simalōni kaṁnelūranē grā- ⟨11⟩ mānanu nīvu vūri muṁda[ra] naḍabhāvi travviṁci rātikaṭṭaṁ gaṭiṁci ⟨12⟩ paṁḍlavanamu vēyiṁcina nimityaṁ Āgrāmāna tūrpu naḍimi rega- ⟨13⟩ ṭi cēnu kēsaripāṭi cēnu kha 1 nnu yī vanaṁ vēśina velipāṭi cēnu • 1 nnu • • ⟨14⟩ • • velipāṭi cēnu kha 171 nnu • • • tatātidhi puṇyakālamaṁdu ⟨15⟩ tuṁgabhadrātīrabhāskarakṣētra virūpākṣa viṭhalēśvarula saṁni ⟨16⟩ dhini tanataṁḍri salakarājuṁgāriki puṁṇyaṁgānu dharavōsi yisti ⟨17⟩ [mi] ganaka yī cēnu putra pautra pāraṁ paryamayi • Ācaṁdrā- ⟨18⟩ kkastāyigānu Anubhaviṁccēdi bratikēdi yīdharmānaku yavvaru ⟨19⟩ dappiri vāru gaṁgakartanu gōbrāṁhmala vadhiṁcina pāpāna pōturu ⟨20⟩ Ani yicina bhūdāna dharmma śāsanaṁ [||*] dānapālanayōrmadhyē dā- ⟨21⟩ nācchēyōnupālanaṁ dānāt svarggamavāpnōti pālanādacyutaṁ pa- ⟨22⟩ daṁ svadattā dviguṇaṁ puṇyaṁ | paradattānu pālanaṁ | [paradattā] ⟨23⟩ [nupālanaṁ] | paradattāpahārēṇa svadattaṁ niṣphalaṁ bhavēt | maṁgaḷa ⟨24⟩ mahā śrī śrī śrī jēyunu ||
+</details>

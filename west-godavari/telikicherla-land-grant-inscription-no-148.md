@@ -1,0 +1,17 @@
++++
+title = "Telikicherla land grant inscription (No. 148)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.west-godavari.telikicherla-land-grant-inscription-no-148`](https://indike.org/pramana/inp.epigraphy.deccan.west-godavari.telikicherla-land-grant-inscription-no-148) · **Language:** `kn` · **Date:** 1150
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ श्रीमत्तॆलिकि चॆऱुवुन ⟨२⟩ नारायणेश्वर श्री महादेवर- ⟨३⟩ कु मुप्पदिरॆंडु जेन कोलंगॊलचिन ⟨४⟩ जॆनद पॊलमु गॊन सिंग्गमुन- ⟨५⟩ ं बुट्टॆंडु | तमलंपूंडिं ⟨६⟩ बुट्टॆंडु आतर गॊलनंबु- ⟨७⟩ टॆंडु मुडु [·आ]रं बुट्टॆंडु ⟨८⟩ कॊंडपल्लिनि पुट्टॆंडु | पदुपू- ⟨९⟩ ंडिंबुट्टॆंडु चॆनु • • रंबुट्टॆं • ⟨१०⟩ पसुंडूरं बुट्टॆंडु | ऎऱ्ऱ • • ⟨११⟩ रंबुट्टॆंडु | पक्कि ऱॆलंबु[ंट्टॆ]- ⟨१२⟩ ंडु | मंडूरं बुट्टॆंडु | ⟨१३⟩ मरिपूंडिं बुट्टॆंडु | पुट्ट- ⟨१४⟩ बुट्टॆंडु | बड्डपट्टं बुट्टॆंडु ⟨१५⟩ कॊडूरं बुट्टॆंडु | सानि मा- ⟨१६⟩ नि निबंधकाऱ्लजीतलु | मॆर ⟨१७⟩ रि जीतमु रॆंडु माडलकुं- ⟨१८⟩ बॊलमु | पत्रि जीतमु रॆंडु ⟨१९⟩ माडलकुं बॊलमु | मद्दॆल ⟨२०⟩ कानि जीतमु रॆंडु माडल- ⟨२१⟩ कुं बॊलमु आवजकानि ⟨२२⟩ तमु रॆंडु माडलकु बॊल- ⟨२३⟩ मूवंसकानि जीतमु रॆंडु ⟨२४⟩ माडलकुं बॊलमु | सानुल- ⟨२५⟩ कु ऒक्कॊकड्लकु जीतमु माड- ⟨२६⟩ कुं बॊलमुलु | पंचमहाश- ⟨२७⟩ ब्दमुलवारिकिन्नि ऒक्कॊक्कड्ल जीत- ⟨२८⟩ मु माडकुं बॊलमुलु | तनि ⟨२९⟩ पंवालवारिनिं गॊलुपिंचॆमे ⟨३०⟩ नायकुनि जीतमु रॆंडु वु- ⟨३१⟩ ट्लसेनु | नारायणेश्वर श्री महा- ⟨३२⟩ देवरनं जॆंबरिवारयं आलॆमि से- ⟨३३⟩ सिन शिल्पि सूडाचार्य्युनिकिं बु- ⟨३४⟩ ट्टॆंडु सेनु || ई देवर प्रासादम- ⟨३५⟩ ं ब्राकारमुं गोपुरमुंजेसिन ⟨३६⟩ कॊमराचार्य्युनिकिं बुट्टॆंडु ⟨३७⟩ सेनु | ई शासनमुनंदुन्न व्रित्तुलु ⟨३८⟩ ई देवर निबधालवारि जीतालकुं- ⟨३९⟩ नु पॆट्टॆदि दीनिकि ऎव्वरु विलंबमु ⟨४०⟩ सेसिरेनि पॆद्दगंग्गकऱुत वेयि ग- ⟨४१⟩ विलं बॊडिचिन अंत्त पापमुनं बो- ⟨४२⟩ दुरु पॆद्दकॊडुकु कपालमु- ⟨४३⟩ नं गुडिचिन अंत्त पापमु | नि- ⟨४४⟩ धालवारि जीतालु वॆट्टिमि गिरिन- ⟨४५⟩ देवरकु भंडारमु
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śrīmatteliki ceṟuvuna ⟨2⟩ nārāyaṇēśvara śrī mahādēvara- ⟨3⟩ ku muppadireṁḍu jēna kōlaṁgolacina ⟨4⟩ jenada polamu gona siṁggamuna- ⟨5⟩ ṁ buṭṭeṁḍu | tamalaṁpūṁḍiṁ ⟨6⟩ buṭṭeṁḍu Ātara golanaṁbu- ⟨7⟩ ṭeṁḍu muḍu [·ā]raṁ buṭṭeṁḍu ⟨8⟩ koṁḍapallini puṭṭeṁḍu | padupū- ⟨9⟩ ṁḍiṁbuṭṭeṁḍu cenu • • raṁbuṭṭeṁ • ⟨10⟩ pasuṁḍūraṁ buṭṭeṁḍu | Eṟṟa • • ⟨11⟩ raṁbuṭṭeṁḍu | pakki ṟelaṁbu[ṁṭṭe]- ⟨12⟩ ṁḍu | maṁḍūraṁ buṭṭeṁḍu | ⟨13⟩ maripūṁḍiṁ buṭṭeṁḍu | puṭṭa- ⟨14⟩ buṭṭeṁḍu | baḍḍapaṭṭaṁ buṭṭeṁḍu ⟨15⟩ koḍūraṁ buṭṭeṁḍu | sāni mā- ⟨16⟩ ni nibaṁdhakāṟlajītalu | mera ⟨17⟩ ri jītamu reṁḍu māḍalakuṁ- ⟨18⟩ bolamu | patri jītamu reṁḍu ⟨19⟩ māḍalakuṁ bolamu | maddela ⟨20⟩ kāni jītamu reṁḍu māḍala- ⟨21⟩ kuṁ bolamu Āvajakāni ⟨22⟩ tamu reṁḍu māḍalaku bola- ⟨23⟩ mūvaṁsakāni jītamu reṁḍu ⟨24⟩ māḍalakuṁ bolamu | sānula- ⟨25⟩ ku Okkokaḍlaku jītamu māḍa- ⟨26⟩ kuṁ bolamulu | paṁcamahāśa- ⟨27⟩ bdamulavārikinni Okkokkaḍla jīta- ⟨28⟩ mu māḍakuṁ bolamulu | tani ⟨29⟩ paṁvālavāriniṁ golupiṁcemē ⟨30⟩ nāyakuni jītamu reṁḍu vu- ⟨31⟩ ṭlasēnu | nārāyaṇēśvara śrī mahā- ⟨32⟩ dēvaranaṁ jeṁbarivārayaṁ Ālemi sē- ⟨33⟩ sina śilpi sūḍācāryyunikiṁ bu- ⟨34⟩ ṭṭeṁḍu sēnu || Ī dēvara prāsādama- ⟨35⟩ ṁ brākāramuṁ gōpuramuṁjēsina ⟨36⟩ komarācāryyunikiṁ buṭṭeṁḍu ⟨37⟩ sēnu | Ī śāsanamunaṁdunna vrittulu ⟨38⟩ Ī dēvara nibadhālavāri jītālakuṁ- ⟨39⟩ nu peṭṭedi dīniki Evvaru vilaṁbamu ⟨40⟩ sēsirēni peddagaṁggakaṟuta vēyi ga- ⟨41⟩ vilaṁ boḍicina Aṁtta pāpamunaṁ bō- ⟨42⟩ duru peddakoḍuku kapālamu- ⟨43⟩ naṁ guḍicina Aṁtta pāpamu | ni- ⟨44⟩ dhālavāri jītālu veṭṭimi girina- ⟨45⟩ dēvaraku bhaṁḍāramu
+</details>

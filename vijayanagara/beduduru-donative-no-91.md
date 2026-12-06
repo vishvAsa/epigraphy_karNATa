@@ -1,0 +1,17 @@
++++
+title = "Beḍudūru donative (No. 91)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.vijayanagara.beduduru-donative-no-91`](https://indike.org/pramana/inp.epigraphy.deccan.vijayanagara.beduduru-donative-no-91) · **Language:** `und` · **Date:** 1546
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ टि पराभव संवत्स[र मा]- ⟨२⟩ र्गशिर ब २लु श्रीमद्राजा- ⟨३⟩ धिराज राजपरमेश्वर श्री- ⟨४⟩ वीरप्रताप श्रीसदाशिव ⟨५⟩ रायलु देवरायलु ⟨६⟩ विद्यनगरमंदु रत्नसिं- ⟨७⟩ हासनारूढुलै प्रिधिवी सा- ⟨८⟩ म्राज्यंबु शे(से)युचुंडगानु ⟨९⟩ दोमरि सिरिगिरिडि चेनादेवि- ⟨१०⟩ गारि मनुमडु गोपराज- ⟨११⟩ नु पसेल तिपराजु कोडुकु ⟨१२⟩ चिनगंगराजुनु मुरारि पे- ⟨१३⟩ द अरुऌअयकोडुकु तिं- ⟨१४⟩ मराजनु जनलिगुरुंनु गं- ⟨१५⟩ डि कोटसीमलोय संद्याल ⟨१६⟩ तिंमराजुगारु सदाशिव दे- ⟨१७⟩ वमहारायल चातनु शास- ⟨१८⟩ नं पुचुकोनि तमतंड्रि- ⟨१९⟩ पेर सेसिन बेडनूरिकि प्रतिना- ⟨२०⟩ ममयिन नरसिंहापुरं अ- ⟨२१⟩ ग्रहारमंदु कोंडमीदि ⟨२२⟩ तिरुवेंगऌअनाधनिकिनि चेनके- ⟨२३⟩ श्वरुनि महालिंगानिकिनि ⟨२४⟩ यी मूडु देवस्धानालकं[नु*]- ⟨२५⟩ दोंमरिपंन्नु [स]रिगानु धा[र]- ⟨२६⟩ वोसि मा·इरवयिनालुगु ⟨२७⟩ कुलाल विऌअवारिकि पुण्यंगा- ⟨२८⟩ नु चेपनदेशालु चेलियिंचे ⟨२९⟩ इरुवयि नाल्गुकुलाल दोंम- ⟨३०⟩ र्ल वारि पुत्रपौत्रपारंप- ⟨३१⟩ र्यंगानु आचंद्रार्कस्धायि ⟨३२⟩ गानु यी मूडुदेवस्धानालकु ⟨३३⟩ इच्चिन धर्म शासनं यीग्रा- ⟨३४⟩ ममंदु अडकाडिवेसि दु- ⟨३५⟩ निन कांपुलुनु स्तल वज दु- ⟨३६⟩ कुनु येडु १ कि व ग þ इ- ⟨३७⟩ क्षरालनु येनिमिदि ⟨३८⟩ • लुनु इय कटड चे- ⟨३९⟩ • • • दुकु येवरु वक्रिंचि ⟨४०⟩ • • • • • दोमर्ल्ल गाडदुल का- ⟨४१⟩ • • • • • मांसं इच्चिनवारनि ⟨४२⟩ • • • • • मु धारवोस्तिमि इ ⟨४३⟩ • मि • [पंदका]कांपुलु ⟨४४⟩ • • • • • • • • • • ⟨४५⟩ मि धर्मा नकु मा·इरुवैनालु ⟨४६⟩ गु कुलालदोमर्ल लोयवरु त- ⟨४७⟩ पिनानु वांडु देवरदेशालकु वे- ⟨४८⟩ लिकुंडु वारिकि वेलि ॥ यिंदुकु तल्लि- ⟨४९⟩ नि वांडु • • • • • तमकुल • • • ⟨५०⟩ • • • • • चिनवांडु ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ ṭi parābhava saṁvatsa[ra mā]- ⟨2⟩ rgaśira ba 2lu śrīmadrājā- ⟨3⟩ dhirāja rājaparamēśvara śrī- ⟨4⟩ vīrapratāpa śrīsadāśiva ⟨5⟩ rāyalu dēvarāyalu ⟨6⟩ vidyanagaramaṁdu ratnasiṁ- ⟨7⟩ hāsanārūḍhulai pridhivī sā- ⟨8⟩ mrājyaṁbu śē(sē)yucuṁḍagānu ⟨9⟩ domari sirigiriḍi cenādēvi- ⟨10⟩ gāri manumaḍu gōparāja- ⟨11⟩ nu pasela tiparāju koḍuku ⟨12⟩ cinagaṁgarājunu murāri pe- ⟨13⟩ da Aruḷayakoḍuku tiṁ- ⟨14⟩ marājanu janaliguruṁnu gaṁ- ⟨15⟩ ḍi kōṭasīmalōya saṁdyāla ⟨16⟩ tiṁmarājugāru sadāśiva dē- ⟨17⟩ vamahārāyala cātanu śāsa- ⟨18⟩ naṁ pucukoni tamataṁḍri- ⟨19⟩ pēra sēsina beḍanūriki pratinā- ⟨20⟩ mamayina narasiṁhāpuraṁ A- ⟨21⟩ grahāramaṁdu koṁḍamīdi ⟨22⟩ tiruveṁgaḷanādhanikini cenakē- ⟨23⟩ śvaruni mahāliṁgānikini ⟨24⟩ yī mūḍu dēvasdhānālakaṁ[nu*]- ⟨25⟩ doṁmaripaṁnnu [sa]rigānu dhā[ra]- ⟨26⟩ vōsi mā·iravayinālugu ⟨27⟩ kulāla viḷavāriki puṇyaṁgā- ⟨28⟩ nu cepanadēśālu celiyiṁcē ⟨29⟩ Iruvayi nālgukulāla doṁma- ⟨30⟩ rla vāri putrapautrapāraṁpa- ⟨31⟩ ryaṁgānu Ācaṁdrārkasdhāyi ⟨32⟩ gānu yī mūḍudēvasdhānālaku ⟨33⟩ Iccina dharma śāsanaṁ yīgrā- ⟨34⟩ mamaṁdu Aḍakāḍivēsi du- ⟨35⟩ nina kāṁpulunu stala vaja du- ⟨36⟩ kunu yēḍu 1 ki va ga Þ I- ⟨37⟩ kṣarālanu yenimidi ⟨38⟩ • lunu Iya kaṭaḍa cē- ⟨39⟩ • • • duku yevaru vakriṁci ⟨40⟩ • • • • • domarlla gāḍadula kā- ⟨41⟩ • • • • • māṁsaṁ Iccinavārani ⟨42⟩ • • • • • mu dhāravōstimi I ⟨43⟩ • mi • [paṁdakā]kāṁpulu ⟨44⟩ • • • • • • • • • • ⟨45⟩ mi dharmā naku mā·iruvainālu ⟨46⟩ gu kulāladomarla lōyavaru ta- ⟨47⟩ pinānu vāṁḍu dēvaradēśālaku ve- ⟨48⟩ likuṁḍu vāriki veli [||*] yiṁduku talli- ⟨49⟩ ni vāṁḍu • • • • • tamakula • • • ⟨50⟩ • • • • • cinavāṁḍu [||*]
+</details>

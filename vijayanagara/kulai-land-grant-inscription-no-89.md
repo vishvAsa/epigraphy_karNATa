@@ -1,0 +1,17 @@
++++
+title = "Kuḷāi land grant inscription (No. 89)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.vijayanagara.kulai-land-grant-inscription-no-89`](https://indike.org/pramana/inp.epigraphy.deccan.vijayanagara.kulai-land-grant-inscription-no-89) · **Language:** `kn` · **Date:** 1414
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+[फ़िर्स्त् सिदॆ.] ⟨१⟩ स्वस्तिश्री जयाभ्युदय शकवरुष १३३[६] नॆय वर्त्त ⟨२⟩ मान जय संवत्सरद कार्त्तिक शु १ [आ] श्री मन्महा- ⟨३⟩ राजाधिराज राजपरमेश्वर श्री वीर प्रताप देवरा- ⟨४⟩ य महारायर राज्याभ्युदय[दलि] श्रीमन्महा प्र- ⟨५⟩ धानं बयिचय दंणायकर निरूपदिं केसप्प- ⟨६⟩ गळु मंगळूर राज्यवनाळुवलि चित्रपुरद ⟨७⟩ दुर्गा देवतॆय स्तानदलि गंगॆ रामेश्वर • • ⟨८⟩ दे या[डु]व ब्राह्मर भोजनकॆ प्रतिदिन बिं- ⟨९⟩ दकं जन १२ कं परिवारद कयिंद माडिसिद ⟨१०⟩ धर्ंमद विवर चॆंदप [सॆटि] • • हर • • हरि- ⟨११⟩ य तळद ऒळगण हॊस बॆट्टिनलु नडदु बह ⟨१२⟩ भत मू ३[००] कं काटिग ७५० ऱ ठाविनमर [गेणि]- ⟨१३⟩ यिंद गेणि उभयं गेणि [बॆदॆ]कारु नाड ऒळ- ⟨१४⟩ गण [बॆळॆयं किडुवाळ] बळियिंद भत्तमू ⟨१५⟩ २५० [क]ंग • २५ उभयं • • • • • • • • • • ⟨१६⟩ नू परिवारद जीवितक्कॆ प्रतिवरुष १ कं प्रति ज- ⟨१७⟩ न १ कं हुणि • बेळॆय लॆकदलू कंदाचारक्कॆ [ब]- ⟨१८⟩ रसिकॊंडु आ ठाउगळनू धारापूर्व्वकवागि कॊ- ⟨१९⟩ ट्टु आ चंद्रार्कस्तायियागि नडव मरिया- ⟨२०⟩ दॆयलु माडिद धर्म यिधर्मवनू दुर्ग्गा- ⟨२१⟩ देवतॆय समंजस श्रीवरदे[ंद्र तीर्थ] श्रीपा- ⟨२२⟩ दंगळ [क]य्यलु कॊट्टरागि • • तळद • • • • • ⟨२३⟩ हॊस बॆट्टिनलु • मुंनट्टुयिद्द • • • • • गे- ⟨२४⟩ णिन सीमॆय नडिसु • • धर्ंमवनु नडसि • • • ⟨२५⟩ रु यिकल्लु सोमेश्वर [श्री]पादमूलिगळ • ⟨२६⟩ समंजस नडवु[दॆं]दु बरदकल्लु यि ध- ⟨२७⟩ ंर्म्म[कॆ] आरॊब्बरु तप्पि[द]रु गंगॆय- ⟨२८⟩ तटियलि साविर ब्राह्मरू साविर कविलॆ- [सॆचॊन्द् सिदॆ.] ⟨२९⟩ यनु कॊंदपापदलि होहरु • • • • • ⟨३०⟩ • • • • • यि धर्ंम्मवनु पालिसि बहरु ⟨३१⟩ दानपालनयोर्म्मध्ये दाना[त्रे]योनु पालनं ⟨३२⟩ दानास्स्वर्ग्ग मवाप्नोति पालनादच्युतं पदं
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+[First Side.] ⟨1⟩ svastiśrī jayābhyudaya śakavaruṣa 133[6] neya vartta ⟨2⟩ māna jaya saṁvatsarada kārttika śu 1 [ā] śrī manmahā- ⟨3⟩ rājādhirāja rājaparamēśvara śrī vīra pratāpa dēvarā- ⟨4⟩ ya mahārāyara rājyābhyudaya[dali] śrīmanmahā pra- ⟨5⟩ dhānaṁ bayicaya daṁṇāyakara nirūpadiṁ kēsappa- ⟨6⟩ gaḷu maṁgaḷūra rājyavanāḷuvali citrapurada ⟨7⟩ durgā dēvateya stānadali gaṁge rāmēśvara • • ⟨8⟩ dē yā[ḍu]va brāhmara bhōjanake pratidina biṁ- ⟨9⟩ dakaṁ jana 12 kaṁ parivārada kayiṁda māḍisida ⟨10⟩ dharṁmada vivara ceṁdapa [seṭi] • • hara • • hari- ⟨11⟩ ya taḷada Oḷagaṇa hosa beṭṭinalu naḍadu baha ⟨12⟩ bhata mū 3[00] kaṁ kāṭiga 750 ṟa ṭhāvinamara [gēṇi]- ⟨13⟩ yiṁda gēṇi Ubhayaṁ gēṇi [bede]kāru nāḍa Oḷa- ⟨14⟩ gaṇa [beḷeyaṁ kiḍuvāḷa] baḷiyiṁda bhattamū ⟨15⟩ 250 [ka]ṁga • 25 Ubhayaṁ • • • • • • • • • • ⟨16⟩ nū parivārada jīvitakke prativaruṣa 1 kaṁ prati ja- ⟨17⟩ na 1 kaṁ huṇi • bēḷeya lekadalū kaṁdācārakke [ba]- ⟨18⟩ rasikoṁḍu Ā ṭhāugaḷanū dhārāpūrvvakavāgi ko- ⟨19⟩ ṭṭu Ā caṁdrārkastāyiyāgi naḍava mariyā- ⟨20⟩ deyalu māḍida dharma yidharmavanū durggā- ⟨21⟩ dēvateya samaṁjasa śrīvaradē[ṁdra tīrtha] śrīpā- ⟨22⟩ daṁgaḷa [ka]yyalu koṭṭarāgi • • taḷada • • • • • ⟨23⟩ hosa beṭṭinalu • muṁnaṭṭuyidda • • • • • gē- ⟨24⟩ ṇina sīmeya naḍisu • • dharṁmavanu naḍasi • • • ⟨25⟩ ru yikallu sōmēśvara [śrī]pādamūligaḷa • ⟨26⟩ samaṁjasa naḍavu[deṁ]du baradakallu yi dha- ⟨27⟩ ṁrmma[ke] Ārobbaru tappi[da]ru gaṁgeya- ⟨28⟩ taṭiyali sāvira brāhmarū sāvira kavile- [Second Side.] ⟨29⟩ yanu koṁdapāpadali hōharu • • • • • ⟨30⟩ • • • • • yi dharṁmmavanu pālisi baharu ⟨31⟩ dānapālanayōrmmadhyē dānā[trē]yōnu pālanaṁ ⟨32⟩ dānāssvargga mavāpnōti pālanādacyutaṁ padaṁ
+</details>

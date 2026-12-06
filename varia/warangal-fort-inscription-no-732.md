@@ -1,0 +1,17 @@
++++
+title = "Warangal Fort inscription (No. 732)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.varia.warangal-fort-inscription-no-732`](https://indike.org/pramana/inp.epigraphy.deccan.varia.warangal-fort-inscription-no-732) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति ॥ श्रीमन्महामंडलेश्वर काकतीय्य ⟨२⟩ प्रतापरुड्रदेवमहाराजुलु ⟨३⟩ सुखसंकथाविनोदंबुलं प्रि- ⟨४⟩ थ्वीराज्यं चेयुचुंडंगानु ⟨५⟩ प्रमादि संवच्चर चैत्र सुद्ध ⟨६⟩ पंचमि | स | स्वस्ति श्री[म]तु रा[च]- ⟨७⟩ गुरुदेवर सॆं[न्नि]दंदु ⟨८⟩ मंटु अंनयगुडि सह- ⟨९⟩ [स्र]लिंग्ग गणपतीश्वरदेव- ⟨१०⟩ र स्थानापतलु अघोर- ⟨११⟩ शिवाचार्य्यलकुन्नु आ ⟨१२⟩ ब्राह्मलु अय्यपॆद्दिकिन्नि अ- ⟨१३⟩ ंन्नयकुन्नु दोमकुन्नु नर- ⟨१४⟩ हरिकिन्नि सिंगनम[कू]नु ऎ- ⟨१५⟩ चयबीकुंडुंन्नु मुत्या- ⟨१६⟩ लगंन्नयान्नयानु नागर- ⟨१७⟩ मत्तुपय्यानुन्नु गोविंद[दे]- ⟨१८⟩ सिन्नि चिबकुडुंन्नु चलकु- ⟨१९⟩ ल मामसॆट्टि अंन्नु मॊद- ⟨२०⟩ लैन कांपुलु इच्चिन प्रतं ⟨२१⟩ अन्नयगुडि • • • सरिं गणप- ⟨२२⟩ तीश्वरदेव • • • • • जगुऱिचॆ- ⟨२३⟩ ऱुवनकुनु पानुंगट्टि ⟨२४⟩ वदडब • ननु दॆर[वु]चलि पू- ⟨२५⟩ [वुं]तोंट्ट मऱ्तुरनानु अऱुव- ⟨२६⟩ यंदु गट्टुकोनि यिय्यंडु ⟨२७⟩ मॊदलूगानु ऎट्टनु आऱु ⟨२८⟩ माडु देवरकु अरिपट्टु ता- ⟨२९⟩ रं यी अरिपंडि आयायिलि ⟨३०⟩ दाऱदॊड[व] | • • डुमा ऎनमा- ⟨३१⟩ • • • • • ऎव्वारि नड[शि]नानु यि ⟨३२⟩ आऱु माडुन • • [पै]कपॆट्टि सह- ⟨३३⟩ स्रलिंग्गदे • [का]रुण्याननु सेयि[ं]- ⟨३४⟩ च्चि उंडुवारं | यिमेरकु कु- ⟨३५⟩ • वैलु दॊड्लल गन्नि सॆट्टिंगारु | पु- ⟨३६⟩ • बक्किसॆट्टि बुच्चदाल आ[प]- ⟨३७⟩ य | बोजय | गोधुमाव- ⟨३८⟩ ति अन्नय | वीरचंडेश्वरदेवर गु- ⟨३९⟩ [डि] तंमडि केसजीय प्रति संतगौ- ⟨४०⟩ रेश्वरदे[व*]र तम्मडि चिलजीय सनगर- ⟨४१⟩ पुवाड रुद्रेश्वर तंमडि नागजी- ⟨४२⟩ य ब्राह्मलकुंट सोमनाध- ⟨४३⟩ देवर तंम्मडि पॆद्दनूंकजी- ⟨४४⟩ य्य उप्पेसरराडदेवर त- ⟨४५⟩ ंम्मडि लक्कजीय वीरि उबॆया- ⟨४६⟩ न्म्मतिनि राचगुरुदेवर मठ ⟨४७-४८⟩ दमगॆद्.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti [||*] śrīmanmahāmaṁḍalēśvara kākatīyya ⟨2⟩ pratāparuḍradēvamahārājulu ⟨3⟩ sukhasaṁkathāvinōdaṁbulaṁ pri- ⟨4⟩ thvīrājyaṁ cēyucuṁḍaṁgānu ⟨5⟩ pramādi saṁvaccara caitra suddha ⟨6⟩ paṁcami | sa | svasti śrī[ma]tu rā[ca]- ⟨7⟩ gurudēvara seṁ[nni]daṁdu ⟨8⟩ maṁṭu Aṁnayaguḍi saha- ⟨9⟩ [sra]liṁgga gaṇapatīśvaradēva- ⟨10⟩ ra sthānāpatalu Aghōra- ⟨11⟩ śivācāryyalakunnu Ā ⟨12⟩ brāhmalu Ayyapeddikinni A- ⟨13⟩ ṁnnayakunnu dōmakunnu nara- ⟨14⟩ harikinni siṁganama[kū]nu E- ⟨15⟩ cayabīkuṁḍuṁnnu mutyā- ⟨16⟩ lagaṁnnayānnayānu nāgara- ⟨17⟩ mattupayyānunnu gōviṁda[dē]- ⟨18⟩ sinni cibakuḍuṁnnu calaku- ⟨19⟩ la māmaseṭṭi Aṁnnu moda- ⟨20⟩ laina kāṁpulu Iccina prataṁ ⟨21⟩ Annayaguḍi • • • sariṁ gaṇapa- ⟨22⟩ tīśvaradēva • • • • • jaguṟice- ⟨23⟩ ṟuvanakunu pānuṁgaṭṭi ⟨24⟩ vadaḍaba • nanu dera[vu]cali pū- ⟨25⟩ [vuṁ]tōṁṭṭa maṟturanānu Aṟuva- ⟨26⟩ yaṁdu gaṭṭukōni yiyyaṁḍu ⟨27⟩ modalūgānu Eṭṭanu Āṟu ⟨28⟩ māḍu dēvaraku Aripaṭṭu tā- ⟨29⟩ raṁ yī Aripaṁḍi Āyāyili ⟨30⟩ dāṟadoḍa[va] | • • ḍumā Enamā- ⟨31⟩ • • • • • Evvāri naḍa[śi]nānu yi ⟨32⟩ Āṟu māḍuna • • [pai]kapeṭṭi saha- ⟨33⟩ sraliṁggadē • [kā]ruṇyānanu sēyi[ṁ]- ⟨34⟩ cci Uṁḍuvāraṁ | yimēraku ku- ⟨35⟩ • vailu doḍlala ganni seṭṭiṁgāru | pu- ⟨36⟩ • bakkiseṭṭi buccadāla Ā[pa]- ⟨37⟩ ya | bōjaya | gōdhumāva- ⟨38⟩ ti Annaya | vīracaṁḍēśvaradēvara gu- ⟨39⟩ [ḍi] taṁmaḍi kēsajīya prati saṁtagau- ⟨40⟩ rēśvaradē[va*]ra tammaḍi cilajīya sanagara- ⟨41⟩ puvāḍa rudrēśvara taṁmaḍi nāgajī- ⟨42⟩ ya brāhmalakuṁṭa sōmanādha- ⟨43⟩ dēvara taṁmmaḍi peddanūṁkajī- ⟨44⟩ yya Uppēsararāḍadēvara ta- ⟨45⟩ ṁmmaḍi lakkajīya vīri Ubeyā- ⟨46⟩ nmmatini rācagurudēvara maṭha ⟨47-48⟩ Damaged.
+</details>

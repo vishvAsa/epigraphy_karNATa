@@ -1,0 +1,80 @@
++++
+title = "Śāṇigaram Inscription of Bēta I"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.varia.sanigaram-inscription-of-beta-i`](https://indike.org/pramana/inp.epigraphy.deccan.varia.sanigaram-inscription-of-beta-i) · **Language:** `kn` · **Date:** 1050
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+1st Side
+
+1. Svasti ॥ [1*] Samastabhuva-
+
+2. nāśraya-Śrīpr̥-
+
+3. thvivallabha-mahā-
+
+4. rājādhirāja-pa-
+
+5. rameśvara-parama-
+
+6. bhaṭṭārakaṃ Satyāśra-
+
+7. yakulaṭilakaṃ Cā-
+
+8. lukyābharaṇa[m*] Śrī-
+
+9. ma[t*]-Trailōkyama-
+
+10. lladēvara vija-
+
+11. yarājyaṃ-uttarōttar-ābhivṛddhi-
+
+12. pravarddhamānaṃ-a-
+
+13. caṃdrārkatārāṃba-
+
+14. raṃ saluttumire
+
+15. tatpādapadmōpa-
+
+16. jīvi samādhi-
+
+17. tsarada Kārttika-
+
+2nd side
+
+18. gata-paṃcamahā-
+
+19. śabda mahāsā-
+
+20. maṃtaṃ Śrīmat-Trai-
+
+21. lōkyavalla-
+
+22. bha-prasādāsādi-
+
+23. ta-mahāmahi-
+
+24. māspada-parama-
+
+25. māhēśvara-pa-
+
+26. tihita-caritaṃ
+
+27. vinaya-vibhū-
+
+28. ṣaṇa-Śrīman-ma-
+
+29. hāsamaṃta-Kā-
+
+30. katiya-Pōḷa-
+
+31. larasa[r*] Sa(Śa)ka-vari-
+
+32. ṣa
+
+975 neya
+</details>

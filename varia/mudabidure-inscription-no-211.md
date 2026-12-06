@@ -1,0 +1,17 @@
++++
+title = "Mudabidure inscription (No. 211)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.varia.mudabidure-inscription-no-211`](https://indike.org/pramana/inp.epigraphy.deccan.varia.mudabidure-inscription-no-211) · **Language:** `kn` · **Date:** 1406
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ © श्रीमत्परमगंभीरस्याद्वादामोघलांछनं । जीयात्रैलोक्यनाथस्य ⟨२⟩ शासनं जिनशासनं [||] श्रीमन्महाराजाधिराज हरिहरराय- ⟨३⟩ न कुमार श्रीवीरबुक्करायन राज्यकालदॊळु श्रीमन्महाप्रधान ⟨४⟩ जॊंमयदंणायकर प्रधानिकॆयॊळु बाचप्पॊडॆयरु मंगलू- ⟨५⟩ रस्थळव नाळुवल्लि शकवर्ष १३२९ नॆय व्यय संवत्सरद भाद्र- ⟨६⟩ पद शुद्ध १० बुधवारदॊळु अधिकारिगळु नाल्वरु बल्लाळुगळ[य्व]रु हॊर- ⟨७⟩ हिनवरु स्थळद सेनबोवनु अप्पणॆकाऱनॆंबिवरु कूडि पुण्यार्त्थवागि चंडोग्रपार्श्व- ⟨८⟩ देवर श्रीकार्य्यक्कॆ धारापूर्व्वकमागि कॊट्ट क्षेत्रद चतुसीमॆय क्रमंतॆंदॊ- ⟨९⟩ डॆ । कोटेसरसॆट्टिय बॆट्टिंद मूडलु अंकुशवाळद नागरबनदिं तॆंकलु कायरगुंडि- ⟨१०⟩ यिंद पडुवलु तॆंकणदिक्किन लॆक्कद ओजिनकल्लिंद बडगलु यि क्षेत्रवनु पा[र्श्व]पुरवॆंदु ⟨११⟩ हॆसर निट्टु देवर कय्यलि नं[दा]दीविगॆगॆ अरॆहाड ऎंण्नॆय नड·इसुवॆनॆंदु नाडु ⟨१२⟩ नकरदमुंदॆ पॆर्प्पडॆ उत्तमसॆट्टि मूलवागि कॊंडनु । ई भूमिगॆ दुःख ऒसगॆ ⟨१३⟩ नट्टु बॆडु अट्टंतोडियय्दु नोलति[कॆ]ळ[गॊ]डकूडगऱु मेलोग- ⟨१४⟩ र कायि मॆणसु अणिय भत्तबेडॆत्तु बिट्टि बिडार [·ऎ]सिमॊ- ⟨१५⟩ दलादाव बाधॆयू यिल्लॆंदु सर्व्वमान्यवागि यिक्किद शिलाशा- ⟨१६⟩ सन मी देवस्वदॊ ळिळिदु गुडिय कट्ट सल्लदु । मेलिंदाणॆय निक्कसल्लदु । अऱॆ- ⟨१७⟩ कित्तवं गय्नूऱु नॆऱॆकित्तवंगॆ साविर [·अ]रसिन तप्पु देवरसंकेत विदक्कॆ तप्पि- ⟨१८⟩ दवरुळ्ळडॆ पंचमहापातकव माडिदवर पापक्कॆ भाजनरप्परु || ⟨१९⟩ दानपालनयोर्म्मध्ये दानाच्छेयोनुपालनं [|] दानात्सर्ग्गमवाप्नोति पा- ⟨२०⟩ लनादच्युतं पदं || स्वदत्तां परदत्तां वा यो हरेतु वसुंध- ⟨२१⟩ रां । षष्टिवर्षसहस्राणि विष्ठायां जायते क्रिमिः [||] श्रीचंडोग्रपार्श्वनाथाय नमः [||]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ © śrīmatparamagaṁbhīrasyādvādāmōghalāṁchanaṁ [|*] jīyātrailōkyanāthasya ⟨2⟩ śāsanaṁ jinaśāsanaṁ [||] śrīmanmahārājādhirāja harihararāya- ⟨3⟩ na kumāra śrīvīrabukkarāyana rājyakāladoḷu śrīmanmahāpradhāna ⟨4⟩ joṁmayadaṁṇāyakara pradhānikeyoḷu bācappoḍeyaru maṁgalū- ⟨5⟩ rasthaḷava nāḷuvalli śakavarṣa 1329 neya vyaya saṁvatsarada bhādra- ⟨6⟩ pada śuddha 10 budhavāradoḷu Adhikārigaḷu nālvaru ballāḷugaḷa[yva]ru hora- ⟨7⟩ hinavaru sthaḷada sēnabōvanu Appaṇekāṟaneṁbivaru kūḍi puṇyārtthavāgi caṁḍōgrapārśva- ⟨8⟩ dēvara śrīkāryyakke dhārāpūrvvakamāgi koṭṭa kṣētrada catusīmeya kramaṁteṁdo- ⟨9⟩ ḍe [|*] kōṭēsaraseṭṭiya beṭṭiṁda mūḍalu Aṁkuśavāḷada nāgarabanadiṁ teṁkalu kāyaraguṁḍi- ⟨10⟩ yiṁda paḍuvalu teṁkaṇadikkina lekkada Ōjinakalliṁda baḍagalu yi kṣētravanu pā[rśva]puraveṁdu ⟨11⟩ hesara niṭṭu dēvara kayyali naṁ[dā]dīvigege Arehāḍa Eṁṇneya naḍa·isuveneṁdu nāḍu ⟨12⟩ nakaradamuṁde perppaḍe Uttamaseṭṭi mūlavāgi koṁḍanu [|*] Ī bhūmige duḥkha Osage ⟨13⟩ naṭṭu beḍu Aṭṭaṁtōḍiyaydu nōlati[ke]ḷa[go]ḍakūḍagaṟu mēlōga- ⟨14⟩ ra kāyi meṇasu Aṇiya bhattabēḍettu biṭṭi biḍāra [·e]simo- ⟨15⟩ dalādāva bādheyū yilleṁdu sarvvamānyavāgi yikkida śilāśā- ⟨16⟩ sana mī dēvasvado ḷiḷidu guḍiya kaṭṭa salladu [|*] mēliṁdāṇeya nikkasalladu [|*] Aṟe- ⟨17⟩ kittavaṁ gaynūṟu neṟekittavaṁge sāvira [·a]rasina tappu dēvarasaṁkēta vidakke tappi- ⟨18⟩ davaruḷḷaḍe paṁcamahāpātakava māḍidavara pāpakke bhājanarapparu || ⟨19⟩ dānapālanayōrmmadhyē dānācchēyōnupālanaṁ [|] dānātsarggamavāpnōti pā- ⟨20⟩ lanādacyutaṁ padaṁ || svadattāṁ paradattāṁ vā yō harētu vasuṁdha- ⟨21⟩ rāṁ [|*] ṣaṣṭivarṣasahasrāṇi viṣṭhāyāṁ jāyatē krimiḥ [||] śrīcaṁḍōgrapārśvanāthāya namaḥ [||]
+</details>

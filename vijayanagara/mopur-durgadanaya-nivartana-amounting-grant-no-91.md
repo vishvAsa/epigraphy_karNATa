@@ -1,0 +1,17 @@
++++
+title = "Mōpūr durgadaṇāya-nivartana amounting grant (No. 91)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.vijayanagara.mopur-durgadanaya-nivartana-amounting-grant-no-91`](https://indike.org/pramana/inp.epigraphy.deccan.vijayanagara.mopur-durgadanaya-nivartana-amounting-grant-no-91) · **Language:** `te` · **Date:** 1530
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ शुभमस्तु || स्वस्तिश्री जयाभ्युदय शालिवाहन शकव- ⟨२⟩ रुषंबुलु १४५२ अगुनेटि विक्ड़्तिसंवत्सर वैशाख शु ३ आ श्रीम- ⟨३⟩ द्राजाधिराज राजपरमेश्वर श्रीवीरप्रताप श्रीवीर अच्यु- ⟨४⟩ तरायमहारायलु विद्यानगरमंदुनु रत्नसिंहास- ⟨५⟩ नारूडुंडै प्ड़्थ्विसांब्राज्यं चेयुचुंडगानु घंड्डिकोट- ⟨६⟩ सीमलोनि मोपूरि भयिरवेश्वरुनिकि भारद्वाजगोत्रं ⟨७⟩ आश्वलायनसूत्रं रुक्कुशाभाध्यायुलयिन राय- ⟨८⟩ सं कॊंडनुरुसय्यगारि कॊमारुंडु अय्यपरुसुगारु ⟨९⟩ यिचिन दानशास्नक्रममॆट्लंन्ननु | स्वामि मा नायंकुरानकु पालिं- ⟨१०⟩ च नवधरिंचिन घंडिकोटदुर्गानकु चॆल्ले मोंपूरि भयिर- ⟨११⟩ वेश्वरुनिकि चॆले ग्रामालनु येंडु १ कि दुर्गानकु अचेटि दु- ⟨१२⟩ र्ग्गदणायनिवर्तनलु वग २३५ इवे अक्षरालानु यिं- ⟨१३⟩ नूटमुवै·अयिदु वरहालूनु मोंपूरि भयिरवेश्व- ⟨१४⟩ रुनिकि वैशाखशुध मोलकलपुंन्नम रथमहोत्सवानकु ⟨१५⟩ देवुनि अंग्गरंग्गवैभवालकुन्नु मा स्वामि अच्युतरायलकु पु- ⟨१६⟩ ण्यमुंगानु तथातिथि अक्षतदिय पुंण्यकालमंदु सि- ⟨१७⟩ धवटं ज्योति सिधेश्वरुनि संन्निधिनि सहिरंण्योदक दानधारा- ⟨१८⟩ पूर्वकंगानु त्रिवाचिकमुगानु त्रिकरणसुधिगानु धारवो- ⟨१९⟩ सि यिस्तिमि आचंद्रार्कस्थायिगानु चॆल्लिरावलॆननि यिचिन ध- ⟨२०⟩ र्मशासनमु || ई धर्मानकु यॆव्वरु विघ्नमुचेसिनानु वा- ⟨२१⟩ रणासिलोनु गोब्रांह्मंन्नि वधिंचिन दोषानं बोयिन- ⟨२२⟩ वारु गंगलोपलनु कपिलधेनुवुनु चंपिन पापान ⟨२३⟩ बोयिनवारु || स्वदत्ता द्विगुणं पुंण्यं परदत्ता- ⟨२४⟩ नुपालनं । परदत्तापहारेण स्वदत्तं निष्फलं भवेत् || ⟨२५⟩ दानपा[लन]योर्मध्ये दानाच्छ्रेयोनुपालनं । ⟨२६⟩ दाना[त्स्वर्गमवा]प्नोति पा[लनादच्युतं प]दं ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śubhamastu || svastiśrī jayābhyudaya śālivāhana śakava- ⟨2⟩ ruṣaṁbulu 1452 Agunēṭi vikṛtisaṁvatsara vaiśākha śu 3 Ā śrīma- ⟨3⟩ drājādhirāja rājaparamēśvara śrīvīrapratāpa śrīvīra Acyu- ⟨4⟩ tarāyamahārāyalu vidyānagaramaṁdunu ratnasiṁhāsa- ⟨5⟩ nārūḍuṁḍai pṛthvisāṁbrājyaṁ cēyucuṁḍagānu ghaṁḍḍikōṭa- ⟨6⟩ sīmalōni mōpūri bhayiravēśvaruniki bhāradvājagōtraṁ ⟨7⟩ Āśvalāyanasūtraṁ rukkuśābhādhyāyulayina rāya- ⟨8⟩ saṁ koṁḍanurusayyagāri komāruṁḍu Ayyaparusugāru ⟨9⟩ yicina dānaśāsnakramameṭlaṁnnanu | svāmi mā nāyaṁkurānaku pāliṁ- ⟨10⟩ ca navadhariṁcina ghaṁḍikōṭadurgānaku cellē mōṁpūri bhayira- ⟨11⟩ vēśvaruniki celē grāmālanu yēṁḍu 1 ki durgānaku Acēṭi du- ⟨12⟩ rggadaṇāyanivartanalu vaga 235 Ivē Akṣarālānu yiṁ- ⟨13⟩ nūṭamuvai·ayidu varahālūnu mōṁpūri bhayiravēśva- ⟨14⟩ runiki vaiśākhaśudha mōlakalapuṁnnama rathamahōtsavānaku ⟨15⟩ dēvuni Aṁggaraṁggavaibhavālakunnu mā svāmi Acyutarāyalaku pu- ⟨16⟩ ṇyamuṁgānu tathātithi Akṣatadiya puṁṇyakālamaṁdu si- ⟨17⟩ dhavaṭaṁ jyōti sidhēśvaruni saṁnnidhini sahiraṁṇyōdaka dānadhārā- ⟨18⟩ pūrvakaṁgānu trivācikamugānu trikaraṇasudhigānu dhāravō- ⟨19⟩ si yistimi Ācaṁdrārkasthāyigānu cellirāvalenani yicina dha- ⟨20⟩ rmaśāsanamu || Ī dharmānaku yevvaru vighnamucēsinānu vā- ⟨21⟩ raṇāsilōnu gōbrāṁhmaṁnni vadhiṁcina dōṣānaṁ bōyina- ⟨22⟩ vāru gaṁgalōpalanu kapiladhēnuvunu caṁpina pāpāna ⟨23⟩ bōyinavāru || svadattā dviguṇaṁ puṁṇyaṁ paradattā- ⟨24⟩ nupālanaṁ [|*] paradattāpahārēṇa svadattaṁ niṣphalaṁ bhavēt || ⟨25⟩ dānapā[lana]yōrmadhyē dānācchrēyōnupālanaṁ [|*] ⟨26⟩ dānā[tsvargamavā]pnōti pā[lanādacyutaṁ pa]daṁ [||*]
+</details>

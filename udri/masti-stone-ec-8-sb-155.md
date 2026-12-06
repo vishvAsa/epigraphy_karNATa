@@ -1,0 +1,23 @@
++++
+title = "Masti stone (EC 8 Sb 155)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.udri.masti-stone-ec-8-sb-155`](https://indike.org/pramana/inp.epigraphy.deccan.udri.masti-stone-ec-8-sb-155) · **Language:** `kn` · **Date:** 1506
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+Śaka-kālaṃ *sasi-vahni-vēda-Hara-druk-saṅkhyāntadoḷ Krōdhanā- ।
+
+bdakadoḷ Puṣya-viśuddhad ēkādaśadoḷ Gurvvāradoḷ rātriyoḷ ।
+
+sakalātmaṃ Guru-paṇḍitākhya-vara-śiṣyaṃ Malla-gauḍātmajaṃ ।
+
+prakaṭaṃ śrī-Morasāṅkan eydidan *amartyōddurggamaṃ svarggamaṃ ॥
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1904)</summary>
+
+(On the date specified), Paṇḍita-guru's disciple Malla-gauḍa's son, the famous Morasânka, went to the hill of the immortals, to svargga.
+</details>

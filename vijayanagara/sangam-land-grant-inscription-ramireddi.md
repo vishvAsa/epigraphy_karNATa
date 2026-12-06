@@ -1,0 +1,17 @@
++++
+title = "Saṅgam land grant inscription: Rāmireḍḍi"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.vijayanagara.sangam-land-grant-inscription-ramireddi`](https://indike.org/pramana/inp.epigraphy.deccan.vijayanagara.sangam-land-grant-inscription-ramireddi) · **Language:** `te` · **Date:** 1551
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री जयाभ्युदय शालिवाहन शकवर्षंब्बुलु १४७३ अगुनेंटि विरोधिक्ड़्तु संव्व- ⟨२⟩ त्सर चैत्र ब ७ आ | श्रीमद्राजाधिराज राजपरमेश्वर श्री वीरप्रताप श्री सदासि(शि) वदेव- ⟨३⟩ महारायलु विजयनगरमंदु वज्रसिंह्वासनारूढुलै प्रिथिवी साम्राज्य- ⟨४⟩ मु सेयुचुंडंगानु श्रीमन्महामंडलेश्वर रामराजु यरं दिरुमलय्यदे- ⟨५⟩ वमहाराजुलय्यवारि नायंकरानकु चॆल्लि(ल्ले) वुदयगिरि राज्यानकु अधिपति अयिन अ- ⟨६⟩ टुवंटि कलूरि बय(बै)चराजय्यवारिकि पुण्यमुगानु दुव्वूरि कॊंडा मुम्मडिरॆड्डि- ⟨७⟩ ंगारि कॊमारुंडु रामिरॆड्डि संगमेश्वरदेवुनिकि दंडंपॆट्टि समर्प्पिंच्चि यिच्चिन धर्म्म शा- ⟨८⟩ सनक्रममॆट्लन्ननु वुदयगिरि राज्यंलोनि संगामु स्तळमंदुनु तामु वेयिंच्चिन ताड्लवनमुवल्ल वच्चिन • • • ⟨९⟩ टकु रॊखं संगमेश्वरुनि दीपाराधनकु सागेयट्लुगानु धारवोसि समर्प्पिंस्तिमि [|] श्रीमहामंडलेश्वर अप्रती- ⟨१०⟩ [कमल्ल]परिचॆज(परिच्छेदि) मुम्मयदेवचोड महाराजुलुं गारिकि नायंकरानकु चॆल्लिपडशेस्तिमि [|] दुव्वूरि ग्रामान ⟨११⟩ माकु मान्यंगानु मुम्मडि[रॆड्डि]पॆट्टिन वॆलिचेनु वांतपाटि पॊलमे- ⟨१२⟩ र राविगुंट पॊट्लदुऱुणपु अंमन गॊऱितॆंडु वॆलिचेनु आचेनि- ⟨१३⟩ तूर्पु अंचुन गॊऱितॆंडु चेनु कूडानु ना वूरनु रॆंडु ⟨१४⟩ [काल्व] वॆलिचेनु कॊल्लिमिऱ्ऱ • नु माकु पूर्व्वाननुंड्डि सागि- ⟨१५⟩ वच्चे यदुवंड्डि मान्यपुचेनु मऱनूंति पडुमटि चायतों- ⟨१६⟩ प्पु वरिमडि मुप्पयि गुंटलुन्नु आग्रामाने संगां पॊलमेर- ⟨१७⟩ कोटगट्टु वु(·उ)त्तरपु अंच्चुन गॊऱितॆंडु वॆलिचेनु [|] यी रॆंडु ग्रा- ⟨१८⟩ मालु नावूरु कॊल्लिमिर्ल्ल स्तळालवच्चिन धान्यमु संग्गमेश्वर देवुनिकि [·अ]- ⟨१९⟩ म्ड़्तपळ्लकु अयेटट्टुगा नुन्नु ताटिवनं वल्ल वच्चिन फलरॊखं दीपाराध- (थॆ इन्स्च्रिप्तिऒन् ऎन्द्स् हॆरॆ.)
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī jayābhyudaya śālivāhana śakavarṣaṁbbulu 1473 Agunēṁṭi virōdhikṛtu saṁvva- ⟨2⟩ tsara caitra ba 7 Ā | śrīmadrājādhirāja rājaparamēśvara śrī vīrapratāpa śrī sadāsi(śi) vadēva- ⟨3⟩ mahārāyalu vijayanagaramaṁdu vajrasiṁhvāsanārūḍhulai prithivī sāmrājya- ⟨4⟩ mu sēyucuṁḍaṁgānu śrīmanmahāmaṁḍalēśvara rāmarāju yaraṁ dirumalayyadē- ⟨5⟩ vamahārājulayyavāri nāyaṁkarānaku celli(llē) vudayagiri rājyānaku Adhipati Ayina A- ⟨6⟩ ṭuvaṁṭi kalūri baya(bai)carājayyavāriki puṇyamugānu duvvūri koṁḍā mummaḍireḍḍi- ⟨7⟩ ṁgāri komāruṁḍu rāmireḍḍi saṁgamēśvaradēvuniki daṁḍaṁpeṭṭi samarppiṁcci yiccina dharmma śā- ⟨8⟩ sanakramameṭlannanu vudayagiri rājyaṁlōni saṁgāmu staḷamaṁdunu tāmu vēyiṁccina tāḍlavanamuvalla vaccina • • • ⟨9⟩ ṭaku rokhaṁ saṁgamēśvaruni dīpārādhanaku sāgēyaṭlugānu dhāravōsi samarppiṁstimi [|] śrīmahāmaṁḍalēśvara Apratī- ⟨10⟩ [kamalla]pariceja(paricchēdi) mummayadēvacōḍa mahārājuluṁ gāriki nāyaṁkarānaku cellipaḍaśēstimi [|] duvvūri grāmāna ⟨11⟩ māku mānyaṁgānu mummaḍi[reḍḍi]peṭṭina velicēnu vāṁtapāṭi polamē- ⟨12⟩ ra rāviguṁṭa poṭladuṟuṇapu Aṁmana goṟiteṁḍu velicēnu Ācēni- ⟨13⟩ tūrpu Aṁcuna goṟiteṁḍu cēnu kūḍānu nā vūranu reṁḍu ⟨14⟩ [kālva] velicēnu kollimiṟṟa • nu māku pūrvvānanuṁḍḍi sāgi- ⟨15⟩ vaccē yaduvaṁḍḍi mānyapucēnu maṟanūṁti paḍumaṭi cāyatōṁ- ⟨16⟩ ppu varimaḍi muppayi guṁṭalunnu Āgrāmānē saṁgāṁ polamēra- ⟨17⟩ kōṭagaṭṭu vu(·u)ttarapu Aṁccuna goṟiteṁḍu velicēnu [|] yī reṁḍu grā- ⟨18⟩ mālu nāvūru kollimirlla staḷālavaccina dhānyamu saṁggamēśvara dēvuniki [·a]- ⟨19⟩ mṛtapaḷlaku Ayēṭaṭṭugā nunnu tāṭivanaṁ valla vaccina phalarokhaṁ dīpārādha- (The inscription ends here.)
+</details>

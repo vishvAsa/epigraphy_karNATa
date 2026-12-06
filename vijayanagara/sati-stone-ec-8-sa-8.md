@@ -1,0 +1,23 @@
++++
+title = "Sati stone (EC 8 Sa 8)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.vijayanagara.sati-stone-ec-8-sa-8`](https://indike.org/pramana/inp.epigraphy.deccan.vijayanagara.sati-stone-ec-8-sa-8) · **Language:** `kn` · **Date:** 1410
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+namas tuṅga-&c. ॥
+
+Saka-varusa 1332 Virōdhi-saṁvatsarada Phālguṇa-suddha-7 Ā^A Dēva-Rāyaru rājyavan āḷuva-
+
+kāladali Biṟūra Bomma-Gauḍana maganu Mādappanu svarggastan ādanu ātana madavaḷge Masaṇ-
+
+akkanu sahagamanav āḍaḷu maṅgaḷa mahā śrī
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1904)</summary>
+
+Obeisance to S'ambhu &c. (On the date specified), when Dêva-Râya was ruling the kingdom :— Bîrûr Bomma-gauḍa's son Mâdappa went to svargga, and his wife Masanakka performed sahagamana.
+</details>

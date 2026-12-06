@@ -1,0 +1,17 @@
++++
+title = "Ratnagiri donative of the time of viruppanna"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.vijayanagara.ratnagiri-donative-of-the-time-of-viruppanna`](https://indike.org/pramana/inp.epigraphy.deccan.vijayanagara.ratnagiri-donative-of-the-time-of-viruppanna) · **Language:** `ta` · **Date:** 1390
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्तिश्री मकामण्टलीचुरन् अरिरायविपाटऩ् पाचैक्कु तप्पुव ⟨२⟩ रायर कण्टन् अरियण उटैयर् कुमारऩ् विरुप्पण उटैयार् इराच्चियम् पण्णि अरुळा निऩ्ऱ ⟨३⟩ चुक्कुलवरुषत्तु मीऩनायऱ्ऱु पूऱुवपक्कत्तु अट्टमियुम् वियाऴक्किऴमैयुम् पॆऱ्ऱ पुणर्पूचत्तु नाळ् ⟨४⟩ नटुविल् मण्टलत्तु पाल[रै कुटिय] वेलिप्पिळ्ळै तॆय्वनयपट्टऩ् कुलोत्तुङ्कचोऴ पिरमातरायऩेऩ् ⟨५⟩ इराचकॆम्पीर वळनाट्टु चूरलूऱ् कूऱ्ऱत्तु चोऴकुल उत्तमचरुप्पेति मङ्कलत्तु तिरुवातवूर् पॊऩ्मे- ⟨६⟩ य्न्त चोऴप्पिरमारायर् पारिकै ऎऩ्ऩुटऩ् पिऱन्ता कॊटि वयिरङ्कट्टिऩच् चाऩि ऎऩक्कु उतक- ⟨७⟩ पूऱुवमाक पण्णितन्त ऎऩ्ऩुताऩ वॆळ्ळाऩटिमैकळिल् चूटियार् मक्कळ् कुऩ्ऱियार् पिऱ्ऱटियार् नल्लाप्पि- ⟨८⟩ ळ्ळैप्पॆऱ्ऱार् विण्टार्रुम्पर् इवर्कळुम् इवर्कळ् पिळ्ळैकळुक्कुप् पेरन्पेर्त्तिमा उळ्ळवर्कळऩै- ⟨९⟩ वऱ्कुम् उरिमैप्पिऱमाणम् पण्णिक्कुटुत्तु इराचेन्तिरचोऴ पेट्टैयिल् चिलैय् चॆट्टियार् मुऩ्ऩिलैयाक नाऩ् कै- ⟨१०⟩ क्कॊण्ट इराचप- २७० इप्पणम् इरुनूऱ्ऱॆऴुपतुम् पऱ्ऱिक्कॊण्टु तङ्कळुक्कुरित्ताम्पटि तिरुमलैयिल् कल् ⟨११⟩ वॆट्टित्तुक्कुटुत्तेऩ् इतुवे चूलमुम् चुत्तमुमाकवुम् चूटियार् मक्कळ् पेरन्मार् पेर्तिमार् उळ् • • • ⟨१२⟩ रायऩेऩ् इप्पटिक्कु कुलोत्तुङ्कचोऴ मारायऩ् ऎऴुत्तु इप्पटि अऱिवेऩ् वङ्किप्पुऱत्तु आतित्तपट्टऩेऩ् इप्पटि अऱिवेऩ् चितरपट्ट- ⟨१३⟩ ऩेऩ् इप्पटि अऱिवेऩ् आलिक्कॊऩ्ऱै तेवराचपट्टऩेऩ् इप्पटि अऱिवेऩ् माटत्ति चेरङ्कराचपट्ट • • • ⟨१४⟩ रुळिच्चॆयल्पटिक्कु कणक्कु चिङ्कप्पॆरुमाळ् मुऩ्ऩूऱ्ऱुव पिरियऩ् ऎऴुत्तु इप्पटि अऱिवेऩ् तोणै चॆट्टियार् •••••• ⟨१५⟩ ••••• चिवपात चेकरप्पिच्चऩेऩ् इप्पटि अऱिवेऩ् पॊऱ्कोयिल् पट्टऩेऩ् इप्पटि अऱिवेऩ् माणिक्क ••••••पिरियऩ् ⟨१६⟩ इप्पटि अऱिवेऩ् तिरुप्पिरात्तुऱै मुकलियाऩेऩ् पऩ्मायेचुर रक्षैः—
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svastiśrī makāmaṇṭalīcuran Arirāyavipāṭaṉ pācaikku tappuva ⟨2⟩ rāyara kaṇṭan Ariyaṇa Uṭaiyar kumāraṉ viruppaṇa Uṭaiyār Irācciyam paṇṇi Aruḷā niṉṟa ⟨3⟩ cukkulavaruṣattu mīṉanāyaṟṟu pūṟuvapakkattu Aṭṭamiyum viyāḻakkiḻamaiyum peṟṟa puṇarpūcattu nāḷ ⟨4⟩ naṭuvil maṇṭalattu pāla[rai kuṭiya] vēlippiḷḷai teyvanayapaṭṭaṉ kulōttuṅkacōḻa piramātarāyaṉēṉ ⟨5⟩ Irācakempīra vaḷanāṭṭu cūralūṟ kūṟṟattu cōḻakula Uttamacaruppēti maṅkalattu tiruvātavūr poṉmē- ⟨6⟩ ynta cōḻappiramārāyar pārikai Eṉṉuṭaṉ piṟantā koṭi vayiraṅkaṭṭiṉac cāṉi Eṉakku Utaka- ⟨7⟩ pūṟuvamāka paṇṇitanta Eṉṉutāṉa veḷḷāṉaṭimaikaḷil cūṭiyār makkaḷ kuṉṟiyār piṟṟaṭiyār nallāppi- ⟨8⟩ ḷḷaippeṟṟār viṇṭārrumpar Ivarkaḷum Ivarkaḷ piḷḷaikaḷukkup pēranpērttimā Uḷḷavarkaḷaṉai- ⟨9⟩ vaṟkum Urimaippiṟamāṇam paṇṇikkuṭuttu Irācēntiracōḻa pēṭṭaiyil cilaiy ceṭṭiyār muṉṉilaiyāka nāṉ kai- ⟨10⟩ kkoṇṭa Irācapa- 270 Ippaṇam Irunūṟṟeḻupatum paṟṟikkoṇṭu taṅkaḷukkurittāmpaṭi tirumalaiyil kal ⟨11⟩ veṭṭittukkuṭuttēṉ Ituvē cūlamum cuttamumākavum cūṭiyār makkaḷ pēranmār pērtimār Uḷ • • • ⟨12⟩ rāyaṉēṉ Ippaṭikku kulōttuṅkacōḻa mārāyaṉ Eḻuttu Ippaṭi Aṟivēṉ vaṅkippuṟattu Ātittapaṭṭaṉēṉ Ippaṭi Aṟivēṉ citarapaṭṭa- ⟨13⟩ ṉēṉ Ippaṭi Aṟivēṉ Ālikkoṉṟai tēvarācapaṭṭaṉēṉ Ippaṭi Aṟivēṉ māṭatti cēraṅkarācapaṭṭa • • • ⟨14⟩ ruḷicceyalpaṭikku kaṇakku ciṅkapperumāḷ muṉṉūṟṟuva piriyaṉ Eḻuttu Ippaṭi Aṟivēṉ tōṇai ceṭṭiyār •••••• ⟨15⟩ ••••• civapāta cēkarappiccaṉēṉ Ippaṭi Aṟivēṉ poṟkōyil paṭṭaṉēṉ Ippaṭi Aṟivēṉ māṇikka ••••••piriyaṉ ⟨16⟩ Ippaṭi Aṟivēṉ tiruppirāttuṟai mukaliyāṉēṉ paṉmāyēcura rakṣaiḥ—
+</details>

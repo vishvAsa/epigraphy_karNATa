@@ -1,0 +1,211 @@
++++
+title = "Inscription of Hariharēśvara (EC 6 Kp 53)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.vijayanagara.inscription-of-hariharesvara-ec-6-kp-53`](https://indike.org/pramana/inp.epigraphy.deccan.vijayanagara.inscription-of-hariharesvara-ec-6-kp-53) · **Language:** `kn` · **Date:** 1403
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+a-vighnam astu
+
+pātu śrīmān paraḥ Pōtrī dhātrī yad-radanāṅkurē |
+
+kaitakāgra-śikhā-lagna-madhuvrata-rucam dadhau ||
+
+pātu tri-lōkīm paramārttba-dāyī
+
+Bhavātmajō bāla-Gaṇādhirājaḥ |
+
+dantāṅkurō yasya mukhē karōti
+
+Gaurī-ghana-stanyaja-phēna-śaṅkām ||
+
+Sūryya-Nārāyaṇaḥ pāyād apāyāj jagatām trayam |
+
+kramāt tapanti varṣanti himayanti yad-aṃśavaḥ ||
+
+āstē praśasta-mahimā rājā Hariharēśvaraḥ |
+
+yat-pāda-padma-pīṭhāni manujēśvara-mauḷayaḥ ||
+
+bhūpālāvaḷ-mauḷ-lālita-maṇi-śrēṇi-prabhā-dīpikā-
+
+mālā-kalpita-maṅgaḷōjvala-pada-dvandvāravinda-śriyaḥ |
+
+sambrājaḥ surabhēr gguṇair Harihara-kṣmā-lōka-rakṣāmaṇēḥ
+
+pārē bhānti payōnidhēḥ pratidiśam visphūrttayaḥ kīrttayaḥ ||
+
+āstāṃ tasya kula-kramād anugatau mānyau paraṃ tējasā
+
+khyātau Saṅkapa-Rāyapāv iti Bharadvājānvayau mantriṇau |
+
+adyāpy anna-suvarṇṇa-dāna-mahatīṃ kīrttiṃ yayōḥ puṇyayōḥ |
+
+gāyanti tri-jaganti bhūsura-mahā-dāridrya-vidrāvaṇīm ||
+
+tatrāpi Saṅkapō mantrī nūnaṃ bhāgyavatāṃ varaḥ |
+
+śrīmān Bommaṇa-mantrīndraḥ tasmād āvirabhūt sutaḥ ||
+
+sa Saṅkara-tanūjō'pi Lakṣmī-garbbha-samudbhavaḥ |
+
+mahā-sēnō'pi manasā tārakaṃ nandayaty ahō ||
+
+śrī-Sūrya-Nārāyaṇa-bhakti-yuktaṃ |
+
+manō vacaḥ karmma ca tasya satyam |
+
+na cēt kathaṃ bhēdyati durvibhēdaṃ |
+
+sa maṇḍalam tat-savituṟ varēṇyaṃ ||
+
+tasmād ayaṃ Viṭṭhala-mantri-varyyaḥ |
+
+satām priyaḥ śāstra-kaḷā-pravīṇaḥ |
+
+cintāmaṇiḥ kṣīranidhēr ivāsīt ।
+
+maṇir yathā Mādhava-bhūṣaṇārhaḥ ॥
+
+Kṛṣṇaṃ kēcana yōginaḥ katipayē śrī-Rāmacandraṃ budhāḥ
+
+kēcit satya-parā Yudhiṣṭhiraṁ atas Svāyambhuvaṁ karmmaṭhāḥ ।
+
+Mandāra-drumam artthinaḥ pratapanam pratyartthinas taṃ prajās
+
+tātaṃ taṃ bahu-manvatē guṇa-nidhiṃ śrī-Viṭṭhalādhīśvaram ॥
+
+kṣōṇī-rakṣaṇa-dīkṣitō’pi Kanaka-kṣmā-bhṛd vipakṣaḥ kṣitau ।
+
+gambhīro’pi payōnidhiś ca nitarām antar jjaḍō varttatē ।
+
+jīmūtō yadi jīva-jīvana-karō’py ābhāti mālinya-bhūr ।
+
+llōkē Viṭṭhala-mantri-varyya-sadṛśō nānyō’sti kaścid guṇī ॥
+
+prabhāvantaṃ kaḷāvantaṃ maṅgaḷaṃ saumya-vigraham ।
+
+girāṃ patiṃ kaviṃ manyē na mandaṃ Viṭṭhala-prabhum ॥
+
+hēmādri-dānēnaikēna tasya Viṭṭhala-mantriṇaḥ ।
+
+citraṃ hēmādrayō jātā vibudhānāṃ gṛhē gṛhē ॥
+
+Ṛk-śākhī Śiva-bhakti-pallava-cayaḥ sat-kīrtti-puṣpōdayaḥ ।
+
+samyag-dāna-phalōdayaḥ paṭutarair āsēvyamānō dvijaiḥ ।
+
+santāpaṃ śamayan sadā vicaratām āśā-śatē chāyayā ।
+
+śrīmān Viṭṭhala-mantri-varyya-vapuṣā jāgartti dharmma-drumaḥ ॥
+
+sakaḷāśraya-lakṣmī [..] ।
+
+Āraga-dēśam nidēśatō rājñaḥ ।
+
+rakṣan a-kṣaya-mahimā ।
+
+dharmmaṃ kīrttiṃ ca varddhayan āstē ॥
+
+svasti śrī jayābhyudaya-Śaka-varuṣa 1325 sandu varttamāna-Svabhānu-saṃvatsarada Mārggasira-
+
+ba 12 Bhaumavāradalu śrīman-mahārājādhirāja-paramēśvara-śrī -vīra-pratāpa-Harihara-mahā-
+
+rāya-prājya-sāmbrājya-dharā-dhurandhara-dhurīṇa-guṇa-viśēṣa--Sēṣa-nir-vviśēṣa-bhujā-vijita-jaya-
+
+lakṣmī-su-lakṣaṇar āda a-gaṇya-puṇya-gandha-sindūra-kara-śrī-kara-nija-kara-ghasmara-puṣkaḷa-
+
+dāna-dhārāsāra-saurabhya-samuddīpita-dig-aṅganā-gīyamāna-vicitra-caritrar āda sakaḷa-vidvaj-jan-
+
+āṅgīkṛta-saṅgīta-sāhitya-vidyānavadya-gōṣṭhī-pratiṣṭhitar āda pragalbha-bhāgya-sandarbhha-śrī-Viru-
+
+pāmbikā-garbbha-ratnākara-ratnav āda nitya-yukta-pitṛ-bhakti-mauktika-mālālaṅkāra-visphūrtta-kīrtti-
+
+pavitrar āda śrīmatu śrī-Viṭhṭhaṇṇa-Voḍeyaru Harihara-Rāyara nirūpadim Āragada rājyavanu pālisuva-
+
+kāladalli Ā-Āragada rājyada Hadineṇṭu-kampaṇada nāḍu mūru-paṭṭaṇḍa halara sarvaikamatyav āgi
+
+kraya-dāna-dhārā-pūrvakav āgi Viṭhṭhappa-Voḍeyarige Maḍavaḍi-nāḍ-oḷagaṇa Meṇasūra Masiga-Gau-
+
+ḍana bhāgeya nūr-aivattu-honna sthaḷada nūṛa-grāmaṅgaḷge saluva niruvariy-oḷagaṇa catus-sīmege
+
+saluva kālē-kāra-gadde-makki-hakkalu-kummari-koḍagi-kōhu-kāḍārambha-muntāgi catus-sīmege saluva
+
+bhūmi ā-bhūmige ā-grāmakke saluva hittalu-halasu-meṇasu-koppa-mandu-mara ā-grāmaṅgaḷge saluva
+
+āḷu ā-sthaḷake saluva catus-sīmey-oḷagaṇa nidhi-nikṣēpa-jala-pāṣāṇa-akṣiṇi-āgāmi-siddha-sādhya-
+
+aṣṭa-bhōga-tējas-svāmya-sahitav āgi Meṇasūra bhāgeyanu Hadineṇṭu-kampaṇada nāḍū mūru-paṭṭaṇa-
+
+da halaru ā-Meṇasūra bhāgeya mūligaḷa kayyalu avara mūlavanū biḍsi ā-mūḷgaḷa heṇṇu-gaṇḍu-aḷya-
+
+santāna-muntāda ānumaty-aruha-sarvvānumatiyinda sva-ruciyinda dhāreyan eṛasikoṇḍu ā-Hadineṇṭu-
+
+kampaṇada halarinda kraya-dāna-dhārā-pūrvvakav āgi namage labdhav āda Meṇasūra bhāgeyanu
+
+Bommaṇṇāpurav-emba-nāmadalu agrahārava māḍi koṭṭa vṛttigaḷu. (19 lines following contain names &c.
+
+of vṛttidārs) ubhayaṃ ayvatta-nālku-vṛttiya mahājanaṅgaḷgeyum Meṇasūra bhāgeya Bommaṇṇā-
+
+purav-āda ā-purada samīpada paścima-vāhiniy-āda Tuṅgabhadrā-tīradali gōvatsa-dvādaśiyali puṇya-
+
+kāladali ā-bhūmiya oḷag-uḷa nidhi-nikṣēpa-jala-pāṣāṇa-akṣiṇi-āgāmi-siddha-sādhya-aṣṭa-bhōga-
+
+tējas-svāmya-sahitav āgi sa-hiraṇyōdaka-dāna-dhārā-pūrvvakav āgi sarvvamānyav āgi ā-candrārkka-
+
+tārakav-āgi anubhavisuvaru yint appudakke Bommaṇṇa-Voḍeyara makkaḷu Viṭṭhaṇṇa-Voḍeyara
+
+voppa *Viṭṭhaṇṇana baraha. (usual final verses)
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1901)</summary>
+
+May it be unobstructed. May he protect you, the supreme Boar, on the tip of whose tusk the Earth acquired glory, resembling a bee on the white kêtakî blossom.
+
+May he protect the three worlds, the giver of supreme wealth, son of a god, the young Gaṇâdhirâja ; the points of whose teeth look like the froth from the milk of Gauri's breast.
+
+May the Sun (Sûryya Nârâyaṇa) preserve the three worlds from calamities ; whose rays in succession cause heat, rain and cold.
+
+There is, truly great, the king Hariharêśvara ; the seat of whose lotus feet was surrounded with the crowns of kings.
+
+The glory of his lotus feet was irradiated with the lustre from the rows of gems set in the crowns of lines of kings, while with the qualities of Surabhi (the cow of plenty)
+
+Harihara protected the world, and his brilliant fame shone to the farthest limits of the ocean.
+
+There were his two ministers, of good descent, worthy, renowned for their glory, named Sankapa and Râyapa, of the Bharadvâja-gôtra ; whose gifts of food and gold are even now famous, being hymned in the three worlds as the removers of the great poverty of the Brahmans (bhûsura).
+
+Of those two, the minister Sankapa obtained unusual good fortune, his son being the great minister Bommaṇa ; who, though the son of S'ankara (S'iva), was born from the womb of Lakshmî (otherwise, fortune) ; and though he was Mahâsêna (the destroyer of Târaka), was the cause of pleasure to Târaka (otherwise, to his protector).
+
+Faith in Sûryya Nârâyaṇa pervaded his thoughts, words and deeds ; if not, how would he be able to burst through the disk of the sun (to go to the world of heroes) ?
+
+From him (was born) the chief minister Viṭhṭhala, ever beloved, versed in the sciences and arts, like the chintâmaṇi which sprang from the milk ocean, or the jewel worthy to adorn the breast of Mâdhava (the kaustubha).
+
+Some yôgis took him for Kṛishṇa ; certain learned men, for Râmachandra ; some truthful ones, for Yudhishṭhira ; the performers of rites, for Svâyambhuva ; supplicants thought him the tree of plenty ; enemies, a consuming sun ; his subjects, as their father (tâta) :—such a mine of good qualities was Viṭhṭhalâdhîśvara.
+
+The golden mountain (Mêru), though fixed for the security of the world, is hostile (vipaksha, otherwise, without wings) ; the ocean, though profound, is ever inwardly cold (jaḍa); the cloud, though the giver of water (or life), is dirty in colour : but Viṭhṭhala-mantri, though like them in the world, is free from every evil quality.
+
+The Sun, Moon, Mars, Mercury, Jupiter, Venus do I think him, but never Saturn.
+
+The hêmâdri gift did Viṭhṭhala-mantri but once make, and forth-
+
+with there was a hêmâdri gift from house to house of all the Brahmans.
+
+The Rik its branches (otherwise, of the Rik-sâkha), faith in S'iva its leaves, true fame its blossoms, just gifts its fruits, frequented by beautiful birds (otherwise, able Brahmans);—thus shone the form of Viṭhṭhala-mantri, like the tree of merit.
+
+An abode of all learning and fortune, appointed by his king to the government of the Âraga-dêśa, he was protecting with unfailing greatness all merit, fame and progress.
+
+(On the date specified), at the time when,—with the signs of the goddess of victory acquired by his arm, which resembled Âdiśêsha in bearing up the burden of the earth, the empire of the mahârâjâdhirâja paramêśvara vîra-pratâpa Harihara-mahârâya; his wonderful character, which filled the earth with the odour of the gifts made by his hands, dyed as it were with sandal and red lead from unmeasured merit, being sung by the women at all the points of the compass; distinguished for his proficiency in the science of music and poetry approved by all the learned; a jewel from the ocean the womb of the fortunate Virupâmbikâ; adorned with devotion to his father as with a garland of pearls;—Viṭhṭhala-Voḍeyar, by the order of Harihara-Râya, was protecting the kingdom of Âraga:—the cultivators of the three cities of the Eighteen-kampaṇa-nâḍ of that Âraga kingdom, having agreed together, gave to Viṭhṭhaṇṇa-Voḍeyar a deed of sale of land valued at 150 honnu in the lot of Masiga-Gauḍa of Meṇasûr in Maḍavaḍi-nâḍ, and all the rights (specified) in the irrigated land of the ? hundred villages, and various other rights (specified), and released from the hand of the owners the claims to the land.
+
+And that land in Meṇasûr-bâge, which, with the consent of the women, men, son-in-law's descendants (or descendants in the female line), and all other claimants, was acquired by us from the cultivators of the Eighteen-kampaṇa, have we formed into an agrahâra named Bommaṇâpura, and bestowed in the following shares.
+
+(Here follow details of the names &c. of the donees).
+
+Altogether 4 shares for the temple and 50 shares for the Brahmans; total 54 shares, which were made over on the bank of the western stream (paśchima-vâhini) of the Tungabhadrâ near that Bommaṇâpura, at the auspicious time of the gôvatsa-dvâdaśî, with usual details.
+
+Signature of Viṭhṭhaṇṇa-Voḍeyar, son of Bommaṇa-Voḍeyar.
+
+Written by Viṭhaṇṇa. Usual final verses.
+</details>

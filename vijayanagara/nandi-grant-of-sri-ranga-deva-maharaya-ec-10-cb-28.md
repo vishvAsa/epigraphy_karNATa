@@ -1,0 +1,25 @@
++++
+title = "Nandi grant of Šrī-Raṅga-Dēva-mahārāya (EC 10 CB 28)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.vijayanagara.nandi-grant-of-sri-ranga-deva-maharaya-ec-10-cb-28`](https://indike.org/pramana/inp.epigraphy.deccan.vijayanagara.nandi-grant-of-sri-ranga-deva-maharaya-ec-10-cb-28) · **Language:** `kn` · **Date:** 1575
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+śubham astu svasti śrī vijayābhyudaya-Sālivāhana-śaka-varuṣaṅgaḷu 1497 neya
+
+Yuva-saṁvatsarada Āśvija-śuda 5 lu śrīmad-rājādhirāja rāja-paramēśvara rāja-
+
+śrī-vīra-pratāpa-Śrī-Raṅga-Dēva-mahārāyaru pṛthvī-sāmbrājyaṁ geyyuttā yiralu
+
+śrīmanu-mahā-Āvati-nāḍa-prabhu Moleya Bayiraya-Gavuḍa komāraru Bayiraya-
+
+Gavuḍara tammandiru Māraya-Gavuḍaru । (rest illegible)
+</details>
+
+<details open><summary>Translation (en) — English translation by Rice (1905)</summary>
+
+Be it well. (On the date specified), when the râjâdhirâja râja-paramêśvara vîra-pratâpa Šrî-Raṅga-Dêva-mahârâya was ruling the empire of the world: — the great Âvati-nâḍ prabhu, Moleya Bayiraya-Gavuḍa’s son Bayiraya-Gavuḍa’s younger brother Mâraya-Gavuḍa… (rest illegible).
+</details>
