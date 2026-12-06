@@ -1,0 +1,47 @@
+baseURL = "https://vishvAsa.github.io/epigraphy_karNATa/"
+languageCode = "en-us"
+title = "कर्णाटशिलालेखेषु विश्वासटिप्पन्यः"
+theme = "sanskrit-documentation-theme-hugo"
+publishDir = "build_github"
+disablePathToLower = true
+
+[params]
+  githubEditMePathBase = "https://github.com/vishvAsa/epigraphy_karNATa/edit/content/"
+  contactLink = "https://github.com/vishvAsa/epigraphy_karNATa/issues/new"
+  build_img = "https://github.com/vishvAsa/epigraphy_karNATa/actions/workflows/build.yml/badge.svg"
+  build_url = "https://github.com/vishvAsa/epigraphy_karNATa/actions/workflows/build.yml"
+  env = "production"  
+  # disqusShortcode = "vvasuki-site"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON", "CSV"]
+  section = ["HTML"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
+
+[services.rss]
+  limit = 100
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+
+[markup.goldmark.parser]
+wrapStandAloneImageWithinParagraph = false
+
+[markup.goldmark.parser.attribute]
+block = true
+title = true
+
+[markup.highlight]
+  anchorLineNos = false
+  codeFences = true
+  guessSyntax = false
+  hl_Lines = ''
+  lineAnchors = ''
+  lineNoStart = 1
+  lineNos = true
+  lineNumbersInTable = true
+  noClasses = true
+  style = 'friendly'
+  tabWidth = 2
