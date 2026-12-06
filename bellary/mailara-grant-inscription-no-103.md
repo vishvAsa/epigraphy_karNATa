@@ -1,0 +1,17 @@
++++
+title = "Mailara Grant inscription (No. 103)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.bellary.mailara-grant-inscription-no-103`](https://indike.org/pramana/inp.epigraphy.deccan.bellary.mailara-grant-inscription-no-103) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+[फ़िर्स्त् फ़चॆ.] ⟨१⟩ • • • • • ननु • • • • ⟨२⟩ • • • • • • ⟨३⟩ काय • • • • • • ⟨४⟩ • • • • • • • • • • ⟨५⟩ • • • • • दंदु • • ⟨६⟩ • • • • मिरॆ • • ⟨७⟩ • • • • • ग • • • ⟨८⟩ • • • • • • ममु • • ⟨९⟩ • • • • • यण • • • ⟨१०⟩ • • • • • • हल ⟨११⟩ णण • • • • वल • • ⟨१२⟩ ळूरु • • ⟨१३⟩ वळि • • ⟨१४⟩ धिपु • • ⟨१५⟩ • • • • ⟨१६⟩ ब • • • [सॆचॊन्द् फ़चॆ.] ⟨१⟩ • • • • ⟨२⟩ तिगॆ • • • ⟨३⟩ • • • वत्सरद • • ⟨४⟩ • • • • द्ध दसमि ⟨५⟩ • • तद्दिन • • ⟨६⟩ • • • • यणस • • ⟨७⟩ • • • • दु • • • • • • ⟨८⟩ • • • • • नव • • • ⟨९⟩ कग • • • ऱिब ⟨१०⟩ मदुव • • • • ⟨११⟩ • • गॆ • • मय्यन म ⟨१२⟩ • • • • स • • द ⟨१३⟩ • • मतरु • • ⟨१४⟩ • • • • • • • • • • ⟨१५⟩ मूलस्थानद • • ⟨१६⟩ • • • • • पिरिय • • ⟨१७⟩ • • • • ल • • • • ⟨१८⟩ • • • • • गवर्म्मय्यन ⟨१९⟩ • • • • लदि • • ⟨२०⟩ • • • • • गुणिग • • ⟨२१⟩ • • • • • • • दु इन्ती ⟨२२⟩ • • • • • धर्म्मव- ⟨२३⟩ • • द्रार्क्कतारं कॊट्ट ⟨२४⟩ सु • • • • • • ⟨२५⟩ • किगनरनयनॊळ्दि ⟨२६⟩ • • गुणं सत्य • • • ⟨२७⟩ नॆगऴ्दे लोका • पूज ⟨२८⟩ • • पंबनाकॆग तानुत्त ⟨२९⟩ • • • • रगॆ भक्तियिनित्तं ⟨३०⟩ निर्म्मलगुणाढ्यनॊळ्दि ⟨३१⟩ • • नधर्म्मवं • • • • ⟨३२⟩ • मंतॆनॆ नॆगळ्दी धर्म्म • • • ⟨३३⟩ • रणीतळदॊळ् धर्म्मं • • • ⟨३४⟩ • गळल् शिळाक्षरं बरॆ- ⟨३५⟩ यिसिदं © || पसरिसिद ⟨३६⟩ कीर्त्ति धर्मन्गॆसॆदिरॆ ⟨३७⟩ • पति • बिट्ट मे- ⟨३८⟩ दिनि नॆगळलु ससिसू- ⟨३९⟩ र्य्यरॊसॆदु निललिवा • ⟨४०⟩ • यिंतऱियॆ ना- ⟨४१⟩ गवर्म्मं बरॆद || ⟨४२⟩ © आदॆवसमातिथिय- ⟨४३⟩ ला देवर्ग्गॆ श्रीमणस ⟨४४⟩ बर्म्मदेवय्यन मग ⟨४५⟩ काळिदासं नन्दादीवि- ⟨४६⟩ गॆगॆ तन्न सतदलु सोविम- ⟨४७⟩ य्य वसुगॆलय्दु ⟨४८⟩ मत्तर्कॆय्यॊळगॆ बि • • ⟨४९⟩ नलगुणिगनलु ⟨५०⟩ [म]त्तरूंदु ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+[First Face.] ⟨1⟩ • • • • • nanu • • • • ⟨2⟩ • • • • • • ⟨3⟩ kāya • • • • • • ⟨4⟩ • • • • • • • • • • ⟨5⟩ • • • • • daṁdu • • ⟨6⟩ • • • • mire • • ⟨7⟩ • • • • • ga • • • ⟨8⟩ • • • • • • mamu • • ⟨9⟩ • • • • • yaṇa • • • ⟨10⟩ • • • • • • hala ⟨11⟩ ṇaṇa • • • • vala • • ⟨12⟩ ḷūru • • ⟨13⟩ vaḷi • • ⟨14⟩ dhipu • • ⟨15⟩ • • • • ⟨16⟩ ba • • • [Second Face.] ⟨1⟩ • • • • ⟨2⟩ tige • • • ⟨3⟩ • • • vatsarada • • ⟨4⟩ • • • • ddha dasami ⟨5⟩ • • taddina • • ⟨6⟩ • • • • yaṇasa • • ⟨7⟩ • • • • du • • • • • • ⟨8⟩ • • • • • nava • • • ⟨9⟩ kaga • • • ṟiba ⟨10⟩ maduva • • • • ⟨11⟩ • • ge • • mayyana ma ⟨12⟩ • • • • sa • • da ⟨13⟩ • • mataru • • ⟨14⟩ • • • • • • • • • • ⟨15⟩ mūlasthānada • • ⟨16⟩ • • • • • piriya • • ⟨17⟩ • • • • la • • • • ⟨18⟩ • • • • • gavarmmayyana ⟨19⟩ • • • • ladi • • ⟨20⟩ • • • • • guṇiga • • ⟨21⟩ • • • • • • • du Intī ⟨22⟩ • • • • • dharmmava- ⟨23⟩ • • drārkkatāraṁ koṭṭa ⟨24⟩ su • • • • • • ⟨25⟩ • kiganaranayanoḷdi ⟨26⟩ • • guṇaṁ satya • • • ⟨27⟩ negaḻdē lōkā • pūja ⟨28⟩ • • paṁbanākega tānutta ⟨29⟩ • • • • rage bhaktiyinittaṁ ⟨30⟩ nirmmalaguṇāḍhyanoḷdi ⟨31⟩ • • nadharmmavaṁ • • • • ⟨32⟩ • maṁtene negaḷdī dharmma • • • ⟨33⟩ • raṇītaḷadoḷ dharmmaṁ • • • ⟨34⟩ • gaḷal śiḷākṣaraṁ bare- ⟨35⟩ yisidaṁ © || pasarisida ⟨36⟩ kīrtti dharmangesedire ⟨37⟩ • pati • biṭṭa mē- ⟨38⟩ dini negaḷalu sasisū- ⟨39⟩ ryyarosedu nilalivā • ⟨40⟩ • yiṁtaṟiye nā- ⟨41⟩ gavarmmaṁ bareda || ⟨42⟩ © Ādevasamātithiya- ⟨43⟩ lā dēvargge śrīmaṇasa ⟨44⟩ barmmadēvayyana maga ⟨45⟩ kāḷidāsaṁ nandādīvi- ⟨46⟩ gege tanna satadalu sōvima- ⟨47⟩ yya vasugelaydu ⟨48⟩ mattarkeyyoḷage bi • • ⟨49⟩ nalaguṇiganalu ⟨50⟩ [ma]ttarūṁdu [||*]
+</details>

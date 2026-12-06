@@ -1,0 +1,17 @@
++++
+title = "Hulbenchi inscription (No. 78)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.calukya.hulbenchi-inscription-no-78`](https://indike.org/pramana/inp.epigraphy.deccan.calukya.hulbenchi-inscription-no-78) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति समस्तभुवनाश्रय श्री प्रिथ्वीवल्लभ महाराजाधिरा • • • • • • • • • • ⟨२⟩ ट्टारकं सत्याश्रयकुळतिळकं चाळुक्याभरणं स्रीमत् वीरसो[मे] • • • • • • • • • • ⟨३⟩ ज्यमुत्तरोत्तराभिव्ड़्द्धिप्रवर्द्धमानमाचंद्रार्क्कतारंबरं सलुत्त • • • • • • • • • • ⟨४⟩ चक्रेशन बलुपनदेवेळ्वुदो वैरिभूभ्ड़्द्बळमं मार्क्कॊंडु संग्रामदॊळिभघ • • • • • • • • • • • ⟨५⟩ थंगळनुद्यत्खऴ्गदिंदं तऱिदु कळचुरिद्रोहरं कॊंदु धात्रीतळमं कैकॊंडु • • • • • • • • • • • ⟨६⟩ मेशभूपं || लाळन चोळन चेरन्ड़्पाळनऱॆयट्टि मुट्टिकप्पंगॊंड माळव • • • • • • • • • • • • ⟨७⟩ लामननिप्प सोमन्ड़्पाळं || © स्वस्ति समधिगतपंचमहाशब्द महाप्रचंड दंड • • • • • • • • • • • ⟨८⟩ दायकं श्रीमन्महाप्रधानं सेनाधिपति महापसायितं बाहत्तर नि[यो] • • • • • • • • • • • • • ⟨९⟩ दॆंडनाथमस्तकशूलं रिपुकुळकाल रायदंडनाथकुमार गंडपॆंडारं एकैक • • • • • • • • • • • • ⟨१०⟩ व कुमारर गंड गर्व्ववं कलकुवं मुळिवरन मंकुवं हॊय्सणदिशापट्टं आदि • • • • • • • • • • • • ⟨११⟩ कनिवळिवट्ट[ं] अल्लुमिल्लवॆल्नाडचोळॆयसर्व्वस्वसूऱॆकाऱं गंडरॊळ्नीऱं • • • • • • • • • • • • ⟨१२⟩ लंगॊंडं माळवरायकाळदंडं नुडिदंत गंडं वेरडिगर तलॆगॊंडं विषमह • • • • • • • ⟨१३⟩ खारेवन्तं वीरलक्ष्मीकांतं आरोहकभगदत्तं पररॊळुद्व्ड़्त्तं सुभटरॊड्डळि • • • • • • • • • • • • ⟨१४⟩ परनारीसहोदरं शरणागतवज्रपंजरं मंत्रिचूडामणि सुभट • • • • • • • • • • ⟨१५⟩ रकं सोमनाथपादाराधकं रणरंगभीमं चलदंकरामं कळचुरिय • • • • • • • • • • ⟨१६⟩ राज्योद्धरणं नामादि प्रशस्तिसहितं श्री[म*]त्कुमारं बंमरसदंडना • • • • • • • • • • ⟨१७⟩ • • • • • • • • • • भटकोटियनुद्घवीरं भुजब[ळदिंदॆ तां कलि] • • • • • • • • • •
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti samastabhuvanāśraya śrī prithvīvallabha mahārājādhirā • • • • • • • • • • ⟨2⟩ ṭṭārakaṁ satyāśrayakuḷatiḷakaṁ cāḷukyābharaṇaṁ srīmat vīrasō[mē] • • • • • • • • • • ⟨3⟩ jyamuttarōttarābhivṛddhipravarddhamānamācaṁdrārkkatāraṁbaraṁ salutta • • • • • • • • • • ⟨4⟩ cakrēśana balupanadēvēḷvudō vairibhūbhṛdbaḷamaṁ mārkkoṁḍu saṁgrāmadoḷibhagha • • • • • • • • • • • ⟨5⟩ thaṁgaḷanudyatkhaḻgadiṁdaṁ taṟidu kaḷacuridrōharaṁ koṁdu dhātrītaḷamaṁ kaikoṁḍu • • • • • • • • • • • ⟨6⟩ mēśabhūpaṁ || lāḷana cōḷana cēranṛpāḷanaṟeyaṭṭi muṭṭikappaṁgoṁḍa māḷava • • • • • • • • • • • • ⟨7⟩ lāmananippa sōmanṛpāḷaṁ || © svasti samadhigatapaṁcamahāśabda mahāpracaṁḍa daṁḍa • • • • • • • • • • • ⟨8⟩ dāyakaṁ śrīmanmahāpradhānaṁ sēnādhipati mahāpasāyitaṁ bāhattara ni[yō] • • • • • • • • • • • • • ⟨9⟩ deṁḍanāthamastakaśūlaṁ ripukuḷakāla rāyadaṁḍanāthakumāra gaṁḍapeṁḍāraṁ Ēkaika • • • • • • • • • • • • ⟨10⟩ va kumārara gaṁḍa garvvavaṁ kalakuvaṁ muḷivarana maṁkuvaṁ hoysaṇadiśāpaṭṭaṁ Ādi • • • • • • • • • • • • ⟨11⟩ kanivaḷivaṭṭa[ṁ] Allumillavelnāḍacōḷeyasarvvasvasūṟekāṟaṁ gaṁḍaroḷnīṟaṁ • • • • • • • • • • • • ⟨12⟩ laṁgoṁḍaṁ māḷavarāyakāḷadaṁḍaṁ nuḍidaṁta gaṁḍaṁ vēraḍigara talegoṁḍaṁ viṣamaha • • • • • • • ⟨13⟩ khārēvantaṁ vīralakṣmīkāṁtaṁ Ārōhakabhagadattaṁ pararoḷudvṛttaṁ subhaṭaroḍḍaḷi • • • • • • • • • • • • ⟨14⟩ paranārīsahōdaraṁ śaraṇāgatavajrapaṁjaraṁ maṁtricūḍāmaṇi subhaṭa • • • • • • • • • • ⟨15⟩ rakaṁ sōmanāthapādārādhakaṁ raṇaraṁgabhīmaṁ caladaṁkarāmaṁ kaḷacuriya • • • • • • • • • • ⟨16⟩ rājyōddharaṇaṁ nāmādi praśastisahitaṁ śrī[ma*]tkumāraṁ baṁmarasadaṁḍanā • • • • • • • • • • ⟨17⟩ • • • • • • • • • • bhaṭakōṭiyanudghavīraṁ bhujaba[ḷadiṁde tāṁ kali] • • • • • • • • • •
+</details>

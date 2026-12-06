@@ -1,0 +1,17 @@
++++
+title = "Kundgōl inscription (No. 29)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.calukya.kundgol-inscription-no-29`](https://indike.org/pramana/inp.epigraphy.deccan.calukya.kundgol-inscription-no-29) · **Language:** `sa` · **Date:** 1044
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ ॐ नमः शिवाय [।] सिदगोरवन • • • • • न्दा • • • • • ⟨२⟩ प[ण]पा[ग]मदं[डि] • दसि • द चारुचंद्र सो • • [गदि] • • • • • ⟨३⟩ देगुलं माडिसिद • • • दने नाभियो • • • • • र्त्थम • • • • • ⟨४⟩ [वे]सन्नदेवि • [स]रद • • नोडने कूडिद गोरवनल्ते • • • • • ⟨५⟩ • मुनींद्र[ना ॥] स्व[स्ति] सम[स्त]भुवनाश्रय श्रीप्रिथ्वीवल्लभ म[हा]- ⟨६⟩ राज परमेश्वर परम[भट्टारकं] श्रीम[दा]हव • • • • • ⟨७⟩ ज्यवुत्तरोत्तराभिव्रिद्धिसलुत्तमिरे ॥ सकनृपकालातीत सं • • • • • ⟨८⟩ ग ९[६]५ नेय तारण [सं]वत्सरद [चै]त्र सुद्ध पंचमि मं • • • • • ⟨९⟩ स्वस्त्यनेकगु[ण]गणाऌअंक्रि • • • • • • • • • • ⟨१०⟩ • • स्मृतिपुराण • • • • • • • • • • ⟨११⟩ • • • • • ण[प]रायण • • • • • षट्कर्म • • • • • ⟨१२⟩ स • सम्स्थावभृतावगाहन[पवि]त्रीकृतशरीर[र्ध]र्म्म • • प • • • • • ⟨१३⟩ श्रितजनकऌपवृक्षरेक • • • • • रह • वि[ध्वं]सकरु [शि]ष्ट • • • • • ⟨१४⟩ प्रतिपाऌअकरु [©] श्रीमदूरोडेय प्रमुखमहाजनंग • • • • • ⟨१५⟩ ऱ भाऌअचन्द्रेश्वर देवर • • • • • [नि]तु मनेय • • • • • ⟨१६⟩ [त]मं सर्व्वबाधे परिहार • • • • • रक्षिसुवो • • यम • • • • • ⟨१७⟩ गं वारणासि कुरुक्षेत्र प्रयागे गंगे गंगासागर [श्री] • • • • • ⟨१८⟩ बी तीर्त्थस्थानदोऌए सासिर कविलेय कोडुं कोऌअगु • • • • • ⟨१९⟩ ऌ कट्टिसि महारित्विजर्क्कऌगुभयमुखिगोट्ट फऌअमिदनऌइ • • • • • ⟨२०⟩ नऌइदु नरकंबोक्क पंचमहापातकनक्कुं ॥ स्वदत्तं • • • • • ⟨२१⟩ यो हरेति वसुन्धरा षष्ठिर्व्वर्षसहस्राणि विष्टा • • • • • ⟨२२⟩ • • • • • सरिसे तोऱोगंगगे कट्टिद • डिये • • • • • ⟨२३⟩ • • • • • • • • • • [य]दु बिट्टन बाविय नो • • • • • ⟨२४⟩ • • • • • • • • • • पन पेऌए धर्म्मद • • ⟨२५⟩ • • • • • • • • • • [द]ण्ड • • • • •
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ Ōṁ namaḥ śivāya [|] sidagoravana • • • • • ndā • • • • • ⟨2⟩ pa[ṇa]pā[ga]madaṁ[ḍi] • dasi • da cārucaṁdra sō • • [gadi] • • • • • ⟨3⟩ dēgulaṁ māḍisida • • • dane nābhiyo • • • • • rtthama • • • • • ⟨4⟩ [ve]sannadēvi • [sa]rada • • nōḍane kūḍida goravanalte • • • • • ⟨5⟩ • munīṁdra[nā ||] sva[sti] sama[sta]bhuvanāśraya śrīprithvīvallabha ma[hā]- ⟨6⟩ rāja paramēśvara parama[bhaṭṭārakaṁ] śrīma[dā]hava • • • • • ⟨7⟩ jyavuttarōttarābhivriddhisaluttamire || sakanṛpakālātīta saṁ • • • • • ⟨8⟩ ga 9[6]5 neya tāraṇa [saṁ]vatsarada [cai]tra suddha paṁcami maṁ • • • • • ⟨9⟩ svastyanēkagu[ṇa]gaṇāḷaṁkri • • • • • • • • • • ⟨10⟩ • • smṛtipurāṇa • • • • • • • • • • ⟨11⟩ • • • • • ṇa[pa]rāyaṇa • • • • • ṣaṭkarma • • • • • ⟨12⟩ sa • samsthāvabhṛtāvagāhana[pavi]trīkṛtaśarīra[rdha]rmma • • pa • • • • • ⟨13⟩ śritajanakaḷpavṛkṣarēka • • • • • raha • vi[dhvaṁ]sakaru [śi]ṣṭa • • • • • ⟨14⟩ pratipāḷakaru [©] śrīmadūroḍeya pramukhamahājanaṁga • • • • • ⟨15⟩ ṟa bhāḷacandrēśvara dēvara • • • • • [ni]tu maneya • • • • • ⟨16⟩ [ta]maṁ sarvvabādhe parihāra • • • • • rakṣisuvo • • yama • • • • • ⟨17⟩ gaṁ vāraṇāsi kurukṣētra prayāge gaṁge gaṁgāsāgara [śrī] • • • • • ⟨18⟩ bī tīrtthasthānadoḷe sāsira kavileya kōḍuṁ koḷagu • • • • • ⟨19⟩ ḷ kaṭṭisi mahāritvijarkkaḷgubhayamukhigoṭṭa phaḷamidanaḷi • • • • • ⟨20⟩ naḷidu narakaṁbokka paṁcamahāpātakanakkuṁ || svadattaṁ • • • • • ⟨21⟩ yō harēti vasundharā ṣaṣṭhirvvarṣasahasrāṇi viṣṭā • • • • • ⟨22⟩ • • • • • sarise toṟogaṁgage kaṭṭida • ḍiye • • • • • ⟨23⟩ • • • • • • • • • • [ya]du biṭṭana bāviya no • • • • • ⟨24⟩ • • • • • • • • • • pana pēḷe dharmmada • • ⟨25⟩ • • • • • • • • • • [da]ṇḍa • • • • •
+</details>
