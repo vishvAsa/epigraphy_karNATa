@@ -1,0 +1,17 @@
++++
+title = "Kolanupāka inscription (No. 218)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.nalagonda.kolanupaka-inscription-no-218`](https://indike.org/pramana/inp.epigraphy.deccan.nalagonda.kolanupaka-inscription-no-218) · **Language:** `kn` · **Date:** 1109
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+[फ़िर्स्त् फ़चॆ.] ⟨१⟩ • • • • • य्यर • • • • • ⟨२⟩ • • • त्रियॊळभिर दे • ⟨३⟩ लुदार्ण्नव बाडवानळं || • • • ⟨४⟩ क्यवंश दॊळनेकरानत दिं- ⟨५⟩ ळकरंबुनिधि व्ड़्ढदरॆयनतहि • • ⟨६⟩ नवद्य न्ड़्पाळराळ्दरल्लिं बळिय • • • ⟨७⟩ द्वंशजं तैलभूपनातन पराक्र- ⟨८⟩ मॆन्तॆनॆ || व्® || धरॆयं पब्बॆरॆ मच्चुत ⟨९⟩ विर मंचिंकॊंडु मर्त्तंडनुर्ब्बि क्रि ⟨१०⟩ यं राजिपतेजदिं बॆळप्प पोल्पुं कॊं- [सॆचॊन्द् फ़चॆ.] ⟨१⟩ • • • • • त्तराभिव्ड़्द्धि • ⟨२⟩ • • • तारंसलुत्तमिरॆ • • • • • ⟨३⟩ • • वीडिनॊळु सुखसंकथावि ⟨४⟩ • • • • • (ज्यं) गॆय्युत्तिरॆ तदात्मजं तत्पा- ⟨५⟩ • • • पजीवि || व्® || दुरदॊळ्माऱां प- ⟨६⟩ • • पंबि सुदॆऱगदॊडा चोळ पां(ड्य*) बो- ⟨७⟩ • • माळव्यर चेरं चेरदिंदं चेडकि बिटॆ- ⟨८⟩ नॆदं गदावानळं गूर्जर शौर्य्यध्वं- ⟨९⟩ • सकं सिंहळ बळनिळयं गंगपॆर्म्माडि ⟨१०⟩ • • सोमं पॊऱगागि कॊट्ट प- [थिर्द् फ़चॆ.] ⟨१⟩ • • • (वि)क्रम वर्षद ३(१) • • ⟨२⟩ • रोधि संवत्सर दक्षय (त्ड़्) ⟨३⟩ (ती)या महापुण्यतिथि नि • • ⟨४⟩ दिं गुडपर्व्वत शर्करापर्व्वत ⟨५⟩ (ल)वणपर्व्वत गोसहस्रादि म • ⟨६⟩ दानंगळं माडुत्तिऱ्द दानकाल • ⟨७⟩ ळंतऱ्पुरवॆर्ग्गडॆ महाप्रधानं क- ⟨८⟩ ंनडि सन्दिविग्रहि दण्डनायकं का- ⟨९⟩ नदेव अष्टभोग तेज • [फ़ॊउर्थ् फ़चॆ.] ⟨१⟩ • • • • • जाः परमहीप • • • • • ⟨२⟩ • • • (न) सोभुविभाविभूप • • • • • ⟨३⟩ • • दर्म्ममिमं समस्तं तेभ्यो म • ⟨४⟩ • • तेष मूर्द्ध्वि || आलोकार्क्क शशि ⟨५⟩ • • दक्की दर्म्ममिधर्म्मंमं पालि • • ⟨६⟩ • ल दॊळ्वनाळ्गॆ मळॆगळ्बॆंळ्यनॆ गंकॊळ्सॆ ⟨७⟩ • जलंगळ्तारॆ गुर्व्वि कॊट्टं बॆळॆगॆंदुंतिक ⟨८⟩ दंडाधिपं श्रीलोलं मॆऱं गूर्ज्जित अ ⟨९⟩ भ्युदयमं भद्र शुभं मंगळं ⟨१०⟩ मंगळ महा श्री श्री श्री श्री ॥ ⟨११⟩ अ(प्पे)श्वर देवर पूर्व्वदलु
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+[First Face.] ⟨1⟩ • • • • • yyara • • • • • ⟨2⟩ • • • triyoḷabhira dē • ⟨3⟩ ludārṇnava bāḍavānaḷaṁ || • • • ⟨4⟩ kyavaṁśa doḷanēkarānata diṁ- ⟨5⟩ ḷakaraṁbunidhi vṛḍhadareyanatahi • • ⟨6⟩ navadya nṛpāḷarāḷdaralliṁ baḷiya • • • ⟨7⟩ dvaṁśajaṁ tailabhūpanātana parākra- ⟨8⟩ mentene || v® || dhareyaṁ pabbere maccuta ⟨9⟩ vira maṁciṁkoṁḍu marttaṁḍanurbbi kri ⟨10⟩ yaṁ rājipatējadiṁ beḷappa pōlpuṁ koṁ- [Second Face.] ⟨1⟩ • • • • • ttarābhivṛddhi • ⟨2⟩ • • • tāraṁsaluttamire • • • • • ⟨3⟩ • • vīḍinoḷu sukhasaṁkathāvi ⟨4⟩ • • • • • (jyaṁ) geyyuttire tadātmajaṁ tatpā- ⟨5⟩ • • • pajīvi || v® || duradoḷmāṟāṁ pa- ⟨6⟩ • • paṁbi sudeṟagadoḍā cōḷa pāṁ(ḍya*) bō- ⟨7⟩ • • māḷavyara cēraṁ cēradiṁdaṁ cēḍaki biṭe- ⟨8⟩ nedaṁ gadāvānaḷaṁ gūrjara śauryyadhvaṁ- ⟨9⟩ • sakaṁ siṁhaḷa baḷaniḷayaṁ gaṁgapermmāḍi ⟨10⟩ • • sōmaṁ poṟagāgi koṭṭa pa- [Third Face.] ⟨1⟩ • • • (vi)krama varṣada 3(1) • • ⟨2⟩ • rōdhi saṁvatsara dakṣaya (tṛ) ⟨3⟩ (tī)yā mahāpuṇyatithi ni • • ⟨4⟩ diṁ guḍaparvvata śarkarāparvvata ⟨5⟩ (la)vaṇaparvvata gōsahasrādi ma • ⟨6⟩ dānaṁgaḷaṁ māḍuttiṟda dānakāla • ⟨7⟩ ḷaṁtaṟpuraverggaḍe mahāpradhānaṁ ka- ⟨8⟩ ṁnaḍi sandivigrahi daṇḍanāyakaṁ kā- ⟨9⟩ nadēva Aṣṭabhōga tēja • [Fourth Face.] ⟨1⟩ • • • • • jāḥ paramahīpa • • • • • ⟨2⟩ • • • (na) sōbhuvibhāvibhūpa • • • • • ⟨3⟩ • • darmmamimaṁ samastaṁ tēbhyō ma • ⟨4⟩ • • tēṣa mūrddhvi || Ālōkārkka śaśi ⟨5⟩ • • dakkī darmmamidharmmaṁmaṁ pāli • • ⟨6⟩ • la doḷvanāḷge maḷegaḷbeṁḷyane gaṁkoḷse ⟨7⟩ • jalaṁgaḷtāre gurvvi koṭṭaṁ beḷegeṁduṁtika ⟨8⟩ daṁḍādhipaṁ śrīlōlaṁ meṟaṁ gūrjjita A ⟨9⟩ bhyudayamaṁ bhadra śubhaṁ maṁgaḷaṁ ⟨10⟩ maṁgaḷa mahā śrī śrī śrī śrī [||*] ⟨11⟩ A(ppē)śvara dēvara pūrvvadalu
+</details>

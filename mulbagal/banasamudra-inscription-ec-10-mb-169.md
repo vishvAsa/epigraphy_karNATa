@@ -1,0 +1,29 @@
++++
+title = "Bāṇasamudra inscription (EC 10 Mb 169)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.mulbagal.banasamudra-inscription-ec-10-mb-169`](https://indike.org/pramana/inp.epigraphy.deccan.mulbagal.banasamudra-inscription-ec-10-mb-169) · **Language:** `kn` · **Date:** 1517
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+šउभम् अस्तु šरी विजयाभ्युदय-šआलिवाहन-šअक-वरुषङ्गळ् १४३९ नॆय ईšवर-
+
+संवत्सरद कार्तिक-ब . . . १३ लु šरीमन्-महा-नायक . . . . . चाबुय-नायक
+
+. . . . . . . . . . . . . (बच्क्) वनु आगुमाडिकॊण्डु ई-कॆरॆगॆ वरुष-वरुषकॆ तगु-
+
+मगिगॆ कल्लु-मण्णन्नु कट्टिसिकॊण्डु बहुदु
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+šubham astu šrī vijayābhyudaya-Šālivāhana-šaka-varuṣaṅgaḷ 1439 neya Īšvara-
+
+saṁvatsarada Kārtika-ba . . . 13 lu šrīman-mahā-nāyaka . . . . . Cābuya-Nāyaka
+
+. . . . . . . . . . . . . (back) vanu āgumāḍikoṇḍu ī-kerege varuṣa-varuṣake tagu-
+
+magige kallu-maṇṇannu kaṭṭisikoṇḍu bahudu
+</details>

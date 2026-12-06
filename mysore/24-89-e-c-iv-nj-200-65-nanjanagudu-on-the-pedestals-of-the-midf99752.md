@@ -1,0 +1,17 @@
++++
+title = "24-89 (E.C. IV Nj. 200-65), Nañjanagūḍu: On the pedestals of the images of devotees in the Nañjuṇḍēśvara temple - 69 (245)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.mysore.24-89-e-c-iv-nj-200-65-nanjanagudu-on-the-pedestals-of-the-midf99752`](https://indike.org/pramana/inp.epigraphy.deccan.mysore.24-89-e-c-iv-nj-200-65-nanjanagudu-on-the-pedestals-of-the-midf99752) · **Language:** `kn` · **Date:** 1750
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+अतिभक्तरु महिशूर दळवायिदॊड्डय्यन | पौत्रराद | कळलॆ वीरराजैयनवर पु | त्रराद नंजराजैयन शेवॆ
+</details>
+
+<details><summary>Original / Transliteration (Knda)</summary>
+
+ಅತಿಭಕ್ತರು ಮಹಿಶೂರ ದಳವಾಯಿದೊಡ್ಡಯ್ಯನ | ಪೌತ್ರರಾದ | ಕಳಲೆ ವೀರರಾಜೈಯನವರ ಪು | ತ್ರರಾದ ನಂಜರಾಜೈಯನ ಶೇವೆ
+</details>
