@@ -4,6 +4,6 @@ unicode_script = "devanagari"
 +++
 
 - **Pramāṇa:** [`inp.epigraphy.deccan.kakatiya.slab-in-the-temple-of-gopalasvami-gift-of-gongula-pochi`](https://indike.org/pramana/inp.epigraphy.deccan.kakatiya.slab-in-the-temple-of-gopalasvami-gift-of-gongula-pochi) · **Language:** `te` · **Date:** 1297
-- **Published edition:** [No. 483 — @B](/epigraphy_corpora/sii/v10/no_483_b/)
+- **Published edition:** [No. 483 — @B](/epigraphy_dramiDAdi/corpora/sii/v10/no_483_b/)
 
-<div class="js_include" url="/epigraphy_corpora/sii/v10/no_483_b" newLevelForH1="2"></div>
+<div class="js_include" url="/epigraphy_dramiDAdi/corpora/sii/v10/no_483_b" newLevelForH1="2"></div>

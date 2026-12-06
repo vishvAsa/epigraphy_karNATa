@@ -4,6 +4,6 @@ unicode_script = "devanagari"
 +++
 
 - **Pramāṇa:** [`inp.epigraphy.deccan.yadava.udagatti-stone-inscription-of-singhana-year-1`](https://indike.org/pramana/inp.epigraphy.deccan.yadava.udagatti-stone-inscription-of-singhana-year-1) · **Language:** `kn` · **Date:** 1200
-- **Published edition:** [No. 187 — Inscription No. 187](/epigraphy_corpora/sii/v20/no_187_inscription_no_187/)
+- **Published edition:** [No. 187 — Inscription No. 187](/epigraphy_dramiDAdi/corpora/sii/v20/no_187_inscription_no_187/)
 
-<div class="js_include" url="/epigraphy_corpora/sii/v20/no_187_inscription_no_187" newLevelForH1="2"></div>
+<div class="js_include" url="/epigraphy_dramiDAdi/corpora/sii/v20/no_187_inscription_no_187" newLevelForH1="2"></div>
