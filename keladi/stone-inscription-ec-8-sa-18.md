@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 विङ्गडिसिकॊट्टु यी-विवरक्कॆ हुजूर बरवदु । यी-कागदव सेनबोवर कडितक्कॆ बरसि तिरिगि यिवर
 
-वशक्कॆ कॊडुवदागि मणॆगारु हप्पय (ऒथॆर्स् नमॆद्).
+वशक्कॆ कॊडुवदागि मणॆगारु हप्पय (others named).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 . . . १८५१.
 
-(ब्य् थॆ सिदॆ ऒफ़् थॆ अबॊवॆ इन् नागर चरच्तॆर्स्.)
+(By the side of the above in Nāgara caracters.)
 
 बाबु-रावन्माल 〢 रिजमीटदार 〢 चि 〢 का 〢 शु 〢 त्रि 〢 रो 〢
 

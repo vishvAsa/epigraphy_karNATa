@@ -118,7 +118,7 @@ unicode_script = "devanagari"
 
 गोत्र-शाखाभिधानादि सर्वेषाम् अत्र लिक्यते ॥
 
-(४० लिनेस् फ़ोल्लोwइन्ग् चोन्तैन् नमेस्, &च्., ओफ़् वृत्तिदर्स्)
+(40 lines following contain names, &c., of vṛttidars)
 
 एक-विंशति-सङ्ख्याका वर्णिता वृत्ति-वल्लभाः ।
 
@@ -170,7 +170,7 @@ unicode_script = "devanagari"
 
 स-हिरण्योदक-धारा-पूर्वम् दत्तम् शुभोत्तरम् भूयात् ॥
 
-(usual final verses) श्री-देव-राजु (इन् कन्नड चरच्तेर्स्)
+(usual final verses) śrī-Deva-Rāju (in Kannaḍa caracters)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -96,7 +96,7 @@ unicode_script = "devanagari"
 
 कृत्वा च तस्य घोषस्य संभागं वृत्ति-नामकं ॥
 
-(२९ लिनेस् फ़ोल्लोwइन्ग् चोन्तैन् नमेस् ओफ़् वृत्तिदार्स् अन्द् देतैल्स् ओफ़् बोउन्दरिएस्)
+(29 lines following contain names of vṛttidārs and details of boundaries)
 
 साक्षिणोऽत्र विलिख्यन्ते सूर्य-चन्द्र-मुखास् सुराः ॥
 

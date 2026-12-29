@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 ति समस्त-सहितं बुक्करायपुरद श्रीमद्-अश्शेष-महाजनङ्ग्ळु धारा-पूर्वकवागि कॊट्ट .. त्तिय
 
-महाजनङ्गळ शाखॆ-गोत्र-नामद विवर (हॆरॆ फ़ॊल्लॊw नमॆस् &च्. ऒफ़् षरॆहॊल्दॆर्स्).
+महाजनङ्गळ शाखॆ-गोत्र-नामद विवर (here follow names &c. of ṣareholders).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(इब्.)
+(Ib.)
 
 नित्योद्भासि-मृणाऌअ-कोमल-निज-प्रोत्तुन्ग-दंष्ट्रोच्छ्रितं
 

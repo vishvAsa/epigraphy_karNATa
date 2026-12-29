@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 जोडु १ कॆ त्कू म ११६.
 
-(ऒन् अनॊथॆर् नॆगलु.)
+(On another negalu.)
 
 कोमटिग मन्नारि सिद्दन सेवार्थ.
 </details>

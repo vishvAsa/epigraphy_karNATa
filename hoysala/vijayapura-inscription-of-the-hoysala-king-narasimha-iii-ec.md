@@ -34,7 +34,7 @@ unicode_script = "devanagari"
 
 रङ्गमण्टपवनू आ-ऊर ईशान्यद स्तान श्री.. नाथ-देवर रङ्ग-मण्टपवनू आ-ग्राम विय.. सभा-
 
-मण्टपवनू माडि कॊट्ट (हॆरॆ फ़ॊल्लॊw उसुअल् फल-श्लोक.) मङ्गळम् अहा श्री श्री श्री ||
+मण्टपवनू माडि कॊट्ट (here follow usual phala-ślōka.) मङ्गळम् अहा श्री श्री श्री ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

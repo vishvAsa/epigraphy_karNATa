@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 (The stone is scooped out in the middle.)
 
-(ओन् थे लेफ़्त् सिदे ओफ़् थे समे पीठ.)
+(On the left side of the same pīṭha.)
 
 . . र्ज्जने शुभकीर्त्ति-देव-विदुषा विद्वेषि-भाषा-विष-
 

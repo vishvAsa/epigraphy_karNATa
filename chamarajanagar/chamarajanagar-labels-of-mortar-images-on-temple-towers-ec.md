@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 कॆम्पणञ्जमाम्बा-अम्मानवरू ||
 
-सरस्वति-अम्मनवरू || (इन् थॆ चामराजेश्वर ष्रिनॆ, बॆलॊw थॆ मॊर्तर् इमगॆस् ऒन् थॆ नॊर्थ् सिदॆ ऒफ़् थॆ विमान.)
+सरस्वति-अम्मनवरू || (In the Cāmarājēśvara ṣrine, below the mortar images on the north side of the vimāna.)
 
 अर्धनारीश्वर-मूर्ति
 
@@ -40,7 +40,7 @@ unicode_script = "devanagari"
 
 वृषभारूढ-मूर्ति
 
-कल्याण-सुन्दरा-मूर्ति (इन् थॆ चामुण्डेश्वरि ष्रिनॆ, बॆलॊw थॆ मॊर्तर् इमगॆस् ऒफ़् थॆ विमान.)
+कल्याण-सुन्दरा-मूर्ति (In the Cāmuṇḍēśvari ṣrine, below the mortar images of the vimāna.)
 
 महेश्वरी-अम्मनवरु
 

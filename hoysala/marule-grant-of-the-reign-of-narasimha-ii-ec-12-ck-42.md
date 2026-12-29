@@ -30,7 +30,7 @@ unicode_script = "devanagari"
 
 ………………… श्री-विराजितः ||
 
-(उसुअल् अच्चॊउन्त् ऒफ़् थॆ रिसॆ ऒफ़् थॆ हॊय्सळस् & थॆइर् प्रैसॆस्, दॊwन् तॊ नारसिंह नॆअर्ल्य् ऎफ़्फ़चॆद्)
+(usual account of the rise of the Hoysaḷas & their praises, down to Nārasiṁha nearly effaced)
 
 स्वस्ति समस्त-भुवनाश्रयं .. ………श्वरम् यादव-कुलाम्बर-द्युमणि सम्यक्त्व-चू-
 

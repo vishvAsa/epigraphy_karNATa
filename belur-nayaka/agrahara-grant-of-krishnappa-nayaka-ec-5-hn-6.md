@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[इ] सुभम् अस्तु ॥
+[I] सुभम् अस्तु ॥
 
 नमस् तुङ्ग etc. ॥
 

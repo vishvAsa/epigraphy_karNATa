@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[इ]कार-आचरियानं पुतस
+[I]कार-आचरियानं पुतस
 
 अम्तेअसि गोनस सिवदंस-गो-गहणे
 

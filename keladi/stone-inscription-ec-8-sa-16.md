@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 कडतक्कॆ बरसि तिरिगि यिवन वशक्कॆ कॊडुवुदु श्री-चॆन्नम्माजि-गुरु-बसवप-देवरु (ऒथॆर्स्
 
-नमॆद्).
+named).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

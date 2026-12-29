@@ -66,7 +66,7 @@ unicode_script = "devanagari"
 
 अग्रहारवागि धारॆयन् ऎरदु कॊट्टु बिट्ट आ-चिक्करायसागरव् ऎम्ब अग्रहारद मुन्दॆ नॆडिसि कॊट्ट
 
-शिला-शासन श्री (२ लिनॆस् फ़ॊल्लॊwइन्ग् चॊन्तैन् उसुअल् फल-स्लोकस्)
+शिला-शासन श्री (2 lines following contain usual phala-slōkas)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

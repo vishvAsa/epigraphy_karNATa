@@ -46,7 +46,7 @@ final imprecatory phrases)
 
 श्वरनॆ दल् ऎन्दु कीर्तिसुवद् ई-जगं ई-तपद्-अङ्क-का . . . . ||
 
-(रॆस्त् चॊन्तैन्स् ऒथॆर् ग्रन्त्स् मदॆ ब्य् हिम् अत् बाणगॆरॆ) श्री-चिल्लुकर-देवर्ग् . . रूपु
+(rest contains other grants made by him at Bāṇagere) श्री-चिल्लुकर-देवर्ग् . . रूपु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

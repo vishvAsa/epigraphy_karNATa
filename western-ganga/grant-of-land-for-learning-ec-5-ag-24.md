@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 मण्ण (here follow details of gift and its boundaries) इनितु मण्ण बिडिसिद प्रभुगळ्-
 
-अङ्क-नाम बूव-गावुण्ड (ऒथॆर्स् नमॆद्) ई-मण्णं आव गॊण्डोनु अळ्दोनुं सायि-
+अङ्क-नाम बूव-गावुण्ड (others named) ई-मण्णं आव गॊण्डोनु अळ्दोनुं सायि-
 
 र-कविलॆय . . . . .
 </details>

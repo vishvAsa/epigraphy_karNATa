@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(थॆ फ़िर्स्त् पर्त् इस् ऎफ़्फ़चॆद्, अन्द् थॆन् चॊमॆ दॆतैल्स् ऒफ़् गिफ़्त् अन्द् नमॆस् &च्. ऒफ़् वृत्तिदर्स्) यिन्त्-ई-
+(The first part is effaced, and then come details of gift and names &c. of vṛttidars) यिन्त्-ई-
 
 चतुस्-सीमॆयॊळग् उळ्ळ निधि-निक्षेप-जळ-पाषाण-अक्षीणि-आगामि-सिद्ध-साध्यगळ्-ऎम्ब अष्ट-
 

@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 उपार्जिसि | धारा-पूर्वकवागि हडदु | गण-वृत्तिय माडि आचारवन्त-देवम् मुख्य...इप्पत्तु
 
-...विरोधिकृतु-संवत्सर-कार्तिक-सु १ सो (हॆरॆ फ़ॊल्लॊw नमॆस् &च्. ऒफ़् वृत्तिदार्स् अन्द् उसुअल् फ़िनल् वॆर्सॆ)
+...विरोधिकृतु-संवत्सर-कार्तिक-सु १ सो (here follow names &c. of vṛttidārs and usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

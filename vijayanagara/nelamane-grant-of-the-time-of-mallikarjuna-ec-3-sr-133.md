@@ -72,7 +72,7 @@ unicode_script = "devanagari"
 
 (On the north stone.)
 
-(३५ लिनॆस् फ़ॊल्लॊwइन्ग् गिवॆ थॆ बॊउन्दरिऎस् ऒफ़् बल्लेनहळ्ळ् अन्द् यलवदहळ्ळ्.)
+(35 lines following give the boundaries of Ballēnahaḷḷ and Yalavadahaḷḷ.)
 
 त्वष्ता-वरदपाचार्य-सूनुश् शासन-लेखकः |
 

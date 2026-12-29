@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(थॆ उप्पॆर् पॊर्तिऒन् इस् ब्रॊकॆन्—अन्द् थॆ फ़ॊल्लॊwइन्ग् सन्स्क्रित् वॆर्सॆस् चॊन्तैन् वीर-बल्लाळऽस् प्रैसॆस्)..षद
+(The upper portion is broken—and the following Sanskrit verses contain Vīra-Ballāḷa's praises)..षद
 
 १२३३ नॆय साधारण-संवत्सरद चैत्र-शु ५ वड्डवारद् अन्दु......न कोडि आ-प्रविस्ष्टद
 

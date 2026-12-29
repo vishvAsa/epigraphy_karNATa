@@ -162,7 +162,7 @@ unicode_script = "devanagari"
 
 व्यय) ई-धर्म्मव माडिद सोमय-दण्णायकर सोदरऌयरु मारूर चिक्क-केतय्य-दण्णायकर
 
-श्री-हस्तद वोप्प । श्री-गुरु । मङ्गलम् अहा श्री (wहत् फ़ोल्लोwस् इस् फल-स्तुति).
+श्री-हस्तद वोप्प । श्री-गुरु । मङ्गलम् अहा श्री (what follows is phala-stuti).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

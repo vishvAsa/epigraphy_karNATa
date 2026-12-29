@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[मेत्रेस् : वेर्से १ उपजाति ; वेर्सेस् २, ६ वसन्ततिलका ; वेर्से ३ पृथ्वी ; वेर्सेस् ४, ५, ७ शार्दूलविक्रीडित ; वेर्से ८ गीति ; वेर्से ९ इन्द्रवज्रा.]
+[Metres : Verse 1 Upajāti ; verses 2, 6 Vasantatilakā ; verse 3 Pṛithvī ; verses 4, 5, 7 Śārdūlavikrīḍita ; verse 8 Gīti ; verse 9 Indravajrā.]
 
 श्री-गुरुभ्यो नमः ॥ उपासते यां जनता-विभूत्यै समग्र-सस्य्-ओदय-हेतु-भूतां (तां) । कामप्रदा वः कलुष्-आपहंत्री भूया-
 

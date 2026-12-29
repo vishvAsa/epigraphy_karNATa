@@ -40,7 +40,7 @@ unicode_script = "devanagari"
 
 शुभम् अस्तु स्वस्ति श्री तिमॆय-नायकर ऒप्प श्री-केशवनाथ (back) शुभम् अस्तु स्वस्ति श्रीमतु आ-
 
-महाजनङ्गळ वृत्तिय विवर (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् गिफ़्त्, & नमॆस् ऒफ़् वृत्तिदार्स्)
+महाजनङ्गळ वृत्तिय विवर (here follow details of gift, & names of vṛttidārs)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

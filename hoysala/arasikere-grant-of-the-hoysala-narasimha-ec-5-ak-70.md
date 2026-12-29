@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 विक्रम-संवत्सरद कार्त्तिक-सु १ ....... ट्ट दत्ति (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् गिफ़्त् wइथ्
 
-नमॆस् ऒफ़् दॊनॊर्स्)
+names of donors)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

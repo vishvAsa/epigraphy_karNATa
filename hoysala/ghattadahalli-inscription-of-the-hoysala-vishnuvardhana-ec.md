@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 फलदाय नमो नित्यं शङ्कराय महात्मने ॥
 
-(फ़्रोम् हेरे तो भासते विष्णु-देवः ॥ in line 46 चोर्रेस्पोन्द्स् wइथ् नो. ५८ ओफ़् थिस् तलुक़्)
+(from here to bhāsatē Viṣṇu-Dēvaḥ || in line 46 corresponds with No. 58 of this Taluq)
 
 मोदलोऌ पोय्सऌअ-राज्य-लक्ष्मिय् ओदवं तोऌ-वल्पिनिं ताऌदि तन्न् ।
 

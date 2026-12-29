@@ -48,7 +48,7 @@ unicode_script = "devanagari"
 
 कॆळगॆ देवाल्यकॆय् अवनु यिक्कुवनल्ल | करस्तळद बसवि-देवङ्गॆ वृत्ति २ . . . . . . . . . . . . . . .
 
-(१९ लिनॆस् फ़ॊल्लॊwइन्ग् चॊन्तैन् नमॆस् ऒफ़् वृत्तिदर्स्.)
+(19 lines following contain names of vṛttidars.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

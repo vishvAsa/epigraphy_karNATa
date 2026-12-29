@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(नॊर्थ् तॊ थॆ रिघ्त् ऒफ़् जयलक्ष्मि)
+(North to the right of Jayalakṣmi)
 
 स्वस्ति-समस्त-भुवनास्रय स्री-प्रिथ्वी-वल्लभ महाराजाधिराज-परमेस्वर-
 
@@ -112,7 +112,7 @@ unicode_script = "devanagari"
 
 कॆरॆ
 
-(नॊर्थ् तॊ थॆ लॆफ़्त् ऒफ़् जयलक्ष्मि)
+(North to the left of Jayalakṣmi)
 
 ग् आदरदिन्दॆ तूम्बन् इक्किसिदम् पॊन् ||
 

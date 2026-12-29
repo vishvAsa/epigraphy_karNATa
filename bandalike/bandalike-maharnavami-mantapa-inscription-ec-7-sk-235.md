@@ -430,7 +430,7 @@ unicode_script = "devanagari"
 
 ग्रामव् अदक्के सीमे (here follow details of boundaries and further grants) यिन्त् इनितुमं धारा-पूर्व्व-
 
-कं माडि कोट्टरु । आ-महाजनङ्गऌअ वृत्तिय कुऌअ (हेरे फ़ोल्लोwस् थे लिस्त् ओफ़् वृत्तिदर्स् अन्द् थेइर् गिफ़्त्स्).
+कं माडि कोट्टरु । आ-महाजनङ्गऌअ वृत्तिय कुऌअ (here follows the list of vṛttidars and their gifts).
 
 स्वस्ति श्रीमतु होय्सऌअ-प्रताप-चक्रवर्त्ति वीर-बल्लाऌअ-देवन आ-चक्रवर्त्तिय पट्टद् अरसिय्
 
@@ -442,7 +442,7 @@ unicode_script = "devanagari"
 
 ब्राह्मणरिगे सर्व्व-बाधा-परिहारवागि धारा-पूर्व्वकं माडिकोट्ट वृत्तिगऌअ क्रमव् एन्त्
 
-एन्दडे (हेरे फ़ोल्लोwस् थे लिस्त् ओफ़् वृत्तिदर्स्).
+एन्दडे (here follows the list of vṛttidars).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

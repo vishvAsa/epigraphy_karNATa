@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 सावन्ताधिपति . ..-रायर गण्ड लिङ्गय-नायकरु यलहङ्क-नाड प्रभु.. .. रॆ-देव (ऒथॆर्स्
 
-नमॆद्)...... ....
+named)...... ....
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -36,7 +36,7 @@ unicode_script = "devanagari"
 
 कट्टु-गुत्तिगॆयागि मनॆ . . . . . ५ ऱ मर्य्यादि तिऱुवरु ऐदनॆय-वरुष मनॆ १ क्कॆ . . . . . . . . .
 
-(१७ लिनॆस् फ़ॊल्लॊwइन्ग् रॆपॆअत् सॊमॆ ऒफ़् थॆ अबॊवॆ तॆर्म्स् इन् कन्नड, ग्रन्थ अन्द् नागरी चरच्तॆर्स्)
+(17 lines following repeat some of the above terms in Kannaḍa, Grantha and Nāgarī caracters)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

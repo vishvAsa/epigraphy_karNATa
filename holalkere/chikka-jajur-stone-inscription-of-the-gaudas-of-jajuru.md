@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 पौत्र(म्)-परम्परॆयागॆ आ-चन्द्रार्क-स्थायिगळागि अनुभविसि यिर्रिय् ऎन्दु कॊट पत्र-सासन (हॆरॆ
 
-फ़ॊल्लॊw नमॆस् ऒफ़् wइत्नॆस्सॆस्).
+follow names of witnesses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

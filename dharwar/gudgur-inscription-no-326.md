@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-⟨१⟩ • [स्वस्ति] श्री राजसि[ङ्ग] ⟨२⟩ [पु]न्नमन्ति नाडाऌए • • ⟨३⟩ • यसेमेऌए ए • • ⟨४-५⟩ wओर्न् ओउत् ⟨६⟩ ऱिसिदो[न्]
+⟨१⟩ • [स्वस्ति] श्री राजसि[ङ्ग] ⟨२⟩ [पु]न्नमन्ति नाडाळॆ • • ⟨३⟩ • यसॆमॆळॆ ऎ • • ⟨४-५⟩ wऒर्न् ऒउत् ⟨६⟩ ऱिसिदो[न्]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

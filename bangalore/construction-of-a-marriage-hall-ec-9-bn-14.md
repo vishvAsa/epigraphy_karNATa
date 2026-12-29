@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 अलशूर् श्री-शुप्पराय-शुवामियारुक्कु तिरुक्कणम् अय्या-मुदलियार् कुमारन् वेदगिरि-मुदलियार्
 
-कट्टिवैत्त तिरु-क्कलियाण-मण्डपम् (अल्सॊ इन् तॆलुगु तॊ थॆ समॆ ऎफ़्फ़ॆच्त्).
+कट्टिवैत्त तिरु-क्कलियाण-मण्डपम् (Also in Telugu to the same effect).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-प्रोविसिओनल् अन्द् पर्तिअल् रेअदिन्ग् ०१/२०२१ (line 1) क [?*र्र्ति] x x x [थिस् इस् wहेरे थे ब्रेअक् इन् थे स्चुल्प्तुरे चोमेस्] (line 2) पु न्य श्री भ द्र स व (line 3) वी र्या या ध्या x (line 4) स पी ?ठ पू र्व् वे (line 5) ङ्ग म क्?उ ?र्व्वा (line 6) या ? ? ?
+प्रोविसिओनल् अन्द् पर्तिअल् रेअदिन्ग् ०१/२०२१ (line 1) क [?*र्र्ति] x x x [this is where the break in the sculpture comes] (line 2) पु न्य श्री भ द्र स व (line 3) वी र्या या ध्या x (line 4) स पी ?ठ पू र्व् वे (line 5) ङ्ग म क्?उ ?र्व्वा (line 6) या ? ? ?
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

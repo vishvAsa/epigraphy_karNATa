@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 पोचॆय-राजु | नॆगडि-कॊलबुन्न कुप्पण-गामुण्डु कॊडुकु गॊणद-गामुण्डु कॊडुकु बदि-गाम्-
 
-उण्डु कॊडुकु मरमा-गामुण्डु | (हॆरॆ फ़ॊल्लॊw पर्तिचुलर्स् ऒफ़् कॊडिगॆ लन्द्)
+उण्डु कॊडुकु मरमा-गामुण्डु | (here follow particulars of koḍige land)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

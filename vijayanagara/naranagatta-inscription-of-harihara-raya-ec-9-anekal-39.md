@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 ............ शुद्ध ४ सोमवारमन्दु हरिहर-राय राज्य-माडुत्तिरुवल्लि सिङ्गॆवो ........... नाय-
 
-करु (ऒथॆर्स् नमॆद्.) .............
+करु (others named.) .............
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

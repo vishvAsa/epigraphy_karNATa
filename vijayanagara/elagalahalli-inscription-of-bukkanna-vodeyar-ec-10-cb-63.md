@@ -48,7 +48,7 @@ unicode_script = "devanagari"
 
 तन्दॆ पोचि-नायक तायि पॆरियव-नायकितिगॆवु पुण्यवागि कॊट्ट ब्राह्मण-
 
-वृत्तिगळु (हॆरॆ फ़ॊल्लॊw नमॆस् ऒफ़् वृत्तिदार्स् अन्द् थॆ दॆतैल्स् ऒफ़् थॆइर् वृत्तिस् अन्द् उसुअल् फ़िनल् फ्रसॆस्)
+वृत्तिगळु (here follow names of Vṛttidārs and the details of their vṛttis and usual final phrases)
 
 इन्त् इवर मतव् इडिदु बरदातनु देवोजन मग बीरोज
 </details>

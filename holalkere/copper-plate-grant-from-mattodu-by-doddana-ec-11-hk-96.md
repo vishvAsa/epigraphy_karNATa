@@ -114,7 +114,7 @@ unicode_script = "devanagari"
 
 वृत्तिनां विनियोगश् च कथ्यते नरसापुरे ॥
 
-(हेरे फ़ोल्लोw नमेस् &च्. ओफ़् वृत्तिदर्स्, बोउन्दरिएस् अन्द् उसुअल् फ़िनल् वेर्सेस्).
+(here follow names &c. of vṛttidars, boundaries and usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

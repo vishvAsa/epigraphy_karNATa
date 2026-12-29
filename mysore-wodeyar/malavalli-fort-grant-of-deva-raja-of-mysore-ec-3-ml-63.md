@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 मुन्ताद-अष्ट-भोग-तेज-स्वाम्यव् ऎल्लऊ स्वामियवर दिव्य-श्री-पादक्कॆ सलूद् ऎन्दु बरसि कॊट्ट शिला-
 
-लिखित यिदक्कॆ फल-ग्रन्थ (हॆरॆ फ़ॊल्लॊw उसुअल् फल-श्लोकस्.)
+लिखित यिदक्कॆ फल-ग्रन्थ (here follow usual phala-ślōkas.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

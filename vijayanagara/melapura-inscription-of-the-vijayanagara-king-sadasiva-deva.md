@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 ४ श्री तिरुवॆङ्गडनाथ-देवर श्री-भन्डारक्कॆ नाऊ धारा-पूर्वकवागि . . . निदान-कालदल्लि मॊदलु
 
-वेदान्त-रामानुज-जीयरिगॆ (१८ लिनॆस् मॊरॆ इल्लॆगिब्लॆ.)
+वेदान्त-रामानुज-जीयरिगॆ (18 lines more illegible.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

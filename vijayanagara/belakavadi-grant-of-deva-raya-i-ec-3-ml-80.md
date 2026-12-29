@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 सिद्दन कुड-मगम् कॆम्पळ्ङ्ग .. सयं .... चन्द्रार्क्क......... दम्म कॊट्ट मग यी-
 
-धर्मवनु आवन् ऒब्बनु.... ........................ (२ लिनॆस् फ़ॊल्लॊwइन्ग् चॊन्तैन् उसुअल् फल-श्लोक.)
+धर्मवनु आवन् ऒब्बनु.... ........................ (2 lines following contain usual phala-ślōka.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

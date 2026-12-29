@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 समुद्र . . . . कॆरॆयनू ब्राम्हरु तम्म कय्य धनवनु इक्कि कट्टि अनु-
 
-भविसुव वृत्तिमन्तर विवर (हॆरॆ चॊमॆ दॆतैल्स् ऒफ़् वृत्तिदार्स्)
+भविसुव वृत्तिमन्तर विवर (here come details of vṛttidārs)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

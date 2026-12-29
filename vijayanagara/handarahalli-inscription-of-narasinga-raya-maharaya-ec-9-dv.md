@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 श्रीमन्-महा-मण्डलेश्वर ...... अग्रेसर नरसिङ्ग-राय-महारायरु पृथिवी-
 
-राज्यं गॆयुत्त् इरलु ...... (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् गिफ़्त् अन्द् नमॆस् &च्, वृत्तिदार्स्—रॆस्त् इल्लॆगिब्लॆ).
+राज्यं गॆयुत्त् इरलु ...... (here follow details of gift and names &c, vṛttidārs—rest illegible).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

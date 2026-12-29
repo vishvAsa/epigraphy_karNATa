@@ -82,7 +82,7 @@ unicode_script = "devanagari"
 
 नृपस्य तौ केवलम् इन्दु-सूर्य्यौ जनस्य नक्तं-दिव-लक्षणाय ॥
 
-दिग्-गजस्येव दान-श्रीस् सुमेरोर् इव (फ़ुर्थेर् प्लतेस् अरे मिस्सिन्ग्)
+दिग्-गजस्येव दान-श्रीस् सुमेरोर् इव (further plates are missing)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

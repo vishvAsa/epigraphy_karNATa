@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 दण्ड सेनियर . . . . .
 
-(इमगॆस् ऒफ़् सुन्दरन् अन्द् कुमारन् wइथ् थॆ नमॆस् अत्तचॆद्)
+(Images of Sundaran and Kumāran with the names attaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

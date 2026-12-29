@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 हार ......... बुक्कण्ण-ऒडॆय ... पृथ्वी-राज्यं गॆ ............. मह᳙-सामन्ताधि ............. नुद
 
-नयक (ऒथॆर्स् नमॆद्) .......
+नयक (others named) .......
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

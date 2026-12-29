@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 दलिय् इरुवरू ऎन्दु कॊट्ट गौडिकॆय क्रय-शासन । यिदकॆ साक्षिगळु (५ लिनॆस् फ़ॊल्लॊwइन्ग् चॊन्तैन्
 
-नमॆस् ऒफ़् wइत्नॆस्सॆस्).. ...
+names of witnesses).. ...
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

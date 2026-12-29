@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 बाडद राज-गुरु देवेन्द्र-गुरुविगॆ बिजण-देव .. कुम . धारा-पूर्व्वकं माडि बिट्ट धर्म्म
 
-प्रतिपाळकरु सॆटिगुत चन्दि-सॆटि (ऒथॆर्स् नमॆद्).
+प्रतिपाळकरु सॆटिगुत चन्दि-सॆटि (others named).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

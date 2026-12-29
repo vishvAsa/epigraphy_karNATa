@@ -30,7 +30,7 @@ unicode_script = "devanagari"
 
 क्रय-लक्षण-लक्षित-क्रय-दानव् आगि आ-चन्द्रार्क-स्थायिय् आगि मक्कळु-मक्कळु-पॆरियन्तर
 
-धारा-पूर्भकम् माडि कॊट्ट क्रय-शासन (११ लिनॆस् फ़ॊल्लॊwइन्ग् चॊन्तैन् थॆ नमॆस् ऒफ़् वृत्तिदर्स्, &च्.)
+धारा-पूर्भकम् माडि कॊट्ट क्रय-शासन (11 lines following contain the names of vṛttidars, &c.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

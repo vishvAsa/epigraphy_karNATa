@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(लिनेस् १ तो २१ थे समे अस् इन् नो. ३० ओफ़् थे गुण्ड्लुपेत् तलुक़्).
+(Lines 1 to 21 the same as in No. 30 of the Guṇḍlupet Taluq).
 
 रङ्ग-क्षितीन्द्राच्युतदेव-रायौ रक्षा-धुरिणाव् इव राम-कृष्णौ ।
 

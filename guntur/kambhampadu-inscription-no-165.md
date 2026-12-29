@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[फ़िर्स्त् फ़चे.] ⟨१⟩ जय संव्वत्सर फाल्गुण ⟨२⟩ शु १० आ नव्रावुल पोच- ⟨३⟩ मरेड्डि वीर्लु
+[First Face.] ⟨१⟩ जय संव्वत्सर फाल्गुण ⟨२⟩ शु १० आ नव्रावुल पोच- ⟨३⟩ मरॆड्डि वीर्लु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

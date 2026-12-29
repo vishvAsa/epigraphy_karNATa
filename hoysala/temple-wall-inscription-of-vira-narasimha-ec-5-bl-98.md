@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(फ़्रॊम् थॆ बॆगिन्निन्ग् तॊ वीरावतारोर्व्विपम् in line 37, चॊर्रॆस्पॊन्द्स् wइथ् नॊ. ९२) अन्तु हॊय्-
+(From the beginning to vīrāvatārōrvvipam in line 37, corresponds with No. 92) अन्तु हॊय्-
 
 सळ भुज-बळ श्री-वीर-नारसिंह . . . . . . राजधानि-द्वारसमुद्रद नॆलॆवीडि-
 

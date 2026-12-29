@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 तातमानमनान् आजि-शमावासन मा मम ॥
 
-गत-प्रत्यागतैक-श्लोक (विदे सेपरते पगे फ़ोर् थिस् बन्ध).
+गत-प्रत्यागतैक-श्लोक (vide separate page for this bandha).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

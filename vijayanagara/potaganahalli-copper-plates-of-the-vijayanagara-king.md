@@ -118,7 +118,7 @@ unicode_script = "devanagari"
 
 ततो᳙ वृत्ति-गृहीतृईणां नाम-गोत्रादि लिख्यते ।
 
-(हेरे फ़ोल्लोw नमेस् &च्. ओफ़् वृत्तिदार्स्, अन्द् बोउन्दरिएस् इन् थे लन्गुअगे ओफ़् थे चोउन्त्र्य्)
+(here follow names &c. of vṛttidārs, and boundaries in the language of the country)
 
 अच्युतेन्द्र-महाराय-शासनेन सभापतिः ।
 

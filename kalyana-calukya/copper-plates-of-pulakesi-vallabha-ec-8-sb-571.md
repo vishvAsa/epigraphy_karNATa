@@ -76,7 +76,7 @@ unicode_script = "devanagari"
 
 पोरगागले सलेवुगेय भागम् कमर वसन्तकुमार इदके सक्कि रेवम गाविगनु (ओथेर्स्
 
-नमेद्).
+named).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

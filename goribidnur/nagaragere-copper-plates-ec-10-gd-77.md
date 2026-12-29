@@ -182,7 +182,7 @@ unicode_script = "devanagari"
 
 वृत्ति-प्रतिगृहीतृईणां वक्ष्ये नामान्य् अनुक्रमात् ॥
 
-(हेरे फ़ोल्लोw नमेस् ओफ़् दोनेएस् अन्द् देतैल्स् ओफ़् गिफ़्त्स् अन्द् थेइर् बोउन्दरिएस् इन् थे कर्नाटक लन्गुअगे) य
+(here follow names of donees and details of gifts and their boundaries in the Karnāṭaka language) य
 
 एतं परिपालयति स दातृ-समान-फल-भागी भवति । यस् तु लोभान् मोहाद्
 
