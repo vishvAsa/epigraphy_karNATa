@@ -3,534 +3,395 @@ title = "Grama inscription of the Hoysala king Viṣṇuvardhana (EC 5 Hn 116)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.hoysala.grama-inscription-of-the-hoysala-king-visnuvardhana-ec-5-hn`](https://indike.org/pramana/inp.epigraphy.deccan.hoysala.grama-inscription-of-the-hoysala-king-visnuvardhana-ec-5-hn) · **Language:** `kn` · **Date:** 1123
+- **Source & context:** 1122–23 · Stone south of the Dharmēśvara temple at Grāma. Sanskrit and Kannada. · EC V · [II, pp. 98–101](https://archive.org/download/india.history.resource.93142/93142.pdf#page=104) · [I, Roman pp. 72–75](https://archive.org/download/epigraphiacarnat05mysouoft/epigraphiacarnat05mysouoft.pdf#page=150) · [I, English pp. 33–34](https://archive.org/download/epigraphiacarnat05mysouoft/epigraphiacarnat05mysouoft.pdf#page=719) · 55 lines · [Śāntigrāma index](/epigraphy_karNATa/shAntigrAma/)
+- **Note:** Śaka 1044, Śubhakṛt, Pauṣa, dark tenth, Monday, Uttarāyaṇa Saṅkramaṇa. The Śaka year spans 1122–23 CE. Rice dates the record to 1123. The transfer of Śāntigrāma begins in line 44.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्रीमत्-त्रैलोक्य-पूज्याय सर्व्व-कर्म्म-सु-šआक्षिणे |
+1 श्रीमत्त्रैळोक्यपूज्याय सर्व्वकर्म्मसुसाक्षिणे । फळदाय नमो नित्यं केशवाय शिवाय च ॥ श्रीसोदरां
 
-फलदाय नमो नित्यं केšअवाय šइवाय च ||
+2 बुजभवादुदितो त्रिरत्रिजातेंदुपुत्रबुधपुत्रपुरूरवस्तः आयुस्ततश्च नहुषो नहुषाः
 
-श्रिšओदराम्बुजभवाद् उदितोऽत्रिर् अत्रि-
+3 द्ययातिस्तस्माद्यदुर्य्यदुकुळे बहवो बभूवुः । ख्यातेषु तेषु नृपतिः कथितः कदाचित्‌ कश्चिद्वने मुनिवरेण शळः कराळः शार्द्दू
 
-जातेन्दु-पुत्र-बुध-पुत्र-पुरूरवस्तः |
+4 ळकं प्रति हि पॊय्सळ इत्यतो भूत्तस्याभिधा मुनिवचो पि चमूरलक्ष्म ॥ ततो द्वारावतीनाथाः पॊय्सळा द्वीपिलांछनाः । जाताः शशपु
 
-आयुस् ततš च नहुषो नहुषाद् ययातिस्
+5 रे तेषु विनयादित्यभूपतिः ॥ मण्डळाग्रसमुत्पन्नतेजसा द्विडब्धयः । आकृष्य जीवनं तेन निश्शेषं शोषिता भुवि ॥ प्रीतिं स स्वकरेण
 
-तस्माद् यदुर् यदु-कुले बहवो बभूवुः ||
+6 सर्व्वभुवनस्योत्पादयन्‌ चंद्रवद्भीतिं वैरिकुळेषु दण्डमुखतस्संपादयन्‌ धर्म्मवत् । स्फीतिं साधुजने निजावतरणादारोपयन्‌ कृष्णवच्चक्रे
 
-ख्यातेषु तेषु न्ड़्पतिः कथितः कदाचित्
+7 शुक्लतरं वरो निजयशश्चक्रेण चक्रं भुवः ॥ लेखेव वेळेव सुमेखळेव सुधांशुबिंबस्य सुधांबुराशेः । सुधाचळस्याभवदग्रभामा तस्याः प्रिया
 
-कšचिद् वने मुनि-वरेण šअळः कराळं |
+8 श्रीकेळॆयब्बनामा ॥ गंगापयोध्योरिव पुण्यहेतुः संगस्तयोरप्यभवत्सहेतुः । पुत्रस्ततो भूदॆऱॆयंगनामा सीमा गुणग्रामभृतां प्रसि
 
-šआर्दूळकं प्रति हि पॊय् सळ इत्य् अतोऽभूत्
+9 द्धः । कृपया च कृपाणेन प्रजा भूमेश्च कंटकान् । रक्षन्‌ धर्म्मसुतो जातः क्षत्रधर्म्मसुतः प्रियः । आ नरपतिगंभोदिगनूनगभीरतॆयिंद समनिसिर्द्दं
 
-तस्याभिधा मुनि-वचोऽपि चमूरु-लक्ष्म ||
+10 तिरॆ सन्मानिनि येचलदेवि मनोनयनप्रीति समनिसलु समनिसिदळु ॥ उभयकुलशुद्धॆयॆनिपा शुभलक्षणगं सुभचरितनॆनिप्पा प्रभुगं
 
-ततो द्वारावती-नाथाः पॊय्सळा द्वीपि-लाञ्छनाः |
+11 मूवर्त्तनयर्स्सुभगर्ब्बल्लाळविष्णुवुदॆयादित्यर् । श्रुतिकथितपथदॊळमर्द्दिरॆ गतिगळु शुद्धात्मतत्त्वदॊळु तिळिदिरॆ सन्मतिगळु पुण्यात्मरिवर्ग्ग
 
-जाताš šअšअपुरे तेषु विनयादित्य-भूपतिः ||
+12 तिगं राज्यक्कमॊप्पॆ भाजनमादरु ॥ मददिनिदिराद पांड्यन मदमं निजखळ्गबळदॆ कच्चियॆ कळॆदोवदॆ राज्यलक्ष्मियं कॊंडाडतक्केवळमॆ विष्णु
 
-मण्डलाग्र-समुत्पन्न-तेजसा द्विड्-बळाब्धयः |
+13 बल्लाळनृपरु ॥ दोरसमुद्रदल्लि जगदेवन सेनॆयनिक्कि तम्म तोळ्वीरसमुद्रमागॆ जयलक्ष्मिगॆ तद्गजवक्त्ररक्तकाश्मीरविलेपमं नॆऱपि तत्पद
 
-आक्ड़्ष्य जीवनं तेन निššएषं šओषिता भुवि ||
+14 कं बॆरसॆय्दु कॊंडु भण्डारमना नृपर्त्तळॆद वीरमनारॊ गभीररॆन्नदरु ॥ परमाराध्यं महेशं कुलवधु विजयश्री नॆलं पोष्यवर्ग्गं दॊरॆग
 
-प्रीतिं स स्व-करेण सर्व्व-भुवनस्योत्पादयम्š चन्द्रवत्
+15 ळु वैवाहसंबन्धिगळॆनॆ नॆगर्द्दा ऱायरंभोजाण्डोदरदॊळु तॆंगाय नीरन्तिरॆ तिळिद जसं तन्न भण्डारमागुत्तिरॆ बल्लाळावनीशं पॊगळॆ जगम
 
-भीतिं वैरि-कुलेषु दण्ड-मुखतस् सम्पादयन् धर्मवत् |
+16 शेषं महत्त्वक्कॆ नोन्तर् ॥ जयति धरणिलोकोत्तंसितात्मीयपादः चतुरविबुधगोष्ठीप्रौढवाणीविनोदः सकळचतुरविद्याहृद्य
 
-स्फीतिं साधु-जने निजावतरणाद् अरोपयन् क्ड़्ष्णवच्
+17 गंभीरभावः विपुळविजयलक्ष्मीवल्लभो विष्णु देवः ॥ रवितेजोलतॆयॊळु पोदळ्द फळमॆंबन्तिर्प्पिनं पूर्ण्णबिंबवनुळ्ळिन्दुयशोविशाळलतॆ
 
-चक्रे šउक्लतरं वरो निज-यšअš-चक्रेण चक्रं भुवः ||
+18 यॊळु पूगॊंचलंतिर्प्पिनं धवळच्छत्रद तण्पु भूमिगमर्द्दिर्प्पन्तिर्प्पिनं क्षत्रधर्म्मविळंबं पॊगळ्वंगळुंबमॆनिसित्ता विष्णुभूपाळ
 
-लेखेव वेळेव सु-मेखळेव सुधांšउ-बिम्बस्य सुधाम्बुराšएः |
+19 नॊळु ॥ परनृपरं तडं सदिदु बेलियनिक्कि पटुप्रतापमुब्बिरॆ तळकाड नीडु गडिदळकुऱॆ सुट्टु तुरंगमांघ्रिसंचरणदिनुत्तुर्वीररस
 
-सुराचळस्याभवद् अग्र-भामा तस्य प्रिया šरी-कॆळॆयब्ब-नामा ||
+20 दॊळु पदनादडॆ कूडॆ बित्तिदं सुरुचिरकीर्त्तियं नृपशिखामणि साहसगंगपॊय्सळ ॥ पददॊळु कूर्म्मस्वरूपं नयनयुगदॊळु मत्स्यरूपं
 
-गङ्गा-पयोध्योर् इव पुण्य-हेतुः सङ्गस् तयोर् अप्य् अभवत् सु-हेतुः |
+21 घनग्रीवदॊळादिक्रोडरूपं नडुविनॊळु न्नृसिंहत्वमात्मप्रभावास्पददॊळु रामाश्रयत्त्वं मतिविकसनदॊळु बौद्धरूपागि गुज्जागदॆ कल्कित्व
 
-पुत्रस् ततोऽभूद् ऎऱॆयङ्ग-नामा सीमा गुण-ग्रामभ्ड़्तां प्रसिद्धः ||
+22 क्कॆ मॆय्तारद हरियॆनिपं विष्णु विष्णुक्षितीश ॥ धुरदॊळु माऱान्तरं कॊंदपनॆरॆद जनक्कित्तपं भीतियिंदं शरणॆंदार्ब्बंदडं कादपनिदु पुसि
 
-क्ड़्पया च क्ड़्पाणेन प्रजा भूमेš च कण्टकान् |
+23 यॆंबुद्धतर्क्कादि नोर्क्कच्चरियिंदं नोर्क्कल्लदडॆ मऱॆगॆ वन्दि नोर्क्कट्टि कॊलुगुं करदीगुं कागुमॆंतुं सॆणसुव डटरार्प्पॊय्सळंगं जवंगं ॥
 
-रक्षन् धर्म-सुतो जातः क्षत्र-धर्म-सुतः प्रियः ||
+24 स्वस्ति समधिगतपंचमहाशब्दमहामण्डळेश्वरनुं द्वारावतीपुरवराधीश्वरनुं यदुकुळकळशकळितनृपधर्म्महर्म्म्यमूळस्तंभनुं प्रति
 
-आ-नरपतिग् अम्भोधिग् अ- | नून-गभीरतॆयिं समनिसिर्द्दन्तिरॆ सन्- |
+25 हतप्रतापविजितविजयारंभनुं वासन्तिकादेवीलब्धवरप्रसादनुं श्रीमन्मुकुन्दपादारविन्दवन्दनविनोदनुं अक्षुण्णलक्ष्मीलक्षित
 
-मानिनि येचल-देवि म-नो-नयन-प्रीति समनिसलु समनिसिदळ् ||
+26 वक्षप्रदेसनुं प्रतिदिनोपचीयमानपुण्यप्रवेसनुं शार्द्दूललांछननुं पद्मसद्मतपऱ्पूतवेदपर्ब्बताधीश्वरनुं राजसमाजभास्वर
 
-उभय-कुल-šउद्धॆय् ऎनिप् आ- | सुभ-लक्षणॆगं सु-चरित-भरितन् ऎनिप्प् आ- |
+27 नुं यशःप्रसरपरिपूर्ण्णपद्मजाण्डनुं मलपरॊळ्ग्गण्डनुं तळकाडुनंगलिकॊंगुनॊणंबवाडिबनवासॆहानुंगल्लुगॊण्ड भुजबळवीर
 
-प्रभुगं मूवर् त्तनयर् | स्सुभगर् ब्बल्लाळ-विष्णु-वुदॆयादित्यर् ||
+28 गंगनुं विजयनारायणनुं आळिं मुन्निऱिवनुं शौर्य्यमं मॆऱिवनॆनिसिद श्रीविष्णु वर्द्धनदेवर पादाराधनॆयिन्दगण्यकारुण्यम
 
-šरुति-कथित-पथदॊळ् अमर्द् इरॆ | गतिगळु šउद्धात्म-तत्वदॊळु तिळ्द् इरॆ सन्- |
+29 तियॆनिसिद श्रीमत्पिरियरसिपट्टमहादेविशान्तलदेवियरु ॥ पतिभक्ति भवद्दॆय्वक्कं हितमॆंबुदनऱिदु विनयदिं विष्णु महीपतियं
 
-मतिगळु पुण्यात्मर् इवर् | ग्गतिगं राज्यक्कम् ऒप्पॆ भाजनम् आदर् ||
+30 मॆच्चिसुतॆ महासति शान्तलदेवि पट्टमं धरॆयिसिदळु ॥ गिरिजॆय पादपद्मविगळज्जळदिंदमॆ कॊर्ब्बि नीति विस्तरिसिरॆ सॊंपु वॆत्त पुरुषब्र
 
-मददिन् इदिराद पाण्ड्यन | मदमं निज-खळ्ग-बळदॆ कर्च्चियॆ कळॆद् ओ- |
+31 तदिं दळमेऱि भाग्यमंजरिगळनान्तु रंजिसुव शान्तलदेविय रूपुकल्पवल्लरियदर्द्दत्तु विष्णु नृपनॆंब समुन्नतकल्पवृक्षमं ॥
 
-वदॆ राज्य-लक्ष्मियं कॊण्ड् | अडटर् क्केवळमॆ विष्णु-बल्लाळ-न्ड़्पर् ||
+32 सततं नोर्प्पडॆ लक्ष्मीदेवतॆ रणब्यापारदॊळु खळ्गदेवतॆ बिण्णिन्दमॆ भूमिदेवतॆ जनक्कॆल्लंददिंदं पुण्यदेवतॆ वाग्देवतॆ विद्दॆयॊळु सकळ
 
-दोरसमुद्रदल्लि जग-देवन सेनॆयन् इक्कि तम्म तोळ् |
+33 कार्य्योद्योगदॊळु मंत्रदेवतॆ नाथंगॆनॆ शान्तिदेवियनदिन्ने वण्णिपं बण्णिप ॥ पितृ मारसिंगनमळब्रतयुतॆ तायि माचिकब्बॆ त
 
-वीर-समुद्रम् आगॆ जय-लक्ष्मिगॆ तद्-गज-वक्त्र-रक्त-का- |
+34 न्निंदॆ महोन्नतियं तळॆदिरॆ विष्णुवनतिशयमॆनॆ शान्तिदेवियाराधिसिदळु ॥ बसनं पतिहितदल्लियॆ बसनं द्विजदेवपूजॆयल्लियॆनॆग
 
-šमीर-विलेपमं नॆऱपि तत्-पदकं बॆरस् ऎय्दॆ कॊण्डु भण्- |
+35 र्द्दा बसनं नोंपिगळल्लियॆ बसनंगळु शान्तिदेवियॊळु पॆऱुमॊळवॆ ॥ पतिय कळंकमनात्मद्युतियिंदपहरिसळॆंदु रोहिणियं पतिहितॆ शान्तलदे
 
-डारमन् आ-न्ड़्पर् तळॆद वीरमन् आरॊ गभीरम् ऎन्नदर् ||
+36 विय सितकीर्त्तिज्योत्स्नॆ संततं नगुतिर्क्कुं ॥ स्वस्त्यनवरतपरमकल्याणाभ्युदयसहस्रफळभोगभागिनीद्वितीयलक्ष्मीसमानॆयु मनस्विनि
 
-परमाराध्यं महेšअं कुल-वधु विजय-šरी नॆलं पोष्य-वर्ग्गं |
+37 मानसीमॆयु धर्म्मेश्वरवरप्रसादपुत्रियुं । केतकदळापहासिकेकरकळापकमनीयनेत्रॆयुं बरिपुरपयोनिधिजनितकमळॆयुं
 
-दॊरॆगळ् वैवाह-सम्बन्धिगळ् ऎनॆ नॆगर्द् आ-रायर् अम्भोजजाण्डो- |
+38 अक्षुण्णपुण्यब्रताचरणविमळॆयु । परिवारतारकापरिवृतनवेन्दुलेखॆयु । भुवनजनपुण्यपुष्टकल्पकुजशाखॆयु । यशःप्रसरपा
 
-दरदॊळु तॆङ्गाय नीर् अन्तिरॆ तिळ्द जसं तन्न भण्डारम् आगुत्-
+39 ण्डुरितदिक्पाळचूडामणियु । नगराजनन्दनापदारविन्दवन्दनाभिरुचियु । श्यामळकोमळभ्रूविडंबजितशचियु । अगण्यलावण्य
 
-तिरॆ बल्लाळावनीšअं पॊगळॆ जगम् असेषं महत्वक्कॆ नोन्तं ||
+40 संपन्नॆयु । मृदुमधुरवचनप्रसन्नॆयु । पंचलकारपंचरत्नयुक्तॆयु । श्रीमद्विष्णु वर्द्धनहॊय्सळमहीपाळपादाब्जभक्तॆयु । संगी
 
-जयति धरणि-लोकोत्तंसितात्मीय-पादः
+41 तविद्यासरस्वतियुमभिनवारुन्धतियुमॆनिसिद श्रीमत्पिरियरसिपट्टमहादेविशान्तलदेवियर्ग्गॆ सकारुण्यदिं श्रीमत्त्रिभुवनमल्लवीरगंगवि
 
-चतुर-विबुध-गोष्ठी-प्रौढ-वाणी-विनोदः |
+42 ष्णुवर्द्धनहॊय्सळदेवरु मूडलु नंगलिय हडियघट्ट तॆंकलु कॊंगु चेरमनमलॆ हडुवलु बारकनूरघट्टवादियागि बडगलु हॆऱ्दॊऱॆ सा
 
-सकळ-चतुर-विद्या-ह्ड़्द्य-गम्भीर-भावः
+43 विमलॆयिंदॊळगण भूमियं भुजबळावष्टंभदिंद दुष्टनिग्रहशिष्टप्रतिपाळनॆयिं पाळिसु त्तं श्रीमद्राजधानिबॆलुहूर बीडिनलु सुखसंकथाविनोददिं
 
-विपुळ-विजय-लक्ष्मी-वल्लभो विष्णु-देवः ||
+44 राज्यं गॆय्युत्तमिर्द्दु सकवरिष १०४४ नॆय शुभकृत्संवत्सरद पौष्यबहुळ १० सोमवारवुत्तरायणसंक्रमणदलु सीगॆनाडॊळगण शान्तिग्राम
 
-रवि-तेजो-लतॆयॊळ् पॊदळ्द फळम् ऎम्ब् अन्त् इर्प्पिनं पूर्ण्ण-बिम्- |
+45 वा ग्रामक्कॆ प्रविष्टम … गॊंडु हारुवनहळ्ळि गॊडॆयनहळ्ळि गौरियहळ्ळि सिरियबडगि कॊम्मनहळ्ळि चिक्कहण्डऱंगॆ कॊरवंगल करडियमॊळगागि यिन्नूऱ
 
-बवन् उळ्ळ् इन्दु-यšओ-विšआळ-लतॆयॊळ् पू-गॊञ्चल् अन्त् इर्प्पिनं |
+46 इर्प्पदिंबर्द्विजराजर्ग्गॆ सर्व्वनमस्यवागि समस्तरुं धारापूर्व्वकं माडि श्रीमत्पिरियरसिपट्टमहादेविशान्तलदेवियर्ग्गी ग्राममाचंद्रार्क्कता
 
-धवळ-च्छत्रद तण्पु भूमिग् अमर्द् इर्प्पन्त् इर्प्पिनं क्षत्र-ध- |
+47 रंबरं सलुवन्तिरलु कारुण्यं गॆय्दु कॊट्टरदऱॊळगॆ श्रीमत्शान्तलदेविय तन्दॆ हॆर्ग्गडॆमारसिंगिमय्य माडिसिद श्रीधर्म्मेश्वरदेवर्ग्गॆ पूजॆपुनस्का
 
-र्म्म-विळम्बं पॊगळ्वङ्ग् अळुम्बम् ऎनिसुत्त् आ-विष्णु-भूपाळनॊळ् ||
+48 रक्कॆ कॊट्ट तळवृत्ति देवर मुन्नण बॆद्दलॆयल्लिं मूडण कॆऱॆय कॆळगण बयल सीमॆ हडुवलु नन्दनवन बडगलु कानि मूडलु सेतुविंगॆ हों
 
-पर-न्ड़्परं तडं सदिदु बेलियन् इक्कि पटु-प्रतापम् उर्- |
+49 द दारि तॆंकलु तुडिकॆय मुन्नण बट्टॆ नीरॊत्तिंगॆ देवणभट्टरु कॊट्ट बॆद्दलॆ हिरियकॆऱॆय कॆळगॆ वैजनाथपुळिसास कॊट्ट गद्दॆ कम्म हत्तु
 
-ब्बिरॆ तळकाड नीडु गडिद् अळ्कुऱॆ सुट्टु तुरङ्गमाङ्घ्रि-सञ्- |
+50 किऱियहण्डऱंगिनल्लियर्द्धवुं करडियर्द्धमुं धारापूर्व्वकं माडि विष्णु वर्द्धनदेवरु स्थानापति शिवशक्तिपंडितर्ग्गॆ कॊट्टरी धर्म्मव प्रतिपाळि
 
-चरणदिन् उर्त्तु वीर-रसदॊळ् पदन् आदडॆ कूडॆ बित्तिदं |
+51 सिदर्ग्गॆ श्रीवारणासियलु सायिरकविलॆय कोडुं कॊळगुमं हॊन्नलु कट्टिसि सायिर वेदपारगरप्प ब्राह्मणरिगॆ
 
-सुरुचिर-कीर्त्तियं न्ड़्प-šइखामणि साहस-गङ्ग-पॊय्सळ ||
+52 कॊट्ट फल । ई धर्म्मव किडिसिदवर्ग्गॆ या कविलॆवना ब्राह्मणरुमना तीर्थ्थदलु कॊंद पाप ॥ बहुभिर्व्वसुधा दत्ता राजभिस्सगरादिभिः । य
 
-पददॊळ् कूर्म्म-स्वरूपं नयन-युगळदॊळ् मत्स्य-रूपं घन-ग्री- |
+53 स्य यस्य यदा भूमिस्तस्य तस्य तदा फलं ॥ स्वदत्तां परदत्तां वा यो हरेति वसुन्धरां । षष्टिं वर्षसहस्राणि विष्ठायां जायते क्रि
 
-वदॊळ् आदि-क्रोड-रूपं नडुविनॊळु न्ड़्सिंहत्वम् आत्म-प्रभावा- |
+54 मिः । गामेकां रत्निकामेकां भूमेरप्येकमंगुलं होरं नरकमाप्नोति यावदाभूतसंप्लवं ॥ सामान्यो यं धर्म्मसेतुर्नृपाणां
 
-स्पददॊळ् रामाšरयत्वं मति-विकसनदॊळ् बौद्ध-रूप् आगि गुज्ज् आ- |
+55 काले काले पालनीयो भवद्भिस्सर्व्वानेतान्भाविनः पार्थिवेंद्रो भूयो भूयो याचते रामचंद्रः ॥ श्री
+</details>
 
-गदॆ कल्कित्वक्कॆ मॆय् तारद हरिय् ऎनिपं विष्णु विष्णु-क्षितीšअं ||
+<details><summary>Original / Transliteration (Knda)</summary>
 
-धुरदॊळ् माऱान्तरं कॊण्डपन् ऎरॆद जनक्क् इत्तपम् भीतियिन्दं |
+1 ಶ್ರೀಮತ್ತ್ರೈಳೋಕ್ಯಪೂಜ್ಯಾಯ ಸರ್ವ್ವಕರ್ಮ್ಮಸುಸಾಕ್ಷಿಣೇ । ಫಳದಾಯ ನಮೋ ನಿತ್ಯಂ ಕೇಶವಾಯ ಶಿವಾಯ ಚ ॥ ಶ್ರೀಸೋದರಾಂ
 
-šअरण् ऎन्द् आर् ब्बन्दडं कादपन् इदु पुसिय् ऎम्ब् उद्धतर् क्कादि नॊर्क्क् अच्- |
+2 ಬುಜಭವಾದುದಿತೋ ತ್ರಿರತ್ರಿಜಾತೇಂದುಪುತ್ರಬುಧಪುತ್ರಪುರೂರವಸ್ತಃ ಆಯುಸ್ತತಶ್ಚ ನಹುಷೋ ನಹುಷಾಃ
 
-चरियिन्दं बेडि नॊर्क्कल्लदडॆ मऱॆगॆ वन्दिर्द्दु नॊर्क्क् अट्टि कॊल्गुं |
+3 ದ್ಯಯಾತಿಸ್ತಸ್ಮಾದ್ಯದುರ್ಯ್ಯದುಕುಳೇ ಬಹವೋ ಬಭೂವುಃ । ಖ್ಯಾತೇಷು ತೇಷು ನೃಪತಿಃ ಕಥಿತಃ ಕದಾಚಿತ್‌ ಕಶ್ಚಿದ್ವನೇ ಮುನಿವರೇಣ ಶಳಃ ಕರಾಳಃ ಶಾರ್ದ್ದೂ
 
-करद् ईगुं कागुम् ऎन्तुं सॆणसुव्-अदटर् आर् प्पॊय्सळङ्गं जवङ्गं ||
+4 ಳಕಂ ಪ್ರತಿ ಹಿ ಪೊಯ್ಸಳ ಇತ್ಯತೋ ಭೂತ್ತಸ್ಯಾಭಿಧಾ ಮುನಿವಚೋ ಪಿ ಚಮೂರಲಕ್ಷ್ಮ ॥ ತತೋ ದ್ವಾರಾವತೀನಾಥಾಃ ಪೊಯ್ಸಳಾ ದ್ವೀಪಿಲಾಂಛನಾಃ । ಜಾತಾಃ ಶಶಪು
 
-स्वस्ति समधिगत-पञ्च-महा-šअब्द-महा-मण्डलेšवरनुम् द्वारावती-पुर-
+5 ರೇ ತೇಷು ವಿನಯಾದಿತ್ಯಭೂಪತಿಃ ॥ ಮಣ್ಡಳಾಗ್ರಸಮುತ್ಪನ್ನತೇಜಸಾ ದ್ವಿಡಬ್ಧಯಃ । ಆಕೃಷ್ಯ ಜೀವನಂ ತೇನ ನಿಶ್ಶೇಷಂ ಶೋಷಿತಾ ಭುವಿ ॥ ಪ್ರೀತಿಂ ಸ ಸ್ವಕರೇಣ
 
-वराधीšवरनुं यदु-कुळ-कलšअ-कळ्त-न्ड़्प-धर्म्म-हर्म्म्य-मूळ-स्तम्-
+6 ಸರ್ವ್ವಭುವನಸ್ಯೋತ್ಪಾದಯನ್‌ ಚಂದ್ರವದ್ಭೀತಿಂ ವೈರಿಕುಳೇಷು ದಣ್ಡಮುಖತಸ್ಸಂಪಾದಯನ್‌ ಧರ್ಮ್ಮವತ್ । ಸ್ಫೀತಿಂ ಸಾಧುಜನೇ ನಿಜಾವತರಣಾದಾರೋಪಯನ್‌ ಕೃಷ್ಣವಚ್ಚಕ್ರೇ
 
-भनुं अप्रतिहत-प्रताप-विजित-विजयारम्भनुं वासन्तिका-देवी-लब्ध-वर-
+7 ಶುಕ್ಲತರಂ ವರೋ ನಿಜಯಶಶ್ಚಕ್ರೇಣ ಚಕ್ರಂ ಭುವಃ ॥ ಲೇಖೇವ ವೇಳೇವ ಸುಮೇಖಳೇವ ಸುಧಾಂಶುಬಿಂಬಸ್ಯ ಸುಧಾಂಬುರಾಶೇಃ । ಸುಧಾಚಳಸ್ಯಾಭವದಗ್ರಭಾಮಾ ತಸ್ಯಾಃ ಪ್ರಿಯಾ
 
-प्रसादनुं šरीमन्-मुकुन्द-पादारविन्द-वन्दन-विनोदनुं अक्षुण्ण-लक्-
+8 ಶ್ರೀಕೇಳೆಯಬ್ಬನಾಮಾ ॥ ಗಂಗಾಪಯೋಧ್ಯೋರಿವ ಪುಣ್ಯಹೇತುಃ ಸಂಗಸ್ತಯೋರಪ್ಯಭವತ್ಸಹೇತುಃ । ಪುತ್ರಸ್ತತೋ ಭೂದೆಱೆಯಂಗನಾಮಾ ಸೀಮಾ ಗುಣಗ್ರಾಮಭೃತಾಂ ಪ್ರಸಿ
 
-ष्मी-लक्षित-वक्षः-प्रदेšअनुं प्रतिदिनोपचीयमान-पुण्य-प्रवेšअनुं
+9 ದ್ಧಃ । ಕೃಪಯಾ ಚ ಕೃಪಾಣೇನ ಪ್ರಜಾ ಭೂಮೇಶ್ಚ ಕಂಟಕಾನ್ । ರಕ್ಷನ್‌ ಧರ್ಮ್ಮಸುತೋ ಜಾತಃ ಕ್ಷತ್ರಧರ್ಮ್ಮಸುತಃ ಪ್ರಿಯಃ । ಆ ನರಪತಿಗಂಭೋದಿಗನೂನಗಭೀರತೆಯಿಂದ ಸಮನಿಸಿರ್ದ್ದಂ
 
-šआर्द्दूळ-लाञ्छननुं पद्मसद्म-तपऱ्-पूत-वेद-पर्ब्बताधीšवरनुं
+10 ತಿರೆ ಸನ್ಮಾನಿನಿ ಯೇಚಲದೇವಿ ಮನೋನಯನಪ್ರೀತಿ ಸಮನಿಸಲು ಸಮನಿಸಿದಳು ॥ ಉಭಯಕುಲಶುದ್ಧೆಯೆನಿಪಾ ಶುಭಲಕ್ಷಣಗಂ ಸುಭಚರಿತನೆನಿಪ್ಪಾ ಪ್ರಭುಗಂ
 
-राज-समाज-भास्वरनुं यšअः-प्रसर-परिपूर्ण्ण-पद्मजाण्डनुं मलप-
+11 ಮೂವರ್ತ್ತನಯರ್ಸ್ಸುಭಗರ್ಬ್ಬಲ್ಲಾಳವಿಷ್ಣುವುದೆಯಾದಿತ್ಯರ್ । ಶ್ರುತಿಕಥಿತಪಥದೊಳಮರ್ದ್ದಿರೆ ಗತಿಗಳು ಶುದ್ಧಾತ್ಮತತ್ತ್ವದೊಳು ತಿಳಿದಿರೆ ಸನ್ಮತಿಗಳು ಪುಣ್ಯಾತ್ಮರಿವರ್ಗ್ಗ
 
-रॊळ् गण्डनुं तळकाडु-नङ्गलि-कॊङ्गु-नॊणम्बवाडि-बनवासॆ-हानुङ्गल्लु-
+12 ತಿಗಂ ರಾಜ್ಯಕ್ಕಮೊಪ್ಪೆ ಭಾಜನಮಾದರು ॥ ಮದದಿನಿದಿರಾದ ಪಾಂಡ್ಯನ ಮದಮಂ ನಿಜಖಳ್ಗಬಳದೆ ಕಚ್ಚಿಯೆ ಕಳೆದೋವದೆ ರಾಜ್ಯಲಕ್ಷ್ಮಿಯಂ ಕೊಂಡಾಡತಕ್ಕೇವಳಮೆ ವಿಷ್ಣು
 
-गॊण्ड भुज-बळ-वीर-गङ्गनुं विजय-नारायणनुं आळ्ं मुन्न् इऱिवनुं
+13 ಬಲ್ಲಾಳನೃಪರು ॥ ದೋರಸಮುದ್ರದಲ್ಲಿ ಜಗದೇವನ ಸೇನೆಯನಿಕ್ಕಿ ತಮ್ಮ ತೋಳ್ವೀರಸಮುದ್ರಮಾಗೆ ಜಯಲಕ್ಷ್ಮಿಗೆ ತದ್ಗಜವಕ್ತ್ರರಕ್ತಕಾಶ್ಮೀರವಿಲೇಪಮಂ ನೆಱಪಿ ತತ್ಪದ
 
-šऔर्य्यमं मॆऱॆवन् ऎनिसिद šरी-विष्णुवर्द्धन-देवर पादाराधनॆयिन्द्
+14 ಕಂ ಬೆರಸೆಯ್ದು ಕೊಂಡು ಭಣ್ಡಾರಮನಾ ನೃಪರ್ತ್ತಳೆದ ವೀರಮನಾರೊ ಗಭೀರರೆನ್ನದರು ॥ ಪರಮಾರಾಧ್ಯಂ ಮಹೇಶಂ ಕುಲವಧು ವಿಜಯಶ್ರೀ ನೆಲಂ ಪೋಷ್ಯವರ್ಗ್ಗಂ ದೊರೆಗ
 
-अगण्य-कारुण्य-मतिय् ऎनिसिद šरीमत्-पिरिय्-अरसि पट्ट-महादेवि šआन्तल-
+15 ಳು ವೈವಾಹಸಂಬನ್ಧಿಗಳೆನೆ ನೆಗರ್ದ್ದಾ ಱಾಯರಂಭೋಜಾಣ್ಡೋದರದೊಳು ತೆಂಗಾಯ ನೀರನ್ತಿರೆ ತಿಳಿದ ಜಸಂ ತನ್ನ ಭಣ್ಡಾರಮಾಗುತ್ತಿರೆ ಬಲ್ಲಾಳಾವನೀಶಂ ಪೊಗಳೆ ಜಗಮ
 
-देवियरु |
+16 ಶೇಷಂ ಮಹತ್ತ್ವಕ್ಕೆ ನೋನ್ತರ್ ॥ ಜಯತಿ ಧರಣಿಲೋಕೋತ್ತಂಸಿತಾತ್ಮೀಯಪಾದಃ ಚತುರವಿಬುಧಗೋಷ್ಠೀಪ್ರೌಢವಾಣೀವಿನೋದಃ ಸಕಳಚತುರವಿದ್ಯಾಹೃದ್ಯ
 
-पति-भक्ति भवद् दॆय्वक्कम् | हितम् ऎम्बुदन् अऱिदु विनयदिं विष्णु-मही- |
+17 ಗಂಭೀರಭಾವಃ ವಿಪುಳವಿಜಯಲಕ್ಷ್ಮೀವಲ್ಲಭೋ ವಿಷ್ಣು ದೇವಃ ॥ ರವಿತೇಜೋಲತೆಯೊಳು ಪೋದಳ್ದ ಫಳಮೆಂಬನ್ತಿರ್ಪ್ಪಿನಂ ಪೂರ್ಣ್ಣಬಿಂಬವನುಳ್ಳಿನ್ದುಯಶೋವಿಶಾಳಲತೆ
 
-पतियं मॆच्चिसुतॆ महा- | सति šआन्तल-देवि पट्टमं धरियिसिदळ् ||
+18 ಯೊಳು ಪೂಗೊಂಚಲಂತಿರ್ಪ್ಪಿನಂ ಧವಳಚ್ಛತ್ರದ ತಣ್ಪು ಭೂಮಿಗಮರ್ದ್ದಿರ್ಪ್ಪನ್ತಿರ್ಪ್ಪಿನಂ ಕ್ಷತ್ರಧರ್ಮ್ಮವಿಳಂಬಂ ಪೊಗಳ್ವಂಗಳುಂಬಮೆನಿಸಿತ್ತಾ ವಿಷ್ಣುಭೂಪಾಳ
 
-गिरिजॆय पाद-पद्म-विगळज्-जळदिन्दमॆ कॊर्ब्बि नीति वि- |
+19 ನೊಳು ॥ ಪರನೃಪರಂ ತಡಂ ಸದಿದು ಬೇಲಿಯನಿಕ್ಕಿ ಪಟುಪ್ರತಾಪಮುಬ್ಬಿರೆ ತಳಕಾಡ ನೀಡು ಗಡಿದಳಕುಱೆ ಸುಟ್ಟು ತುರಂಗಮಾಂಘ್ರಿಸಂಚರಣದಿನುತ್ತುರ್ವೀರರಸ
 
-स्तरिसिरॆ सॊम्पु-वॆत्तु पुरुष-ब्रतदिं दळम् एऱि भाग्य-मञ्- |
+20 ದೊಳು ಪದನಾದಡೆ ಕೂಡೆ ಬಿತ್ತಿದಂ ಸುರುಚಿರಕೀರ್ತ್ತಿಯಂ ನೃಪಶಿಖಾಮಣಿ ಸಾಹಸಗಂಗಪೊಯ್ಸಳ ॥ ಪದದೊಳು ಕೂರ್ಮ್ಮಸ್ವರೂಪಂ ನಯನಯುಗದೊಳು ಮತ್ಸ್ಯರೂಪಂ
 
-जरिगळन् आन्तु रञ्जिसुव स्’आन्तल-देविय रूपु-कल्प-व- |
+21 ಘನಗ್ರೀವದೊಳಾದಿಕ್ರೋಡರೂಪಂ ನಡುವಿನೊಳು ನ್ನೃಸಿಂಹತ್ವಮಾತ್ಮಪ್ರಭಾವಾಸ್ಪದದೊಳು ರಾಮಾಶ್ರಯತ್ತ್ವಂ ಮತಿವಿಕಸನದೊಳು ಬೌದ್ಧರೂಪಾಗಿ ಗುಜ್ಜಾಗದೆ ಕಲ್ಕಿತ್ವ
 
-ल्लरिय् अडर्दत्तु विष्णु-न्ड़्पन् ऎम्ब समुन्नत-कल्प-व्ड़्क्षमं ||
+22 ಕ್ಕೆ ಮೆಯ್ತಾರದ ಹರಿಯೆನಿಪಂ ವಿಷ್ಣು ವಿಷ್ಣುಕ್ಷಿತೀಶ ॥ ಧುರದೊಳು ಮಾಱಾನ್ತರಂ ಕೊಂದಪನೆರೆದ ಜನಕ್ಕಿತ್ತಪಂ ಭೀತಿಯಿಂದಂ ಶರಣೆಂದಾರ್ಬ್ಬಂದಡಂ ಕಾದಪನಿದು ಪುಸಿ
 
-सततं नोर्प्पडॆ लक्ष्मि-देवतॆ रण-ब्यापारदॊळ् खळ्ग-दे- |
+23 ಯೆಂಬುದ್ಧತರ್ಕ್ಕಾದಿ ನೋರ್ಕ್ಕಚ್ಚರಿಯಿಂದಂ ನೋರ್ಕ್ಕಲ್ಲದಡೆ ಮಱೆಗೆ ವನ್ದಿ ನೋರ್ಕ್ಕಟ್ಟಿ ಕೊಲುಗುಂ ಕರದೀಗುಂ ಕಾಗುಮೆಂತುಂ ಸೆಣಸುವ ಡಟರಾರ್ಪ್ಪೊಯ್ಸಳಂಗಂ ಜವಂಗಂ ॥
 
-वतॆ बिण्पिन्दमॆ भूमि-देवतॆ जनक्क् ऎल्ल् अन्ददिं पुण्य-दे- |
+24 ಸ್ವಸ್ತಿ ಸಮಧಿಗತಪಂಚಮಹಾಶಬ್ದಮಹಾಮಣ್ಡಳೇಶ್ವರನುಂ ದ್ವಾರಾವತೀಪುರವರಾಧೀಶ್ವರನುಂ ಯದುಕುಳಕಳಶಕಳಿತನೃಪಧರ್ಮ್ಮಹರ್ಮ್ಮ್ಯಮೂಳಸ್ತಂಭನುಂ ಪ್ರತಿ
 
-वतॆ वाग्-देवतॆ विद्दॆयॊळ् सकळ-कार्य्योद्योगदॊळ् मन्त्र-दे- |
+25 ಹತಪ್ರತಾಪವಿಜಿತವಿಜಯಾರಂಭನುಂ ವಾಸನ್ತಿಕಾದೇವೀಲಬ್ಧವರಪ್ರಸಾದನುಂ ಶ್ರೀಮನ್ಮುಕುನ್ದಪಾದಾರವಿನ್ದವನ್ದನವಿನೋದನುಂ ಅಕ್ಷುಣ್ಣಲಕ್ಷ್ಮೀಲಕ್ಷಿತ
 
-वतॆ नाथङ्ग् ऎनॆ स्’आन्ति-देवियन् अद् इन्न् ए वण्णिपं बण्णिप ||
+26 ವಕ್ಷಪ್ರದೇಸನುಂ ಪ್ರತಿದಿನೋಪಚೀಯಮಾನಪುಣ್ಯಪ್ರವೇಸನುಂ ಶಾರ್ದ್ದೂಲಲಾಂಛನನುಂ ಪದ್ಮಸದ್ಮತಪಱ್ಪೂತವೇದಪರ್ಬ್ಬತಾಧೀಶ್ವರನುಂ ರಾಜಸಮಾಜಭಾಸ್ವರ
 
-पित्ड़् मारसिङ्गन् अमळ- | ब्रत-युतॆ तायि माचिकब्बॆ तन्निन्दॆ महोन्- |
+27 ನುಂ ಯಶಃಪ್ರಸರಪರಿಪೂರ್ಣ್ಣಪದ್ಮಜಾಣ್ಡನುಂ ಮಲಪರೊಳ್ಗ್ಗಣ್ಡನುಂ ತಳಕಾಡುನಂಗಲಿಕೊಂಗುನೊಣಂಬವಾಡಿಬನವಾಸೆಹಾನುಂಗಲ್ಲುಗೊಣ್ಡ ಭುಜಬಳವೀರ
 
-नतियं तळॆदिरॆ विष्णुव- | न् अतिशयम् ऎनॆ स्’आन्ति-देविय् आराधिसिदळ् ||
+28 ಗಂಗನುಂ ವಿಜಯನಾರಾಯಣನುಂ ಆಳಿಂ ಮುನ್ನಿಱಿವನುಂ ಶೌರ್ಯ್ಯಮಂ ಮೆಱಿವನೆನಿಸಿದ ಶ್ರೀವಿಷ್ಣು ವರ್ದ್ಧನದೇವರ ಪಾದಾರಾಧನೆಯಿನ್ದಗಣ್ಯಕಾರುಣ್ಯಮ
 
-बॆसनं पति-हितदल्लियॆ | बॆसनं द्विज-देव-पूजॆयल्लिय् ऎनॆ नॆगर्दा- |
+29 ತಿಯೆನಿಸಿದ ಶ್ರೀಮತ್ಪಿರಿಯರಸಿಪಟ್ಟಮಹಾದೇವಿಶಾನ್ತಲದೇವಿಯರು ॥ ಪತಿಭಕ್ತಿ ಭವದ್ದೆಯ್ವಕ್ಕಂ ಹಿತಮೆಂಬುದನಱಿದು ವಿನಯದಿಂ ವಿಷ್ಣು ಮಹೀಪತಿಯಂ
 
-बॆसनं नोम्पिगळल्लियॆ | बॆसनङ्गळु स्’आन्ति-देवियॊळु पॆऱम् ऒळवे ||
+30 ಮೆಚ್ಚಿಸುತೆ ಮಹಾಸತಿ ಶಾನ್ತಲದೇವಿ ಪಟ್ಟಮಂ ಧರೆಯಿಸಿದಳು ॥ ಗಿರಿಜೆಯ ಪಾದಪದ್ಮವಿಗಳಜ್ಜಳದಿಂದಮೆ ಕೊರ್ಬ್ಬಿ ನೀತಿ ವಿಸ್ತರಿಸಿರೆ ಸೊಂಪು ವೆತ್ತ ಪುರುಷಬ್ರ
 
-पतिय कळङ्कमन् आत्म- | द्युतियिन्द् अपहरिसळ् ऎन्दु रोहिणियं |
+31 ತದಿಂ ದಳಮೇಱಿ ಭಾಗ್ಯಮಂಜರಿಗಳನಾನ್ತು ರಂಜಿಸುವ ಶಾನ್ತಲದೇವಿಯ ರೂಪುಕಲ್ಪವಲ್ಲರಿಯದರ್ದ್ದತ್ತು ವಿಷ್ಣು ನೃಪನೆಂಬ ಸಮುನ್ನತಕಲ್ಪವೃಕ್ಷಮಂ ॥
 
-पति-हितॆ स्’आन्तल-देविय | सित-कीर्त्ति-ज्योत्स्नॆ सन्ततं नगुतिर्क्कुं ||
+32 ಸತತಂ ನೋರ್ಪ್ಪಡೆ ಲಕ್ಷ್ಮೀದೇವತೆ ರಣಬ್ಯಾಪಾರದೊಳು ಖಳ್ಗದೇವತೆ ಬಿಣ್ಣಿನ್ದಮೆ ಭೂಮಿದೇವತೆ ಜನಕ್ಕೆಲ್ಲಂದದಿಂದಂ ಪುಣ್ಯದೇವತೆ ವಾಗ್ದೇವತೆ ವಿದ್ದೆಯೊಳು ಸಕಳ
 
-स्वस्त्य् अनवरत-परम-कल्याणाभ्युदय-सहस्र-फळ-भोग-भागिनी-द्वितीय-
+33 ಕಾರ್ಯ್ಯೋದ್ಯೋಗದೊಳು ಮಂತ್ರದೇವತೆ ನಾಥಂಗೆನೆ ಶಾನ್ತಿದೇವಿಯನದಿನ್ನೇ ವಣ್ಣಿಪಂ ಬಣ್ಣಿಪ ॥ ಪಿತೃ ಮಾರಸಿಂಗನಮಳಬ್ರತಯುತೆ ತಾಯಿ ಮಾಚಿಕಬ್ಬೆ ತ
 
-लक्ष्मी-समानॆयु मनस्विनी-मान-सीमॆयुं धर्म्मेश्वर-वर-प्रसाद-
+34 ನ್ನಿಂದೆ ಮಹೋನ್ನತಿಯಂ ತಳೆದಿರೆ ವಿಷ್ಣುವನತಿಶಯಮೆನೆ ಶಾನ್ತಿದೇವಿಯಾರಾಧಿಸಿದಳು ॥ ಬಸನಂ ಪತಿಹಿತದಲ್ಲಿಯೆ ಬಸನಂ ದ್ವಿಜದೇವಪೂಜೆಯಲ್ಲಿಯೆನೆಗ
 
-पुत्रियुं | केतक - दळापहासि - केकर - कळाप - कमनीय - नेत्रॆयुं बरिपुर-
+35 ರ್ದ್ದಾ ಬಸನಂ ನೋಂಪಿಗಳಲ್ಲಿಯೆ ಬಸನಂಗಳು ಶಾನ್ತಿದೇವಿಯೊಳು ಪೆಱುಮೊಳವೆ ॥ ಪತಿಯ ಕಳಂಕಮನಾತ್ಮದ್ಯುತಿಯಿಂದಪಹರಿಸಳೆಂದು ರೋಹಿಣಿಯಂ ಪತಿಹಿತೆ ಶಾನ್ತಲದೇ
 
-पयोनिधि-जनित-कमळॆयुं अक्षुण्ण-पुण्य-ब्रताचरण-विमळॆयु | परिवार-
+36 ವಿಯ ಸಿತಕೀರ್ತ್ತಿಜ್ಯೋತ್ಸ್ನೆ ಸಂತತಂ ನಗುತಿರ್ಕ್ಕುಂ ॥ ಸ್ವಸ್ತ್ಯನವರತಪರಮಕಲ್ಯಾಣಾಭ್ಯುದಯಸಹಸ್ರಫಳಭೋಗಭಾಗಿನೀದ್ವಿತೀಯಲಕ್ಷ್ಮೀಸಮಾನೆಯು ಮನಸ್ವಿನಿ
 
-तारका-परिव्ड़्त-नवेन्दु-लेखॆयुं | भुवन-जन-पुण्य-पुष्ट-कळ्प-कुज-शा-
+37 ಮಾನಸೀಮೆಯು ಧರ್ಮ್ಮೇಶ್ವರವರಪ್ರಸಾದಪುತ್ರಿಯುಂ । ಕೇತಕದಳಾಪಹಾಸಿಕೇಕರಕಳಾಪಕಮನೀಯನೇತ್ರೆಯುಂ ಬರಿಪುರಪಯೋನಿಧಿಜನಿತಕಮಳೆಯುಂ
 
-खॆयुं | यशः-प्रसर-पाण्डुरित-दिक्पाळ-चूडामणियु | नगराजनन्दिनी-
+38 ಅಕ್ಷುಣ್ಣಪುಣ್ಯಬ್ರತಾಚರಣವಿಮಳೆಯು । ಪರಿವಾರತಾರಕಾಪರಿವೃತನವೇನ್ದುಲೇಖೆಯು । ಭುವನಜನಪುಣ್ಯಪುಷ್ಟಕಲ್ಪಕುಜಶಾಖೆಯು । ಯಶಃಪ್ರಸರಪಾ
 
-पादारविन्द-वन्दनाभिरुचियुं | श्यामळ-कोमळ-भ्रू-विडम्ब-जित-स्’अचियु |
+39 ಣ್ಡುರಿತದಿಕ್ಪಾಳಚೂಡಾಮಣಿಯು । ನಗರಾಜನನ್ದನಾಪದಾರವಿನ್ದವನ್ದನಾಭಿರುಚಿಯು । ಶ್ಯಾಮಳಕೋಮಳಭ್ರೂವಿಡಂಬಜಿತಶಚಿಯು । ಅಗಣ್ಯಲಾವಣ್ಯ
 
-अगन्य-लावण्य-सम्पन्नॆयु | म्ड़्दु-मधुर-वचन-प्रसन्नॆयु | पञ्च-
+40 ಸಂಪನ್ನೆಯು । ಮೃದುಮಧುರವಚನಪ್ರಸನ್ನೆಯು । ಪಂಚಲಕಾರಪಂಚರತ್ನಯುಕ್ತೆಯು । ಶ್ರೀಮದ್ವಿಷ್ಣು ವರ್ದ್ಧನಹೊಯ್ಸಳಮಹೀಪಾಳಪಾದಾಬ್ಜಭಕ್ತೆಯು । ಸಂಗೀ
 
-लकार-पञ्च-रत्न-युक्तॆयु | श्रीमद् - विष्णुवर्द्धन - हॊय्सळ - महीपाळ-
+41 ತವಿದ್ಯಾಸರಸ್ವತಿಯುಮಭಿನವಾರುನ್ಧತಿಯುಮೆನಿಸಿದ ಶ್ರೀಮತ್ಪಿರಿಯರಸಿಪಟ್ಟಮಹಾದೇವಿಶಾನ್ತಲದೇವಿಯರ್ಗ್ಗೆ ಸಕಾರುಣ್ಯದಿಂ ಶ್ರೀಮತ್ತ್ರಿಭುವನಮಲ್ಲವೀರಗಂಗವಿ
 
-पादाब्ज-भक्तॆयु | सङ्गीत-विद्या-सरस्वतियुम् अभिनवारुन्धतियुम् ऎनिसिद श्री-
+42 ಷ್ಣುವರ್ದ್ಧನಹೊಯ್ಸಳದೇವರು ಮೂಡಲು ನಂಗಲಿಯ ಹಡಿಯಘಟ್ಟ ತೆಂಕಲು ಕೊಂಗು ಚೇರಮನಮಲೆ ಹಡುವಲು ಬಾರಕನೂರಘಟ್ಟವಾದಿಯಾಗಿ ಬಡಗಲು ಹೆಱ್ದೊಱೆ ಸಾ
 
-मत्-पिरिय्-अरसि-पट्ट-महादेवि-स्’आन्तल-देवियर्ग्गॆ सकारुण्यदिं श्रीमत्-त्रि-
+43 ವಿಮಲೆಯಿಂದೊಳಗಣ ಭೂಮಿಯಂ ಭುಜಬಳಾವಷ್ಟಂಭದಿಂದ ದುಷ್ಟನಿಗ್ರಹಶಿಷ್ಟಪ್ರತಿಪಾಳನೆಯಿಂ ಪಾಳಿಸು ತ್ತಂ ಶ್ರೀಮದ್ರಾಜಧಾನಿಬೆಲುಹೂರ ಬೀಡಿನಲು ಸುಖಸಂಕಥಾವಿನೋದದಿಂ
 
-भुवन-मल्ल वीर-गङ्ग विष्णुवर्द्धन-हॊय्सळ-देवरु मूडलु नङ्गलिय
+44 ರಾಜ್ಯಂ ಗೆಯ್ಯುತ್ತಮಿರ್ದ್ದು ಸಕವರಿಷ ೧೦೪೪ ನೆಯ ಶುಭಕೃತ್ಸಂವತ್ಸರದ ಪೌಷ್ಯಬಹುಳ ೧೦ ಸೋಮವಾರವುತ್ತರಾಯಣಸಂಕ್ರಮಣದಲು ಸೀಗೆನಾಡೊಳಗಣ ಶಾನ್ತಿಗ್ರಾಮ
 
-हडिय-घट्ट तॆङ्कलु कॊङ्गु चेरम् अनमलॆ हडुवलु बारकनूर-घट्टव्
+45 ವಾ ಗ್ರಾಮಕ್ಕೆ ಪ್ರವಿಷ್ಟಮ … ಗೊಂಡು ಹಾರುವನಹಳ್ಳಿ ಗೊಡೆಯನಹಳ್ಳಿ ಗೌರಿಯಹಳ್ಳಿ ಸಿರಿಯಬಡಗಿ ಕೊಮ್ಮನಹಳ್ಳಿ ಚಿಕ್ಕಹಣ್ಡಱಂಗೆ ಕೊರವಂಗಲ ಕರಡಿಯಮೊಳಗಾಗಿ ಯಿನ್ನೂಱ
 
-आदियागि बडगलु हॆऱ्द्दॊऱॆ साविमलॆयिन्द् ऒळगण भूमियं भुज-बळाव-
+46 ಇರ್ಪ್ಪದಿಂಬರ್ದ್ವಿಜರಾಜರ್ಗ್ಗೆ ಸರ್ವ್ವನಮಸ್ಯವಾಗಿ ಸಮಸ್ತರುಂ ಧಾರಾಪೂರ್ವ್ವಕಂ ಮಾಡಿ ಶ್ರೀಮತ್ಪಿರಿಯರಸಿಪಟ್ಟಮಹಾದೇವಿಶಾನ್ತಲದೇವಿಯರ್ಗ್ಗೀ ಗ್ರಾಮಮಾಚಂದ್ರಾರ್ಕ್ಕತಾ
 
-ष्टम्भदिम् दुष्ट-निग्रह-शिष्ट-प्रतिपाळनॆयिम् पाळ्सुत्तं श्रीमद्-राज-
+47 ರಂಬರಂ ಸಲುವನ್ತಿರಲು ಕಾರುಣ್ಯಂ ಗೆಯ್ದು ಕೊಟ್ಟರದಱೊಳಗೆ ಶ್ರೀಮತ್ಶಾನ್ತಲದೇವಿಯ ತನ್ದೆ ಹೆರ್ಗ್ಗಡೆಮಾರಸಿಂಗಿಮಯ್ಯ ಮಾಡಿಸಿದ ಶ್ರೀಧರ್ಮ್ಮೇಶ್ವರದೇವರ್ಗ್ಗೆ ಪೂಜೆಪುನಸ್ಕಾ
 
-धानि-बॆलुहूर बिडिनलु सुख-सङ्कथा-विनोददिम् राज्यं गॆय्युत्तम् इर्द्दु
+48 ರಕ್ಕೆ ಕೊಟ್ಟ ತಳವೃತ್ತಿ ದೇವರ ಮುನ್ನಣ ಬೆದ್ದಲೆಯಲ್ಲಿಂ ಮೂಡಣ ಕೆಱೆಯ ಕೆಳಗಣ ಬಯಲ ಸೀಮೆ ಹಡುವಲು ನನ್ದನವನ ಬಡಗಲು ಕಾನಿ ಮೂಡಲು ಸೇತುವಿಂಗೆ ಹೋಂ
 
-सक-वरिष १०४४ नॆय स्’उभक्ड़्त्-संवत्सरद पौष्य-बहुळ १० सोमवारव्-
+49 ದ ದಾರಿ ತೆಂಕಲು ತುಡಿಕೆಯ ಮುನ್ನಣ ಬಟ್ಟೆ ನೀರೊತ್ತಿಂಗೆ ದೇವಣಭಟ್ಟರು ಕೊಟ್ಟ ಬೆದ್ದಲೆ ಹಿರಿಯಕೆಱೆಯ ಕೆಳಗೆ ವೈಜನಾಥಪುಳಿಸಾಸ ಕೊಟ್ಟ ಗದ್ದೆ ಕಮ್ಮ ಹತ್ತು
 
-उत्तरायण-सङ्क्रमणदलु सीगॆ-नाड्-ऒळगण स्’आन्ति-ग्रामव् आ-ग्रामक्कॆ प्रवि-
+50 ಕಿಱಿಯಹಣ್ಡಱಂಗಿನಲ್ಲಿಯರ್ದ್ಧವುಂ ಕರಡಿಯರ್ದ್ಧಮುಂ ಧಾರಾಪೂರ್ವ್ವಕಂ ಮಾಡಿ ವಿಷ್ಣು ವರ್ದ್ಧನದೇವರು ಸ್ಥಾನಾಪತಿ ಶಿವಶಕ್ತಿಪಂಡಿತರ್ಗ್ಗೆ ಕೊಟ್ಟರೀ ಧರ್ಮ್ಮವ ಪ್ರತಿಪಾಳಿ
 
-ष्ट . . . गॊण्डु हारुवनहळ्ळ् गॊडॆयनहळ्ळ् गौरियहळ्ळ् सिरियबडगि कॊम्म-
+51 ಸಿದರ್ಗ್ಗೆ ಶ್ರೀವಾರಣಾಸಿಯಲು ಸಾಯಿರಕವಿಲೆಯ ಕೋಡುಂ ಕೊಳಗುಮಂ ಹೊನ್ನಲು ಕಟ್ಟಿಸಿ ಸಾಯಿರ ವೇದಪಾರಗರಪ್ಪ ಬ್ರಾಹ್ಮಣರಿಗೆ
 
-नहळ्ळ् चिक्क-हण्डरङ्गॆ कॊरवङ्गल करडियम् ऒळगागि यिन्नूऱ इर्प्पदिम्-
+52 ಕೊಟ್ಟ ಫಲ । ಈ ಧರ್ಮ್ಮವ ಕಿಡಿಸಿದವರ್ಗ್ಗೆ ಯಾ ಕವಿಲೆವನಾ ಬ್ರಾಹ್ಮಣರುಮನಾ ತೀರ್ಥ್ಥದಲು ಕೊಂದ ಪಾಪ ॥ ಬಹುಭಿರ್ವ್ವಸುಧಾ ದತ್ತಾ ರಾಜಭಿಸ್ಸಗರಾದಿಭಿಃ । ಯ
 
-बर्-द्विज-राजर्ग्गॆ सर्व्व-नमस्यव् आगि समस्तरुं धारा-पूर्व्वकं माडि
+53 ಸ್ಯ ಯಸ್ಯ ಯದಾ ಭೂಮಿಸ್ತಸ್ಯ ತಸ್ಯ ತದಾ ಫಲಂ ॥ ಸ್ವದತ್ತಾಂ ಪರದತ್ತಾಂ ವಾ ಯೋ ಹರೇತಿ ವಸುನ್ಧರಾಂ । ಷಷ್ಟಿಂ ವರ್ಷಸಹಸ್ರಾಣಿ ವಿಷ್ಠಾಯಾಂ ಜಾಯತೇ ಕ್ರಿ
 
-श्रीमत्-पिरिय्-अरसि-पट्ट-महादेवि-स्’आन्तल-देवियर्ग्ग् ई-ग्रामम् आचन्द्रार्क्क-
+54 ಮಿಃ । ಗಾಮೇಕಾಂ ರತ್ನಿಕಾಮೇಕಾಂ ಭೂಮೇರಪ್ಯೇಕಮಂಗುಲಂ ಹೋರಂ ನರಕಮಾಪ್ನೋತಿ ಯಾವದಾಭೂತಸಂಪ್ಲವಂ ॥ ಸಾಮಾನ್ಯೋ ಯಂ ಧರ್ಮ್ಮಸೇತುರ್ನೃಪಾಣಾಂ
 
-तारं-बरं सलुवन्त् इरलु कारुण्यं गॆय्दु कॊट्टर् अदऱॊळगॆ श्रीमत्-स्’आन्तल-
-
-देविय तन्दॆ हॆर्ग्गडॆ-मारसिङ्गिमय्य माडिसिद श्री-धर्म्मेश्वर-देवर्ग्गॆ
-
-पूजॆ-पुनस्कारक्कॆ कॊट्ट तळ-व्ड़्त्ति देवर मुन्तण बॆद्दलॆय् अल्लिम् मूडण
-
-कॆऱॆय कॆळगण बयल सीमॆ हडुवलु नन्दन-वन बडगलु कानि मूडलु
-
-सेतुविङ्गॆ होद-दारि तॆङ्कलु तुडिकॆय मुन्तण बट्टॆ नीर्-ऒत्तिङ्गॆ देवण-भट्टरु
-
-कॊट्ट बॆद्दळॆ हिरिय-कॆऱॆय कॆळगॆ वैजनाथ-पुळ्सास कॊट्ट गद्दॆ कम्म हत्तु
-
-किरिय-हण्डरङ्गिनल्लिय् अर्द्धवुं करडिय् अर्द्धमुं धारा-पूर्व्वकं
-
-माडि विष्णुवर्द्धन-देवरु स्थानपति šइवšअक्ति-पण्डितर्ग्गॆ कॊट्टर् ई-धर्-
-
-म्मव प्रतिपालिसिदर्ग्गॆ šरी-वारणासियलु सायिर-कविलॆय कोडुं कॊळगुमं
-
-हॊन्नलु कट्टिसि सायिर वेद-पारगर् अप्प ब्राह्मणरिगॆ कॊट्ट फल | ई-धर्म्-
-
-मव किडिसिदवर्ग्गॆ आ-कविलॆयन् आ-ब्राह्मणरुमन् आ-तीर्त्थदलु कॊन्द पाप ||
-
-बहुभिर् व्वसुधा दत्ता राजभिस् सगरादिभिः |
-
-यस्य यस्य यदा भूमिस् तस्य तस्य तदा फलं ||
-
-स्व-दत्तां पर-दत्तां वा यो हरेत वसुन्धरां |
-
-षष्टि-वर्ष-सहस्राणि विष्ठायां जायते क्ड़्र्मिः ||
-
-गाम् एकां रत्निकाम् एकां भूमेर् अप्य् एकम् अङ्गुलं |
-
-हरन् नरकम् आप्नोति यावद् आ-भूत-सम्प्लवं ||
-
-सामान्यॊ’ यं धर्म्म-सेतुर् न्रिपाणां काले काले पालनीयो भवद्भिः |
-
-सर्व्वान् ऎतान् भाविनः पार्थिवेन्द्रान् भूयो भूयो याचते रामचन्द्रः ||
+55 ಕಾಲೇ ಕಾಲೇ ಪಾಲನೀಯೋ ಭವದ್ಭಿಸ್ಸರ್ವ್ವಾನೇತಾನ್ಭಾವಿನಃ ಪಾರ್ಥಿವೇಂದ್ರೋ ಭೂಯೋ ಭೂಯೋ ಯಾಚತೇ ರಾಮಚಂದ್ರಃ ॥ ಶ್ರೀ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
 
-Śrīmat-trailōkya-pūjyāya sarvva-karmma-su-šākṣiṇē |
+1 śrīmat-traiḷōkya-pūjyāya sarvva-karmma-su-sākṣiṇē | phaḷadāya namō nityaṃ kēśavāya śivāya ca || śrīsōdarāṃ
 
-phaladāya namō nityaṁ Kēšavāya Šivāya ca ||
+2 bujabhavād uditō trir atri-jātēṃdu-putra-budha-putra-purūravastaḥ āyus tataś ca nahuṣō nahuṣāḥ
 
-Śrišōdarāmbujabhavād uditō'trir Atri-
+3 d yayātis tasmād yadur yyadu-kuḷē bahavō babhūvuḥ | khyātēṣu tēṣu nṛpatiḥ kathitaḥ kadācit kaścid vanē munivarēṇa śaḷaḥ karāḷaḥ śārddū
 
-jātēndu-putra-Budha-putra-Purūravastaḥ |
+4 ḷakaṃ prati hi poy saḷa ity atō bhūt tasyābhidhā muni-vacō pi camūra-lakṣma || tatō dvārāvatī-nāthāḥ poysaḷā dvīpi-lāṃchanāḥ | jātāḥ śaśapu
 
-Āyus tataš ca Nahuṣō Nahuṣād Yayātis
+5 rē tēṣu vinayāditya-bhūpatiḥ || maṇḍaḷāgra-samutpanna-tējasā dviḍ-abdhayaḥ | ākṛṣya jīvanaṃ tēna niśśēṣaṃ śōṣitā bhuvi || prītiṃ sa sva-karēṇa
 
-tasmād Yadur Yadu-kulē bahavō babhūvuḥ ||
+6 sarvva-bhuvanasyōtpādayan caṃdravad bhītiṃ vairi-kuḷēṣu daṇḍa-mukhatas saṃpādayan dharmmavat | sphītiṃ sādhu-janē nijāvataraṇād ārōpayan kṛṣṇavac cakrē
 
-khyātēṣu tēṣu nṛpatiḥ kathitaḥ kadācit
+7 śuklataraṃ varō nija-yaśaś-cakrēṇa cakraṃ bhuvaḥ || lēkhēva vēḷēva sumēkhaḷēva sudhāṃśu-biṃbasya sudhāṃburāśēḥ | sudhācaḷasyābhavad agra-bhāmā tasyāḥ priyā
 
-kašcid vanē muni-varēṇa Šaḷaḥ karāḷaṁ |
+8 śrī-kēḷeyabba-nāmā || gaṃgā-payōdhyōr iva puṇya-hētuḥ saṃgas tayōr apy abhavat sahētuḥ | putras tatō bhūd eṟeyaṃga-nāmā sīmā guṇa-grāma-bhṛtāṃ prasi
 
-šārdūḷakaṁ prati hi poy Saḷa ity atō'bhūt
+9 ddhaḥ | kṛpayā ca kṛpāṇēna prajā bhūmēś ca kaṃṭakān | rakṣan dharmma-sutō jātaḥ kṣatra-dharmma-sutaḥ priyaḥ | ā narapatig aṃbhōdig anūna-gabhīrateyiṃda samanisirddaṃ
 
-tasyābhidhā muni-vacō'pi camūru-lakṣma ||
+10 tire sanmānini yēcala-dēvi manō-nayana-prīti samanisalu samanisidaḷu || ubhaya-kula-śuddhey enipā śubha-lakṣaṇagaṃ subha-caritan enippā prabhugaṃ
 
-tatō Dvārāvatī-nāthāḥ Poysaḷā dvīpi-lāñchanāḥ |
+11 mūvar ttanayar ssubhagar bballāḷa-viṣṇu-vudeyādityar | śruti-kathita-pathadoḷ amarddire gatigaḷu śuddhātma-tattvadoḷu tiḷid ire sanmatigaḷu puṇyātmar ivar gga
 
-jātāš Šašapurē tēṣu Vinayāditya-bhūpatiḥ ||
+12 tigaṃ rājyakkam oppe bhājanam ādaru || madadin idirāda pāṃḍyana madamaṃ nija-khaḷga-baḷade kacciye kaḷed ōvade rājya-lakṣmiyaṃ koṃḍ āḍatakkēvaḷame viṣṇu
 
-maṇḍalāgra-samutpanna-tējasā dviḍ-baḷābdhayaḥ |
+13 ballāḷa-nṛparu || dōrasamudradalli jagadēvana sēneyan ikki tamma tōḷ vīra-samudram āge jaya-lakṣmige tad-gaja-vaktra-rakta-kāśmīra-vilēpamaṃ neṟapi tat-pada
 
-ākṛṣya jīvanaṁ tēna niššēṣaṁ šōṣitā bhuvi ||
+14 kaṃ beraseydu koṃḍu bhaṇḍāraman ā nṛpar ttaḷeda vīraman āro gabhīrar ennadaru || paramārādhyaṃ mahēśaṃ kula-vadhu vijaya-śrī nelaṃ pōṣya-varggaṃ dorega
 
-prītiṁ sa sva-karēṇa sarvva-bhuvanasyōtpādayamš candravat
+15 ḷu vaivāha-saṃbandhigaḷ ene negarddā ṟāyar aṃbhōjāṇḍōdaradoḷu teṃgāya nīr antire tiḷida jasaṃ tanna bhaṇḍāram āguttire ballāḷāvanīśaṃ pogaḷe jagam a
 
-bhītiṁ vairi-kulēṣu daṇḍa-mukhatas sampādayan Dharmavat |
+16 śēṣaṃ mahattvakke nōntar || jayati dharaṇi-lōkōttaṃsitātmīya-pādaḥ catura-vibudha-gōṣṭhī-prauḍha-vāṇī-vinōdaḥ sakaḷa-catura-vidyā-hṛdya
 
-sphītiṁ sādhu-janē nijāvataraṇād arōpayan Kṛṣṇavac
+17 gaṃbhīra-bhāvaḥ vipuḷa-vijaya-lakṣmī-vallabhō viṣṇu dēvaḥ || ravi-tējō-lateyoḷu pōdaḷda phaḷam eṃb antirppinaṃ pūrṇṇa-biṃbavan uḷḷ indu-yaśō-viśāḷa-late
 
-cakrē šuklataraṁ varō nija-yašaš-cakrēṇa cakraṁ bhuvaḥ ||
+18 yoḷu pūgoṃcal aṃtirppinaṃ dhavaḷa-cchatrada taṇpu bhūmig amarddirpp antirppinaṃ kṣatra-dharmma-viḷaṃbaṃ pogaḷvaṃgaḷuṃbam enisittā viṣṇu-bhūpāḷa
 
-lēkhēva vēḷēva su-mēkhaḷēva sudhāṁšu-bimbasya sudhāmburāšēḥ |
+19 noḷu || para-nṛparaṃ taḍaṃ sadidu bēliyan ikki paṭu-pratāpam ubbire taḷakāḍa nīḍu gaḍid aḷakuṟe suṭṭu turaṃgamāṃghri-saṃcaraṇadin uttur vīra-rasa
 
-surācaḷasyābhavad agra-bhāmā tasya priyā šrī-Keḷeyabba-nāmā ||
+20 doḷu padan ādaḍe kūḍe bittidaṃ surucira-kīrttiyaṃ nṛpa-śikhāmaṇi sāhasa-gaṃga-poysaḷa || padadoḷu kūrmma-svarūpaṃ nayana-yugadoḷu matsya-rūpaṃ
 
-Gaṅgā-payōdhyōr iva puṇya-hētuḥ saṅgas tayōr apy abhavat su-hētuḥ |
+21 ghana-grīvadoḷ ādi-krōḍa-rūpaṃ naḍuvinoḷu nnṛsiṃhatvam ātma-prabhāvāspadadoḷu rāmāśrayattvaṃ mati-vikasanadoḷu bauddha-rūp āgi gujj āgade kalkitva
 
-putras tatō'bhūd Eṟeyaṅga-nāmā sīmā guṇa-grāmabhṛtāṁ prasiddhaḥ ||
+22 kke mey tārada hariy enipaṃ viṣṇu viṣṇu-kṣitīśa || dhuradoḷu māṟāntaraṃ koṃdapan ereda janakk ittapaṃ bhītiyiṃdaṃ śaraṇ eṃd ār bbaṃdaḍaṃ kādapan idu pusi
 
-kṛpayā ca kṛpāṇēna prajā bhūmēš ca kaṇṭakān |
+23 y eṃb uddhatar kkādi nōrkk accariyiṃdaṃ nōrkk alladaḍe maṟege vandi nōrkk aṭṭi koluguṃ karad īguṃ kāgum eṃtuṃ seṇasuva ḍaṭar ār ppoysaḷaṃgaṃ javaṃgaṃ ||
 
-rakṣan Dharma-sutō jātaḥ kṣatra-dharma-sutaḥ priyaḥ ||
+24 svasti samadhigata-paṃca-mahāśabda-mahāmaṇḍaḷēśvaranuṃ dvārāvatī-puravarādhīśvaranuṃ yadu-kuḷa-kaḷaśa-kaḷita-nṛpa-dharmma-harmmya-mūḷastaṃbhanuṃ prati
 
-ā-narapatig ambhōdhig a- | nūna-gabhīrateyiṁ samanisirddantire san- |
+25 hata-pratāpa-vijita-vijayāraṃbhanuṃ vāsantikā-dēvī-labdha-vara-prasādanuṃ śrīman-mukunda-pādāravinda-vandana-vinōdanuṃ akṣuṇṇa-lakṣmī-lakṣita
 
-mānini Yēcala-Dēvi ma-nō-nayana-prīti samanisalu samanisidaḷ ||
+26 vakṣa-pradēsanuṃ pratidinōpacīyamāna-puṇya-pravēsanuṃ śārddūla-lāṃchananuṃ padmasadma-tapaṟ-pūta-vēda-parbbatādhīśvaranuṃ rāja-samāja-bhāsvara
 
-ubhaya-kula-šuddhey enip ā- | subha-lakṣaṇegaṁ su-carita-bharitan enipp ā- |
+27 nuṃ yaśaḥ-prasara-paripūrṇṇa-padmajāṇḍanuṃ malaparoḷ ggaṇḍanuṃ taḷakāḍu-naṃgali-koṃgu-noṇaṃbavāḍi-banavāse-hānuṃgallu-goṇḍa bhuja-baḷa-vīra
 
-prabhugaṁ mūvar ttanayar | ssubhagar bBallāḷa-Viṣṇu-Vudeyādityar ||
+28 gaṃganuṃ vijaya-nārāyaṇanuṃ āḷiṃ munniṟivanuṃ śauryyamaṃ meṟivan enisida śrī-viṣṇu varddhana-dēvara pādārādhaneyind agaṇya-kāruṇya-ma
 
-šruti-kathita-pathadoḷ amard ire | gatigaḷu šuddhātma-tatvadoḷu tiḷd ire san- |
+29 tiy enisida śrīmat-piriy-arasi-paṭṭa-mahādēvi-śāntala-dēviyaru || pati-bhakti bhavad deyvakkaṃ hitam eṃbudan aṟidu vinayadiṃ viṣṇu mahīpatiyaṃ
 
-matigaḷu puṇyātmar ivar | ggatigaṁ rājyakkam oppe bhājanam ādar ||
+30 meccisute mahāsati śāntala-dēvi paṭṭamaṃ dhareyisidaḷu || girijeya pāda-padma-vigaḷaj-jaḷadiṃdame korbbi nīti vistarisire soṃpu vetta puruṣa-bra
 
-madadin idirāda Pāṇḍyana | madamaṁ nija-khaḷga-baḷade karcciye kaḷed ō- |
+31 tadiṃ daḷam ēṟi bhāgya-maṃjarigaḷan āntu raṃjisuva śāntala-dēviya rūpu-kalpa-vallariy adarddattu viṣṇu nṛpan eṃba samunnata-kalpa-vṛkṣamaṃ ||
 
-vade rājya-lakṣmiyaṁ koṇḍ | aḍaṭar kkēvaḷame Viṣṇu-Ballāḷa-nṛpar ||
+32 satataṃ nōrppaḍe lakṣmī-dēvate raṇa-byāpāradoḷu khaḷga-dēvate biṇṇindame bhūmi-dēvate janakk ell aṃdadiṃdaṃ puṇya-dēvate vāg-dēvate viddeyoḷu sakaḷa
 
-Dōrasamudradalli Jaga-Dēvana sēneyan ikki tamma tōḷ |
+33 kāryyōdyōgadoḷu maṃtra-dēvate nāthaṃg ene śānti-dēviyan ad inn ē vaṇṇipaṃ baṇṇipa || pitṛ mārasiṃgan amaḷa-brata-yute tāyi mācikabbe ta
 
-vīra-samudram āge jaya-lakṣmige tad-gaja-vaktra-rakta-kā- |
+34 nniṃde mahōnnatiyaṃ taḷedire viṣṇuvan atiśayam ene śānti-dēviy ārādhisidaḷu || basanaṃ pati-hitadalliye basanaṃ dvija-dēva-pūjeyalliy enega
 
-šmīra-vilēpamaṁ neṟapi tat-padakaṁ beras eyde koṇḍu bhaṇ- |
+35 rddā basanaṃ nōṃpigaḷalliye basanaṃgaḷu śānti-dēviyoḷu peṟum oḷave || patiya kaḷaṃkaman ātma-dyutiyiṃd apaharisaḷ eṃdu rōhiṇiyaṃ pati-hite śāntala-dē
 
-ḍāraman ā-nṛpar taḷeda vīraman āro gabhīram ennadar ||
+36 viya sita-kīrtti-jyōtsne saṃtataṃ nagutirkkuṃ || svasty anavarata-parama-kalyāṇābhyudaya-sahasra-phaḷa-bhōga-bhāginī-dvitīya-lakṣmī-samāneyu manasvini
 
-paramārādhyaṁ Mahēšaṁ kula-vadhu vijaya-šrī nelaṁ pōṣya-varggaṁ |
+37 māna-sīmeyu dharmmēśvara-vara-prasāda-putriyuṃ | kētaka-daḷāpahāsi-kēkara-kaḷāpa-kamanīya-nētreyuṃ baripura-payōnidhi-janita-kamaḷeyuṃ
 
-doregaḷ vaivāha-sambandhigaḷ ene negard ā-rāyar ambhōjajāṇḍō- |
+38 akṣuṇṇa-puṇya-bratācaraṇa-vimaḷeyu | parivāra-tārakā-parivṛta-navēndu-lēkheyu | bhuvana-jana-puṇya-puṣṭa-kalpakuja-śākheyu | yaśaḥ-prasara-pā
 
-daradoḷu teṅgāya nīr antire tiḷda jasaṁ tanna bhaṇḍāram āgut-
+39 ṇḍurita-dikpāḷa-cūḍāmaṇiyu | nagarāja-nandanā-padāravinda-vandanābhiruciyu | śyāmaḷa-kōmaḷa-bhrū-viḍaṃba-jita-śaciyu | agaṇya-lāvaṇya
 
-tire Ballāḷāvanīšaṁ pogaḷe jagam asēṣaṁ mahatvakke nōntaṁ ||
+40 saṃpanneyu | mṛdu-madhura-vacana-prasanneyu | paṃca-lakāra-paṃca-ratna-yukteyu | śrīmad-viṣṇu varddhana-hoysaḷa-mahīpāḷa-pādābja-bhakteyu | saṃgī
 
-jayati dharaṇi-lōkōttaṁsitātmīya-pādaḥ
+41 ta-vidyā-sarasvatiyum abhinavārundhatiyum enisida śrīmat-piriy-arasi-paṭṭa-mahādēvi-śāntala-dēviyargge sakāruṇyadiṃ śrīmat-tribhuvanamalla-vīragaṃga-vi
 
-catura-vibudha-gōṣṭhī-prauḍha-vāṇī-vinōdaḥ |
+42 ṣṇuvarddhana-hoysaḷa-dēvaru mūḍalu naṃgaliya haḍiya-ghaṭṭa teṃkalu koṃgu cēram anamale haḍuvalu bārakanūra-ghaṭṭav ādiyāgi baḍagalu heṟdoṟe sā
 
-sakaḷa-catura-vidyā-hṛdya-gambhīra-bhāvaḥ
+43 vimaleyiṃd oḷagaṇa bhūmiyaṃ bhuja-baḷāvaṣṭaṃbhadiṃda duṣṭa-nigraha-śiṣṭa-pratipāḷaneyiṃ pāḷisu ttaṃ śrīmad-rājadhāni-beluhūra bīḍinalu sukha-saṃkathā-vinōdadiṃ
 
-vipuḷa-vijaya-lakṣmī-vallabhō Viṣṇu-Dēvaḥ ||
+44 rājyaṃ geyyuttam irddu saka-variṣa 1044 neya śubhakṛt-saṃvatsarada pauṣya-bahuḷa 10 sōmavārav uttarāyaṇa-saṃkramaṇadalu sīge-nāḍ-oḷagaṇa śānti-grāma
 
-ravi-tējō-lateyoḷ podaḷda phaḷam emb ant irppinaṁ pūrṇṇa-bim- |
+45 v ā grāmakke praviṣṭama … goṃḍu hāruvanahaḷḷi goḍeyanahaḷḷi gauriyahaḷḷi siriyabaḍagi kommanahaḷḷi cikka-haṇḍaṟaṃge koravaṃgala karaḍiyam oḷagāgi yinnūṟa
 
-bavan uḷḷ indu-yašō-višāḷa-lateyoḷ pū-goñcal ant irppinaṁ |
+46 irppadiṃbar dvija-rājargge sarvva-namasyav āgi samastaruṃ dhārā-pūrvvakaṃ māḍi śrīmat-piriy-arasi-paṭṭa-mahādēvi-śāntala-dēviyargg ī grāmam ācaṃdrārkka-tā
 
-dhavaḷa-cchatrada taṇpu bhūmig amard irppant irppinaṁ kṣatra-dha- |
+47 raṃ-baraṃ saluvant iralu kāruṇyaṃ geydu koṭṭar adaṟoḷage śrīmat-śāntala-dēviya tande herggaḍe-mārasiṃgimayya māḍisida śrī-dharmmēśvara-dēvargge pūje-punaskā
 
-rmma-viḷambaṁ pogaḷvaṅg aḷumbam enisutt ā-Viṣṇu-bhūpāḷanoḷ ||
+48 rakke koṭṭa taḷa-vṛtti dēvara munnaṇa beddaley alliṃ mūḍaṇa keṟeya keḷagaṇa bayala sīme haḍuvalu nandana-vana baḍagalu kāni mūḍalu sētuviṃge hōṃ
 
-para-nṛparaṁ taḍaṁ sadidu bēliyan ikki paṭu-pratāpam ur- |
+49 da dāri teṃkalu tuḍikeya munnaṇa baṭṭe nīr-ottiṃge dēvaṇa-bhaṭṭaru koṭṭa beddale hiriya-keṟeya keḷage vaijanātha-puḷisāsa koṭṭa gadde kamma hattu
 
-bbire Taḷakāḍa nīḍu gaḍid aḷkuṟe suṭṭu turaṅgamāṅghri-sañ- |
+50 kiṟiya-haṇḍaṟaṃginalliy arddhavuṃ karaḍiy arddhamuṃ dhārā-pūrvvakaṃ māḍi viṣṇu varddhana-dēvaru sthānāpati śivaśakti-paṃḍitargge koṭṭar ī dharmmava pratipāḷi
 
-caraṇadin urttu vīra-rasadoḷ padan ādaḍe kūḍe bittidaṁ |
+51 sidargge śrī-vāraṇāsiyalu sāyira-kavileya kōḍuṃ koḷagumaṃ honnalu kaṭṭisi sāyira vēda-pāragar appa brāhmaṇarige
 
-surucira-kīrttiyaṁ nṛpa-šikhāmaṇi Sāhasa-Gaṅga-Poysaḷa ||
+52 koṭṭa phala | ī dharmmava kiḍisidavargge yā kavilevan ā brāhmaṇaruman ā tīrththadalu koṃda pāpa || bahubhir vvasudhā dattā rājabhis sagarādibhiḥ | ya
 
-padadoḷ kūrmma-svarūpaṁ nayana-yugaḷadoḷ matsya-rūpaṁ ghana-grī- |
+53 sya yasya yadā bhūmis tasya tasya tadā phalaṃ || sva-dattāṃ para-dattāṃ vā yō harēti vasundharāṃ | ṣaṣṭiṃ varṣa-sahasrāṇi viṣṭhāyāṃ jāyatē kri
 
-vadoḷ ādi-krōḍa-rūpaṁ naḍuvinoḷu nṛsiṁhatvam ātma-prabhāvā- |
+54 miḥ | gām ēkāṃ ratnikām ēkāṃ bhūmēr apy ēkam aṃgulaṃ hōraṃ narakam āpnōti yāvad ā-bhūta-saṃplavaṃ || sāmānyō yaṃ dharmma-sētur nṛpāṇāṃ
 
-spadadoḷ rāmāšrayatvaṁ mati-vikasanadoḷ bauddha-rūp āgi gujj ā- |
-
-gade kalkitvakke mey tārada Hariy enipaṁ Viṣṇu Viṣṇu-kṣitīšaṁ ||
-
-dhuradoḷ māṟāntaraṁ koṇḍapan ereda janakk ittapam bhītiyindaṁ |
-
-šaraṇ end ār bbandaḍaṁ kādapan idu pusiy emb uddhatar kkādi norkk ac- |
-
-cariyindaṁ bēḍi norkkalladaḍe maṟege vandirddu norkk aṭṭi kolguṁ |
-
-karad īguṁ kāgum entuṁ seṇasuv-adaṭar ār pPoysaḷaṅgaṁ Javaṅgaṁ ||
-
-svasti samadhigata-pañca-mahā-šabda-mahā-maṇḍalēšvaranum Dvārāvatī-pura-
-
-varādhīšvaranuṁ Yadu-kuḷa-kalaša-kaḷta-nṛpa-dharmma-harmmya-mūḷa-stam-
-
-bhanuṁ apratihata-pratāpa-vijita-vijayārambhanuṁ Vāsantikā-dēvī-labdha-vara-
-
-prasādanuṁ šrīman-Mukunda-pādāravinda-vandana-vinōdanuṁ akṣuṇṇa-lak-
-
-ṣmī-lakṣita-vakṣaḥ-pradēšanuṁ pratidinōpacīyamāna-puṇya-pravēšanuṁ
-
-šārddūḷa-lāñchananuṁ Padmasadma-tapaṟ-pūta-vēda-parbbatādhīšvaranuṁ
-
-rāja-samāja-bhāsvaranuṁ yašaḥ-prasara-paripūrṇṇa-padmajāṇḍanuṁ malapa-
-
-roḷ gaṇḍanuṁ Taḷakāḍu-Naṅgali-Koṅgu-Noṇambavāḍi-Banavāse-Hānuṅgallu-
-
-goṇḍa bhuja-baḷa-Vīra-Gaṅganuṁ vijaya-Nārāyaṇanuṁ āḷṁ munn iṟivanuṁ
-
-šauryyamaṁ meṟevan enisida šrī-Viṣṇuvarddhana-Dēvara pādārādhaneyind
-
-agaṇya-kāruṇya-matiy enisida šrīmat-piriy-arasi paṭṭa-mahādēvi Šāntala-
-
-Dēviyaru |
-
-pati-bhakti bhavad deyvakkam | hitam embudan aṟidu vinayadiṁ Viṣṇu-mahī- |
-
-patiyaṁ meccisute mahā- | sati Šāntala-Dēvi paṭṭamaṁ dhariyisidaḷ ||
-
-Girijeya pāda-padma-vigaḷaj-jaḷadindame korbbi nīti vi- |
-
-starisire sompu-vettu puruṣa-bratadiṁ daḷam ēṟi bhāgya-mañ- |
-
-jarigaḷan āntu rañjisuva S’āntala-Dēviya rūpu-kalpa-va- |
-
-llariy aḍardattu Viṣṇu-nṛpan emba samunnata-kalpa-vṛkṣamaṁ ||
-
-satataṁ nōrppaḍe Lakṣmi-dēvate raṇa-byāpāradoḷ khaḷga-dē- |
-
-vate biṇpindame bhūmi-dēvate janakk ell andadiṁ puṇya-dē- |
-
-vate vāg-dēvate viddeyoḷ sakaḷa-kāryyōdyōgadoḷ mantra-dē- |
-
-vate nāthaṅg ene S’ānti-Dēviyan ad inn ē vaṇṇipaṁ baṇṇipa ||
-
-pitṛ Mārasiṅgan amaḷa- | brata-yute tāyi Mācikabbe tanninde mahōn- |
-
-natiyaṁ taḷedire Viṣṇuva- | n atiśayam ene S’ānti-Dēviy ārādhisidaḷ ||
-
-besanaṁ pati-hitadalliye | besanaṁ dvija-dēva-pūjeyalliy ene negardā- |
-
-besanaṁ nōmpigaḷalliye | besanaṅgaḷu S’ānti-Dēviyoḷu peṟam oḷavē ||
-
-patiya kaḷaṅkaman ātma- | dyutiyind apaharisaḷ endu Rōhiṇiyaṁ |
-
-pati-hite S’āntala-Dēviya | sita-kīrtti-jyōtsne santataṁ nagutirkkuṁ ||
-
-svasty anavarata-parama-kalyāṇābhyudaya-sahasra-phaḷa-bhōga-bhāginī-dvitīya-
-
-Lakṣmī-samāneyu manasvinī-māna-sīmeyuṁ Dharmmēśvara-vara-prasāda-
-
-putriyuṁ | kētaka - daḷāpahāsi - kēkara - kaḷāpa - kamanīya - nētreyuṁ Baripura-
-
-payōnidhi-janita-Kamaḷeyuṁ akṣuṇṇa-puṇya-bratācaraṇa-vimaḷeyu | parivāra-
-
-tārakā-parivṛta-navēndu-lēkheyuṁ | bhuvana-jana-puṇya-puṣṭa-kaḷpa-kuja-śā-
-
-kheyuṁ | yaśaḥ-prasara-pāṇḍurita-dikpāḷa-cūḍāmaṇiyu | Nagarājanandinī-
-
-pādāravinda-vandanābhiruciyuṁ | śyāmaḷa-kōmaḷa-bhrū-viḍamba-jita-S’aciyu |
-
-aganya-lāvaṇya-sampanneyu | mṛdu-madhura-vacana-prasanneyu | pañca-
-
-lakāra-pañca-ratna-yukteyu | śrīmad - Viṣṇuvarddhana - Hoysaḷa - mahīpāḷa-
-
-pādābja-bhakteyu | saṅgīta-vidyā-Sarasvatiyum abhinavārundhatiyum enisida śrī-
-
-mat-piriy-arasi-paṭṭa-mahādēvi-S’āntala-Dēviyargge sakāruṇyadiṁ śrīmat-Tri-
-
-bhuvana-malla Vīra-Gaṅga Viṣṇuvarddhana-Hoysaḷa-Dēvaru mūḍalu Naṅgaliya
-
-haḍiya-ghaṭṭa teṅkalu Koṅgu Cēram Anamale haḍuvalu Bārakanūra-ghaṭṭav
-
-ādiyāgi baḍagalu Heṟddoṟe Sāvimaleyind oḷagaṇa bhūmiyaṁ bhuja-baḷāva-
-
-ṣṭambhadim duṣṭa-nigraha-śiṣṭa-pratipāḷaneyim pāḷsuttaṁ śrīmad-rāja-
-
-dhāni-Beluhūra biḍinalu sukha-saṅkathā-vinōdadim rājyaṁ geyyuttam irddu
-
-Saka-variṣa 1044 neya S’ubhakṛt-saṁvatsarada Pauṣya-bahuḷa 10 Sōmavārav-
-
-uttarāyaṇa-saṅkramaṇadalu Sīge-nāḍ-oḷagaṇa S’ānti-grāmav ā-grāmakke pravi-
-
-ṣṭa . . . goṇḍu Hāruvanahaḷḷ Goḍeyanahaḷḷ Gauriyahaḷḷ Siriyabaḍagi Komma-
-
-nahaḷḷ Cikka-Haṇḍaraṅge Koravaṅgala Karaḍiyam oḷagāgi yinnūṟa irppadim-
-
-bar-dvija-rājargge sarvva-namasyav āgi samastaruṁ dhārā-pūrvvakaṁ māḍi
-
-śrīmat-piriy-arasi-paṭṭa-mahādēvi-S’āntala-Dēviyargg ī-grāmam ācandrārkka-
-
-tāraṁ-baraṁ saluvant iralu kāruṇyaṁ geydu koṭṭar adaṟoḷage śrīmat-S’āntala-
-
-Dēviya tande herggaḍe-Mārasiṅgimayya māḍisida śrī-Dharmmēśvara-dēvargge
-
-pūje-punaskārakke koṭṭa taḷa-vṛtti dēvara muntaṇa beddaley allim mūḍaṇa
-
-keṟeya keḷagaṇa bayala sīme haḍuvalu nandana-vana baḍagalu kāni mūḍalu
-
-sētuviṅge hōda-dāri teṅkalu tuḍikeya muntaṇa baṭṭe nīr-ottiṅge Dēvaṇa-Bhaṭṭaru
-
-koṭṭa beddaḷe hiriya-keṟeya keḷage Vaijanātha-puḷsāsa koṭṭa gadde kamma hattu
-
-Kiriya-Haṇḍaraṅginalliy arddhavuṁ Karaḍiy arddhamuṁ dhārā-pūrvvakaṁ
-
-māḍi Viṣṇuvarddhana-Dēvaru sthānapati Šivašakti-Paṇḍitargge koṭṭar ī-dhar-
-
-mmava pratipālisidargge šrī-Vāraṇāsiyalu sāyira-kavileya kōḍuṁ koḷagumaṁ
-
-honnalu kaṭṭisi sāyira vēda-pāragar appa brāhmaṇarige koṭṭa phala | ī-dharm-
-
-mava kiḍisidavargge ā-kavileyan ā-brāhmaṇaruman ā-tīrtthadalu konda pāpa ||
-
-bahubhir vvasudhā dattā rājabhis Sagarādibhiḥ |
-
-yasya yasya yadā bhūmis tasya tasya tadā phalaṁ ||
-
-sva-dattāṁ para-dattāṁ vā yō harēta vasundharāṁ |
-
-ṣaṣṭi-varṣa-sahasrāṇi viṣṭhāyāṁ jāyatē kṛrmiḥ ||
-
-gām ēkāṁ ratnikām ēkāṁ bhūmēr apy ēkam aṅgulaṁ |
-
-haran narakam āpnōti yāvad ā-bhūta-samplavaṁ ||
-
-sāmānyo' yaṁ dharmma-sētur nripāṇāṁ kālē kālē pālanīyō bhavadbhiḥ |
-
-sarvvān etān bhāvinaḥ pārthivēndrān bhūyō bhūyō yācatē Rāmacandraḥ ||
+55 kālē kālē pālanīyō bhavadbhis sarvvān ētān bhāvinaḥ pārthivēṃdrō bhūyō bhūyō yācatē rāmacaṃdraḥ || śrī
 </details>
 
-<details open><summary>Translation (en) — English translation by Rice (1902)</summary>
+<details open><summary>Translation (en)</summary>
 
-Praise of Kêśava and Śiva. Rise of the Yadu race (as usual). In it arose a celebrated king Sala, who in a certain forest, at the exclamation poy Sala of a chief muni, slew the tiger, and obtained that as a name. Of the Poysalas, who were lords of Dvârâvati, having the tiger crest, there was born in Śaśapura the king Vinayâditya. (Omitting laudations) His wife was Keḷeyabbe and they had a son Eṟeyaṅga, whose wife was Êchala-Dêvi. To them were born three sons, — Ballâḷa, Vishṇu, and Udeyâditya. Vishṇu and Ballâḷa bit with their swords the pride of Pâṇḍya who opposed them, seizing the wealth of his kingdom; and in Dôrasamudra destroying the army of Jagadêva, they let out the blood of his elephants, capturing his treasury together with the central ornament of his necklace. Mahêśa his god, the goddess of victory his wife, his subjects his territory, his allies, those related to him by marriage, his fame, which resembled
-the milk in the cocoa-nut, his treasury, thus was king Ballâḷa praised in all the world. Cutting down the hostile kings and piling them round as a hedge, clearing away the forest Talakâḍu by burning it, he ploughed it with the hoofs of his horsemen, and forming seed-beds watered with the stream of his valour, at once sowed it with his lasting fame, the king (Vishṇu) Sâhasa-Gaṅga- Poysaḷa. Of this Vishṇuvarddhana-Dêva, (with numerous titles) the senior queen and crowned mahâdêvi was Sāntala-Dêvi. (Her praises.) Her father was Mârasiṅga, her mother Mâchikabbe.
-Tribhuvana-malla Vîra-Gaṅga Vishṇuvarddhana-Hoysaḷa-Dêva, ruling over the earth bounded by the frontier ghat of Naṅgali on the east, Koṅgu Chêram and Anamale on the south, the Bârakanûr and other ghats on the west, the Heṛddore and Sâvimale on the north, — of his favour to (with numerous epithets) the senior queen and crowned mahâdêvi Sântala-Dêvi, — (on the date specified) made a grant to her of the village of Sântigrâma, and to 220 Brahmans the villages belonging to it (named). And Sântala-Dêvi's father Herggaḍe-Mârasiṅgamayya, having set up in that Sântigrâma the god Dharmêšvara, made grants of land (specified) to provide for its worship and ceremonies. Also Vishṇuvarddhana-Dêva made certain grants (specified) for the priest Šivašakti-paṇḍita. (Usual final verses.)
+**1–4.** Perpetual homage to Kēśava and Śiva, adored throughout the three glorious worlds, witnesses to every deed and givers of its fruit. From the lotus-born one who arose from Viṣṇu’s navel came Atri. Atri’s son was the Moon, whose son Budha fathered Purūravas. From him came Āyus, then Nahuṣa, then Yayāti and from him Yadu. Many were born in Yadu’s line. Among these famous kings was Saḷa. Once in a forest an eminent sage called out to him, ‘Strike, Saḷa!’ against a fierce tiger. The sage’s words became his name and the beast his emblem. Then came the Poysaḷas, lords of Dvārāvatī, whose emblem was the tiger.
+
+**5–7.** Among them King Vinayāditya was born at Śaśapura. The heat flashing from his sword drew the life from his enemies as the sun draws water from the seas, leaving them utterly dry. Like the moon, he delighted the world with his hand, as with a ray of light. Like Dharma wielding the rod of justice, he struck terror into hostile families. Like Kṛṣṇa descending to earth, his coming brought prosperity to the good. With the circle of his fame this excellent king made the whole round earth whiter still. His beloved chief queen was like a crescent on the moon, a shore to the ocean of nectar, a beautiful girdle around the mountain of the gods.
+
+**8–10.** Her name was the illustrious Keḷeyabbe. Their union, like that of the Gaṅgā and the sea, was a source of merit. From it was born Eṟeyaṅga, renowned as the very model of a man rich in virtues. With compassion he protected his people, and with the sword he dealt with the thorns of the earth. This beloved son, true to the warrior’s duty, was another son of Dharma. The king was as profound as the ocean. The noble Yēcaladēvi matched him in the pleasure she gave the heart and eye. To her, of pure lineage on both sides, and to that lord, famed for his virtuous conduct …
+
+**11–13.** … were born three fortunate sons, Ballāḷa, Viṣṇu and Udeyāditya. Their conduct followed the path taught in sacred revelation and their minds understood the true nature of the pure self. Men of merit, they were equally fitted for spiritual attainment and for kingship. Kings Viṣṇu and Ballāḷa alone could bite away with their own swords the pride of the Pāṇḍya who came against them so proudly and seize his royal fortune. At Dōrasamudra they broke Jagadēva’s army. Their arms became a sea of valour and they anointed the goddess of victory with the blood from his elephants’ faces as if it were saffron.
+
+**14–16.** Those kings took the treasury, pendant and all. Who would fail to call such warriors men of great depth? Mahēśa was Ballāḷa’s chosen deity, the goddess of victory his bride, his dependants his domain, and his fellow kings his kin by marriage. Through the whole universe his treasure was fame as clear as the water inside a coconut. All the world praised King Ballāḷa, who had vowed himself to greatness. Victorious is the lord whose feet crown the earthly world, who delights in eloquent conversation among learned men and whose mind is charmed by every subtle art …
+
+**17–19.** … and whose thought is profound, Viṣṇudēva, beloved of the goddess of abundant victory. A fruit ripening on the vine of the sun’s radiance, a cluster of flowers on the broad vine of moon-bright fame, the cool shade of a white royal parasol resting on the earth, such was the splendour of a warrior’s duty in King Viṣṇu. Words fail the one who would praise him. He cut down enemy kings to fence his field. In the blaze of his valour he burned away the tall growth of Taḷakāḍu and ploughed with the marching hooves of horses. The essence of heroism watered the soil …
+
+**20–23.** … and as soon as the field was ready Sāhasa-Gaṅga Poysaḷa, crest jewel of kings, sowed his shining fame. Viṣṇu the king is Viṣṇu himself. His feet have the form of the Tortoise, his eyes that of the Fish, his thick neck that of the Primordial Boar, his waist that of the Man-Lion. In his power he embodies Rāma, in the unfolding of his understanding the Buddha. He never became a dwarf or took on the body of Kalki. In battle he kills his foes, he gives to those who approach him, and he protects anyone who comes in fear and asks for refuge. Let the proud who call this false put it to the test. Fight him, ask of him or come to him for shelter. He strikes down, gives freely and protects. Who dares contend with Poysaḷa or with Death?
+
+**24–26.** Hail! He is the great overlord entitled to the five ceremonial sounds and ruler of the excellent city of Dvārāvatī. He is the foundation pillar of the palace of kingly duty crowned by the Yadu line. His irresistible valour wins every campaign. The goddess Vāsantikā has granted him her favour. He delights in bowing to Mukunda’s lotus feet. Unfailing Fortune marks his breast and merit flows to him daily in greater measure. He bears the tiger emblem. He rules over Vēda Mountain, hallowed by the austerities of lotus-seated Brahmā, and shines in the assembly of kings.
+
+**27–28.** His fame fills Brahmā’s universe. He is a champion among the hill chiefs, the strong-armed Vīra Gaṅga who took Taḷakāḍu, Naṅgali, Koṅgu, Noṇambavāḍi, Banavāse and Hānuṅgallu. He is Vijaya Nārāyaṇa, who strikes first in battle and displays his valour. Through devotion to the feet of this illustrious Viṣṇuvardhana, one came to be known for her boundless compassion …
+
+**29–31.** … the illustrious senior queen and crowned consort Śāntaladēvi. Knowing that devotion to her husband pleased even the god of this world, the virtuous Śāntala delighted King Viṣṇu with her humility and wore the crown. Her beauty was a wish-fulfilling vine nourished by water falling from the lotus feet of Girijā. It flourished as her virtue spread, put forth leaves through fidelity to her husband and was lovely with clusters of good fortune. It twined around the lofty wish-fulfilling tree that was King Viṣṇu.
+
+**32–35.** To look on her was always to see Lakṣmī. In battle she was the goddess of the sword, in dignity the Earth goddess, in beauty a blessing to everyone, in learning the goddess of speech, and in all her lord’s undertakings the goddess of counsel. What more could a poet say of Śāntidēvi? Her father Mārasiṅga and her mother Mācikabbe, faithful to pure vows, rose to distinction through her. Śāntidēvi served Viṣṇu with extraordinary devotion. Her sole passions were her husband’s welfare, honouring Brahmins and gods, and observing sacred vows. Did she have any others? Devoted to her husband, Śāntala …
+
+**36–38.** … shed the white moonlight of her fame, laughing continually at Rōhiṇī for failing to wipe the blemish from her own husband, the Moon, with her radiance. Hail! Like a second Lakṣmī, the queen enjoyed the thousand fruits of unceasing good fortune. She set the standard of honour for proud women and was a daughter granted by the grace of Dharmēśvara. Her beautiful sidelong glances put the petals of the kētaka to shame. She was Kamalā born from the ocean of Baripura, pure through unbroken observance of holy vows, a new crescent amid the stars of her retinue, a branch of the wish-giving tree nourished by the merit of the world’s people.
+
+**39–41.** Her far-reaching fame whitened the crest jewels of the guardians of the quarters. She delighted in bowing to the lotus feet of the mountain king’s daughter. A movement of her dark, delicate brows outdid Śacī. Her beauty was beyond reckoning, her speech gentle and sweet. She possessed the five jewels of the five la syllables and was devoted to the lotus feet of the Hoysaḷa king Viṣṇuvardhana. They called her Sarasvatī in the art of music and a new Arundhatī. To this illustrious senior queen and crowned consort Śāntaladēvi, the illustrious Tribhuvanamalla Vīra Gaṅga …
+
+**42–44.** … Viṣṇuvardhana Hoysaḷadēva graciously made the grant. His realm extended east to the frontier pass of Naṅgali, south to Koṅgu, Cēra and Anamale, west to the pass of Bārakanūru and beyond, and north to the Heṟddoṟe and Sāvimale. By the strength of his arm he ruled, restraining the wicked and protecting the good, enjoying pleasant conversation in his residence at the illustrious capital Beluhūra. In Śaka 1044, the year Śubhakṛt, on Monday, the tenth of the dark fortnight of Pauṣa, at the sun’s northward passage, he granted Śāntigrāma in Sīge-nāḍu …
+
+**45–47.** … with the settlements attached to that village, including … goṇḍu, Hāruvanahaḷḷi, Goḍeyanahaḷḷi, Gauriyahaḷḷi, Siriyabaḍagi, Kommanahaḷḷi, Cikka-Haṇḍaṟaṅge, Koravaṅgala and Karaḍi. The grant to the 220 eminent Brahmins carried complete exemption from taxes. All joined in the pouring of water. The king graciously bestowed this village on the senior queen and crowned consort Śāntaladēvi for as long as the moon, sun and stars endure. In the village the queen’s father, the official Mārasiṅgimayya, had caused the image of the god Dharmēśvara to be made.
+
+**48–50.** The landed provision for worship and rites comprised dry ground in front of the deity and, east of it, the plain below the reservoir. Its boundaries were the temple garden to the west, the kāni to the north, the road to the causeway to the east and the path in front of the tuḍike to the south. There was also dry land given by Dēvaṇa Bhaṭṭa for the water service, ten kammas of wet fields below the great reservoir given by Vaijanātha Puḷisāsa, half of Kiṟiya-Haṇḍaṟaṅge and half of Karaḍi. Viṣṇuvardhanadēva made the gift to the temple head, Śivaśakti Paṇḍita, with a libation of water.
+
+**51–52.** Whoever upholds this endowment earns the merit of sheathing the horns and hooves of a thousand tawny cows in gold and giving them to a thousand Brahmins learned in the Vedas at sacred Vārāṇasī. Whoever destroys it incurs the sin of killing those cows and those Brahmins at that place of pilgrimage. Many kings, beginning with Sagara, have given land.
+
+**53–55.** Whoever holds the land at a given time enjoys its fruit then. Whoever takes back land given by himself or another will be born a worm in excrement for sixty thousand years. Whoever takes even one cow, one ratnikā or one fingerbreadth of land goes to hell until the dissolution of all creation. Rāmacandra repeatedly begs all future rulers, ‘This bridge of dharma belongs to all kings alike. Each of you must preserve it in your time.’ Prosperity!
+</details>
+
+<details><summary>Reading notes</summary>
+
+**5–7.** The edition’s Roman reading surācalasya, ‘of the mountain of the gods’, has been followed in the simile in line 7.
+
+**20–23.** The verse plays on the king’s name and the incarnations of Viṣṇu. The wording of the challenge in lines 22–23 is difficult. The Roman text also reads bēḍi, ‘ask’, where the Kannaḍa printing omits it.
+
+**39–41.** The five qualities beginning with la are alluded to but not enumerated in the record.
+
+**45–47.** The beginning of the list of attached settlements is incomplete. The wording does not specify separate shares for the queen and the Brahmins.
 </details>
