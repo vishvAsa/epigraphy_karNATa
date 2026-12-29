@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 मग केतन मग दादन मग मतिगनहळ्ळ्य कदन मग कॊमार-गाणिकॆ मॊदॆ-सुङ्क यिष्टनु
 
-..... नन्दा-दीविगॆ (हॆरॆ फ़ॊल्लॊw थॆ उसुअल् फ़िनल् वॆर्सॆस्.)
+..... नन्दा-दीविगॆ (here follow the usual final verses.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,6 +8,27 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति समस्त-प्रसस्ति-सहितं श्रीमतु कादम्ब-चक्रवर्त्ति मल्लि-देवरसरु सु (3 lines effaced)
+
+सारॆय भैरव-नायकन्।
+
+.. .. मिगिलागि रणदॊळ् इऱियल्क् अदन् आन्तु।
+
+वीरं सङ्कॆय-नायक।
+
+बीऱॆय-देवन समग्र-बलमं कॊन्दं॥
+
+ऎरडु-बलं मॆचलु ..।
+
+बिरुसन-ब .. यॊळॆ कादि ताम् बसव्-अळ्यल्।
+
+सुर-गणिकॆयर् ऒलुदुम् ..।
+
+.. .. .. यॊडनॆ सुर-विमानदॊळ् ऒयिदर्॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti samasta-prasasti-sahitaṃ śrīmatu Kādamba-cakravartti Malli-dēvarasaru su (3 lines effaced)
 
 Sāreya Bhairava-Nāyakan।

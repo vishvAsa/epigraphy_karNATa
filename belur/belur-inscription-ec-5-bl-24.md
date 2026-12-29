@@ -8,6 +8,21 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्री शक-वरुष १२२१ नॆय विळम्बि-संवत्सरद चैत्र-सु १ शु श्री-
+
+चॆन्न-केशव-नाथन देवाल्यद सिखरद मर-वॆसन् ऎल्ल कॊळदु मुऱिदु-
+
+बिद्दल्लि श्रीमन्-महा-प्रधानं खण्डॆय-राय-सोमॆय-दण्णाय्करु नोडि ई-
+
+जीर्ण्णव् आद मर-वॆसननु बलियिस् ऎन्दु हेळ्दल्लि अवर बॆसदिन्द अधिकारि-
+
+रङ्गण्णनवरु आ-सिखरद मर-वॆसनन्नु जीर्ण्णव्-आयित्-ऎल्लवनु बलियिसि
+
+बिद्द-इट्टिगॆ-ऎल्लवनु हिडिसिदरु ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svasti śrī Śaka-varuṣa 1221 neya Viḷambi-saṁvatsarada Caitra-su 1 Śu śrī-
 
 Cenna-Kēśava-nāthana dēvālyada sikharada mara-vesan ella koḷadu muṟidu-

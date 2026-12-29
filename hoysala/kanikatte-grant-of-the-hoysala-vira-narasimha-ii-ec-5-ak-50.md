@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति समस्त-भुवनाश्रयं श्री-प्ड़्थ्वी-वल्लभं महाराजाधिराजं पर-
+स्वस्ति समस्त-भुवनाश्रयं श्री-पृथ्वी-वल्लभं महाराजाधिराजं पर-
 
 मेश्वरं यादव-कुळाम्बर-द्युमणि सर्ब्बज्ञ-चूडामणि मलॆराज-राज
 
@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 आषाड-शुद्ध-पौर्ण्णमी-शोमवारदन्दु देवर भण्डारक्कॆ कॊट्ट महा-
 
-पुरुशरं पेळ्वडॆ || (हॆरॆ फ़ॊल्लॊw नमॆस् ऒफ़् दॊनॊर्स् अन्द् दॆतैल्स् ऒफ़् गिफ़्त्)
+पुरुशरं पेळ्वडॆ || (here follow names of donors and details of gift)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

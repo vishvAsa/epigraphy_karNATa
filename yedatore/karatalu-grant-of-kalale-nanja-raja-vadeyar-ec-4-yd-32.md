@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 पट्टण-स्थळद करताळु-ग्रामा ........ रुद्रपट्टणद ........ (उसुअल् फ़िनल् वॆर्सॆ अन्द् इम्प्रॆचतॊर्य्
 
-फ्रसॆस्)
+phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

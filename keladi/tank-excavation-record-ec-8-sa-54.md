@@ -8,21 +8,21 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-.... रॆ यरडु श्री शुभम् अस्तु
+.... re yaraḍu śrī śubham astu
 
-नमस् तुङ्ग-&च्. ||
+namas tuṅga-&c. ||
 
-स्वस्ति श्री जयाभ्युदय-शालिवाहन-शक-वरुश सा १५४४ नॆय दुर्म्मति-संवत्सरद श्रावण-शु
+svasti śrī jayābhyudaya-Śālivāhana-śaka-varuśa sā 1544 neya Durmmati-saṁvatsarada Śrāvaṇa-śu
 
-१० ल्लु | श्रीमत्तु कॆळदिय वॆङ्कटप्प-नायक-अयनवरु धर्मदि राज्यवन्नु आळुत्ता यिद्द
+10 llu | śrīmattu Keḷadiya Veṅkaṭappa-Nāyaka-ayanavaru dharmadi rājyavannu āḷuttā yidda
 
-कालदलु | गोवर्धन-गिरियलु यिद सेनबोव विश्वामित्र-गोत्रद अश्वलायन-सूत्रद रुकु-शाखॆय
+kāladalu | Gōvardhana-giriyalu yida sēnabōva Viśvāmitra-gōtrada Aśvalāyana-sūtrada Ruku-śākheya
 
-हत्तिमत्तूर कामदेव-भट्टार पौत्रर जम्बूरु-सीमॆय निटिल्लिगॆय तिम्मरसय्यन धर्म-
+Hattimattūra Kāmadēva-bhaṭṭāra pautrara Jambūru-sīmeya Niṭilligeya Timmarasayyana dharma-
 
-पत्नि पतिव्रतॆ कोनम्मनवर पुत्र कोनप्पनु गोवर्धन-गिरिय कॆळगॆ गेरसॊप्पॆगॆ होह
+patni pativrate Kōnammanavara putra Kōnappanu Gōvardhana-giriya keḷage Gērasoppege hōha
 
-मार्ग्गदलु श्री-क्ड़्ष्ण-प्रीतिय् आगि धर्मकॆ तॆगिसिद चऊकद-कॆरॆ (उसुअल् फ़िनल् वॆर्सॆ).
+mārggadalu śrī-Kṛṣṇa-prītiy āgi dharmake tegisida Caūkada-kere (usual final verse).
 
 श्रीमत्परमगंभीरस्याद्वादामो घलांछनंजीयात्त्रैलोक्यना
 

@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 नेमिचन्द्र-भट्टारक-देवर कालं तॊळदु धारा-पूर्व्वकव् आगि . . . . शिला-शासनवं बरॆ-
 
-दु बॆनवसॆय दॊडिकॆय . . . . (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆस्)
+दु बॆनवसॆय दॊडिकॆय . . . . (usual final phrases and verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

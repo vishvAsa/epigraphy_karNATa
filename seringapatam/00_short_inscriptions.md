@@ -57,7 +57,7 @@ Nija-gaḍaba
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नञ्ज्यय-न्âय्क अऱवण्टिगॆ
+नञ्ज्यय-नाय्क अऱवण्टिगॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -48,7 +48,7 @@ Tîrthada-goravaḍigaḷ (or the guru of the tîrtha or holy place), having obs
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-उळ्ळिक्कल्-गॊरवडिगळ् नॉन्तु . . . . . . . . द्âर्
+श्री-उळ्ळिक्कल्-गॊरवडिगळ् नोन्तु . . . . . . . . दार्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -143,7 +143,7 @@ The epitaph of Śrîdêvâchârya.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . मलॆ-मॅल् अछ . . . . मह्â . . . . बॊल . .
+. . . . मलॆ-मेल् अछ . . . . महा . . . . बॊल . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -162,7 +162,7 @@ The epitaph of Śrîdêvâchârya.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-दल्लग पॅळ् दय्वन् प्â’ अ . .
+दल्लग पेळ् दय्वन् पा’ अ . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -200,7 +200,7 @@ The expiry of the life of Baladêvâchârya.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-पुस्ह्पनन्दि-निसिधिगॆ
+श्री-पुस्ह्पनन्दि-निसिधिगॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -238,7 +238,7 @@ The epitaph of Pushpaṇandi.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-व्îतर्âशि
+वीतराशि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -257,7 +257,7 @@ Vîtarâśi (name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सहदॅव-म्âणि
+सहदेव-माणि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -295,7 +295,7 @@ The great sage Alasakumâra.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îरत्त
+श्रीरत्त
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -314,7 +314,7 @@ Katta, with the honorific prefix śrî. (Name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îधरन्
+श्रीधरन्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -333,7 +333,7 @@ Katta, with the honorific prefix śrî. (Name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्âसिर-गद्य्âण
+सासिर-गद्याण
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -353,7 +353,7 @@ INSCRIPTIONS ON VINDHYAGIRI OR DODDABETTA.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-कॊपण-त्îर्त्थद
+श्री-कॊपण-तीर्त्थद
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -373,7 +373,7 @@ Of the holy place Kopaṇa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-बम्म
+श्री-बम्म
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -392,7 +392,7 @@ Bamma, with the honorific prefix śrî. (Name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-प्ड़िथुव
+श्री-पृथुव
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -411,7 +411,7 @@ Pṛithuva, with the honorific prefix śrî. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-पर-वॆण्डिर् अण्णन् îसरय्य
+श्री-पर-वॆण्डिर् अण्णन् ईसरय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -487,7 +487,7 @@ Paravatimala (? name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छग-भक्स्हण-छक्रवर्त्ति गॊग्गिय स्âवन् अत्य् अ . . र
+चग-भक्षण-चक्रवर्त्ति गॊग्गिय सावन् अत्य् अ . . र
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -506,7 +506,7 @@ Chaga-bhakshaṇa-chakravartti Goggiya sâvan aty a . . ra
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-...... प्âदपम् अन्ûन ...... स-प्रव ......
+...... पादपम् अनून ...... स-प्रव ......
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -563,7 +563,7 @@ Seṭṭapayya (name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-बडवर-बण्टं
+श्री-बडवर-बण्टं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -582,7 +582,7 @@ Same as No. 455.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-बडवर-बण्टं
+श्री-बडवर-बण्टं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -601,7 +601,7 @@ A servant of the poor. (Title of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-कवि-रत्न.
+श्री-कवि-रत्न.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -620,7 +620,7 @@ Same as No. 40.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-कविरत्न
+श्री-कविरत्न
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -658,7 +658,7 @@ Kaviratna (the jewel among poets), with the honorific prifix śrî. (Name of a v
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . ळम्ब-कुल्âन्तक ब्îरर बण्ड परिकऱन किङ्ग
+. . . . ळम्ब-कुलान्तक बीरर बण्ड परिकऱन किङ्ग
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -677,7 +677,7 @@ Destroyer of the [No]ḷamba family, a servant of the brave, . . . . . of the co
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-ऎऱॆयगव् ऎकवट्टद लॊ . . . .
+श्री-ऎऱॆयगव् ऎकवट्टद लॊ . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -715,7 +715,7 @@ Eṟeyagave . . . . . in Kavaṭṭa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-र्âजन छट्ट
+श्री-राजन छट्ट
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -753,7 +753,7 @@ The illustrious blacksmith Chanda-âchâriga.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . . छ्âमुण्डय्य
+. . . . . छामुण्डय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -772,7 +772,7 @@ The illustrious blacksmith Chanda-âchâriga.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-वैजय्य्â
+श्री-वैजय्या
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -791,7 +791,7 @@ Vaijayya, with the honorific prefix śrî. (Name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-....... छनम्â
+....... छनमा
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -829,7 +829,7 @@ The ? pond dug by Badra . . . . . of . . . . . svara.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मह्â-मण्ड .. श्व ..
+महा-मण्ड .. श्व ..
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -848,7 +848,7 @@ Mahâ-maṇḍalêśvara (title of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-ब्âस
+श्री-बास
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -867,7 +867,7 @@ Bâsa, with the honorific prefix śrî. (Name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कग्ûत्तर
+कगूत्तर
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -905,7 +905,7 @@ Sindayya (name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îमन् ऎनगं क्रियद दॅव बसद
+श्रीमन् ऎनगं क्रियद देव बसद
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -943,7 +943,7 @@ The illustrious? Enaga, a? dependant of? Kriyada-dêva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-गॉवणय्य्â ब्यिळ-छतुर्म्मुकं
+श्री-गोवणय्या ब्यिळ-छतुर्म्मुकं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -962,7 +962,7 @@ The illustrious? Enaga, a? dependant of? Kriyada-dêva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-कञ्छय्य
+श्री-कञ्छय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -981,7 +981,7 @@ Kañchayya, with the honorific prefix śrî. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-म्âरसिङ्गय्य
+श्री-मारसिङ्गय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1000,7 +1000,7 @@ Mârasingayya, with the honorific prefix śrî. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-पुलिक्कलय्य
+श्री-पुलिक्कलय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1057,7 +1057,7 @@ Sindayya, with the honorific prefix śrî. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îमद्- अकछॆयं
+श्रीमद्- अकछॆयं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1076,7 +1076,7 @@ The illustrious Akacheya (name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îमद्-अङ्कबॉय
+श्रीमद्-अङ्कबोय
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1095,7 +1095,7 @@ The illustrious Aṅkabôya (name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-बिद्दरय्य
+श्री-बिद्दरय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1114,7 +1114,7 @@ Biddarayya, with the honorific prefix śrî. (Name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-छनपौस
+श्री-छनपौस
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1133,7 +1133,7 @@ Chanapausa, with the honorific prefix śrī. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-मछय्य
+श्री-मछय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1152,7 +1152,7 @@ Machayya, with the honorific prefix śrī. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-न्âगवर्म्म
+श्री-नागवर्म्म
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1190,7 +1190,7 @@ Puḷiyaṇṇa (name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-विद्दॆपय्य
+श्री-विद्दॆपय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1228,7 +1228,7 @@ Same as No. 408.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-म्âळव-अम्âवर्
+माळव-अमावर्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1266,7 +1266,7 @@ Māḷava-Amāvar (name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-ब्âसन् अण्नन दण्डॆ
+श्री-बासन् अण्नन दण्डॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1304,7 +1304,7 @@ The obeisance of the ruler of Nâgati.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-न्âगवर्म्मं बरॆदं
+नागवर्म्मं बरॆदं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1380,7 +1380,7 @@ Kā . . ya Bhirjjaga-rāyana kādagaḷai bant ili dēvara bantisida
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-जक्कय्य
+श्री-जक्कय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1399,7 +1399,7 @@ Jakkayya, with the honorific prefix śrî. (Name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-कडुग
+श्री-कडुग
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1475,7 +1475,7 @@ Kattayya (name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-न्âगय्यं
+श्री-नागय्यं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1494,7 +1494,7 @@ Nâgayya, with the honorific prefix śrî. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ब्âस
+बास
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1513,7 +1513,7 @@ Bâsa (name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-इसकय्य
+श्री-इसकय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1532,7 +1532,7 @@ Isakayya, with the honorific prefix śrî. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îवर्म्म छन्द्रगितय्य दॅवर बन्दिसिद
+श्रीवर्म्म छन्द्रगितय्य देवर बन्दिसिद
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1551,7 +1551,7 @@ Isakayya, with the honorific prefix śrî. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छन्द्र्âदितम्
+छन्द्रादितम्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1589,7 +1589,7 @@ The epitaph of . . . . . . . . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-परॆकरंâरुग-बलर-छट्ट सुळ बण्टर सुल
+श्री-परॆकरंआरुग-बलर-छट्ट सुळ बण्टर सुल
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1665,7 +1665,7 @@ Let Jinachandra bow to the feet of Bhadrabâhu-svâmi.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-मर ........
+श्री-मर ........
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1760,7 +1760,7 @@ The feet of Sântanaṇḍidêva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îमद्-अकळङ्क-पण्डितर्
+श्रीमद्-अकळङ्क-पण्डितर्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1779,7 +1779,7 @@ The illustrious Akaḷaṅka-paṇḍita (name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-ब्âट
+श्री-बाट
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1836,7 +1836,7 @@ Sauḷayya (name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-सुब
+श्री-सुब
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1855,7 +1855,7 @@ Suba, with the honorific prefix śrî. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-बिधिय्यम्म
+श्री-बिधिय्यम्म
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1874,7 +1874,7 @@ Bidhiyyamma, with the honorific prefix śrî. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-वृइस्हभ-स्व्âमि
+श्री-वृस्हभ-स्वामि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1912,7 +1912,7 @@ Bidhiyyamma, with the honorific prefix śrî. (Name of a visitor.)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-म्âरसन्द्र कॆय कॊट . . गळवॆय ब्îर कॊट
+मारसन्द्र कॆय कॊट . . गळवॆय बीर कॊट
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1950,7 +1950,7 @@ May the illustrious Garuḍa-Kêsi-râja be ever victorious.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-नखर-जिन्âलयद कॆरॆ
+श्री-नखर-जिनालयद कॆरॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1989,7 +1989,7 @@ Srîdharav-ôja, lay disciple of the illustrious Gaṇḍavi-siddhânta-dêva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-म्âनभ âनन्द-संवछ्छ्हदल्लि कट्टिसिद दॊणॆयु
+मानभ आनन्द-संवच्छदल्लि कट्टिसिद दॊणॆयु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2046,7 +2046,7 @@ The natural pond of Jina.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-ललित-सरॉवर
+श्री-ललित-सरोवर
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2084,7 +2084,7 @@ Kanakanandi-dêva, Pasi-dêva, (and) Mali-dêva (labels below figures).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नॅमणन प्âद ||
+नेमणन पाद ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2122,7 +2122,7 @@ Mallisheṇa (name of a vistor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छन्द्रक्îर्त्ति
+छन्द्रकीर्त्ति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2141,7 +2141,7 @@ Chandrakîrti. (Name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-कळय्यन्
+श्री-कळय्यन्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2160,7 +2160,7 @@ Kaḷayya, with the honorific prefix śrī. (Name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-सिवग्गय्य
+श्री-सिवग्गय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2179,7 +2179,7 @@ Sivaggayya, with the honorific prefix śrī. (Name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îकण्ठय्य
+श्रीकण्ठय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2217,7 +2217,7 @@ The boundary of (the land belonging to) Châmuṇḍarâya-basti.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-मल्लि-सॆट्टिय मगळ्âद र . . यिगळ निसिधि
+श्री-मल्लि-सॆट्टिय मगळाद र . . यिगळ निसिधि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2293,7 +2293,7 @@ Same as Nos. 363 and 391.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-नगर-जिन्âलयद कॆऱॆ.
+श्री-नगर-जिनालयद कॆऱॆ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2312,7 +2312,7 @@ The tank of Nagara-Jinâlaya.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्âम . . . . . . दॅवरु . . . .
+साम . . . . . . देवरु . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2331,7 +2331,7 @@ Sâma ....... dêva ...... (labels below figures).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-व्îरण्ण
+वीरण्ण
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2350,7 +2350,7 @@ Vîraṇṇa (name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वबॉजन्û
+वबोजनू
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2426,7 +2426,7 @@ The epitaph of . . kîrti-dêva, disciple of . . . bhuvanakîrti-dêva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिंहनन्दि-âछ्âर्य्यरु ||
+सिंहनन्दि-आछार्य्यरु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2502,7 +2502,7 @@ Paṇḍitayya (name of a visitor or engraver).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छिकणन त . . . . छॆन्नणन कॊळ
+चिकणन त . . . . चॆन्नणन कॊळ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2751,6 +2751,13 @@ The limit for wet land is 40 ka (kambhas).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+साके १५७४ चैत्र-सुधी ५ आऌघा॥ जगस वाऌवान्तपुसा त्याचे भाउ गोनसा
+
+समसनी धर्म-वष्टऌअ
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Sāke 1574 Caitra-sudhī 5 Āḷghā॥ Jagasa Vāḷvāntapusā tyāce bhāü Gonasā
 
 samasanī dharma-vaṣṭaḷa
@@ -2767,6 +2774,11 @@ Mârvaḍi.—(On the date specified), Jagasa . . . . and his brother, the pious
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+चैत्र-वदी ६ पम्॥ सक १५७४ सा॥ अऌईसा जात्रा सफऌअ
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Caitra-vadī 6 pam॥ Saka 1574 sā॥ Aḷīsā jātrā saphaḷa
 </details>
 
@@ -2780,6 +2792,11 @@ Mârvaḍi.—(On the date specified), the pilgrimage of Aḷîsâ was fruitful.
 - **Pramāṇa:** [`inp.epigraphy.deccan.shravanabelagola.pilgrim-record-of-jitadasa-at-sravana-belgola-ec-2-289`](https://indike.org/pramana/inp.epigraphy.deccan.shravanabelagola.pilgrim-record-of-jitadasa-at-sravana-belgola-ec-2-289) · **Language:** `mwr` · **Date:** 1651
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+सक १५७४ चैत्र-वद १० प॥ जीनासा-सुत जीनदास
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 Saka 1574 Caitra-vada 10 pa॥ Jīnāsā-suta Jīnadāsa
 </details>
@@ -2833,7 +2850,7 @@ Mârvaḍi.—The pilgrimage of Pûtâbâyî (and) Jagadâyî was fruitful.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छॆन्नणन गङ्ग-ब्âवन्î कॊळ
+छॆन्नणन गङ्ग-बावनी कॊळ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2852,7 +2869,7 @@ The Gaṅgâ-Bhavâni pond of Chennaṇa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पुटस्âमि-सॆट्टर मग छॆन्नणन ह्âलु-गॊळ
+पुटसामि-सॆट्टर मग छॆन्नणन हालु-गॊळ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2871,7 +2888,7 @@ The milk pond of Chennaṇa, son of Puṭṭasâmi-seṭṭi.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छॆन्नणन अम्ड़ित-कॊळ
+छॆन्नणन अमृत-कॊळ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2890,7 +2907,7 @@ The nectar pond of Chennaṇa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छिकणन तम्म छॆन्नणन कॊळ
+चिकणन तम्म चॆन्नणन कॊळ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2909,7 +2926,7 @@ The pond of Chennaṇa, younger brother of Chikaṇa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पुटस्âमि-छॆन्नणन मण्टप कॊळ तॉट
+पुटसामि-छॆन्नणन मण्टप कॊळ तोट
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2928,7 +2945,7 @@ The maṇṭapa or hall, pond and garden of Puṭasâmi's (son) Chennaṇa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पुट्टस्âमि-छॆन्नणन कॊळद म्âर्ग
+पुट्टसामि-छॆन्नणन कॊळद मार्ग
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2947,7 +2964,7 @@ The way to Puṭṭasâmi's (son) Chennaṇa's pond.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छॆन्नणन कॊळद म्âर्ग
+छॆन्नणन कॊळद मार्ग
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2966,6 +2983,13 @@ The way to Chennaṇa's pond.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+सिदार्ति-स कार्तिक-सुद्ध २ रलु श्री-ब्रह्म-देवर मटपवन्नु हिरिसाळ्-
+
+गिरि-गौडना तम्म रङ्गैयन सेवॆ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Sidārti-sa Kārtika-suddha 2 ralu śrī-Brahma-dēvara maṭapavannu Hirisāḷ-
 
 Giri-gauḍanā tamma Raṅgaiyana sēve॥
@@ -2982,7 +3006,7 @@ Giri-gauḍanā tamma Raṅgaiyana sēve॥
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ब्रह्मरन्ग-स्âगर-पम् ॥ जसवन्त
+ब्रह्मरन्ग-सागर-पम् ॥ जसवन्त
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3134,7 +3158,7 @@ Mârvaḍi.—(On the date specified), a fruitful pilgrimage was made.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-१७६४ सुरजन स्âफऌअ
+१७६४ सुरजन साफऌअ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3172,7 +3196,7 @@ Be it well. This is the gift of Ajjikâ of Tachchûru to the maṭha at Beḷgu�
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ह्âल्-ऒड़ति
+हाल्-ऒऱति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3205,7 +3229,7 @@ Meḷapayya (name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-रणध्îर
+श्री-रणधीर
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3219,7 +3243,7 @@ Meḷapayya (name of a visitor).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नम्ôऽस्तु
+नमोऽस्तु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3233,7 +3257,7 @@ Namô'stu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î उट्ळक्कल् गॊरवदिगळ् नॊन्तु . . . द्âर्.
+श्री उट्ळक्कल् गॊरवदिगळ् नॊन्तु . . . दार्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

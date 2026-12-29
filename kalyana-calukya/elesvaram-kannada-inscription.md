@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-wहिछ् ऎन्द्स् wइथ् अ स्पिरल् स्य्म्बॊल् फ़ॊल्लॊwऎद् ब्य् थॆ लॆत्तॆर् ने. स्वस्ति स्रि-ब्रह्म-छूलामनि नित्य-भतरन्
+wहिच् ऎन्द्स् wइथ् अ स्पिरल् स्य्म्बॊल् फ़ॊल्लॊwऎद् ब्य् थॆ लॆत्तॆर् ने. स्वस्ति स्रि-ब्रह्म-चूलामनि नित्य-भतरन्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 गळु आ-महाजनगळ्गॆ स्व-र्व्चियलि कॊट्ट पूरा ई-अग्रहारा (उसुअल् इम्प्रॆचतॊर्य्
 
-फ्रसॆस्).
+phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

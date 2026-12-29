@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ऑजमङ्गलद समस्त-प्रजॆ-गौडगळु.. य्य हरटन मग सबॆ............ कॊट्ट कॊडगॆय
+ओजमङ्गलद समस्त-प्रजॆ-गौडगळु.. य्य हरटन मग सबॆ............ कॊट्ट कॊडगॆय
 
-म्âन्य कम्ब सगुल....
+मान्य कम्ब सगुल....
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

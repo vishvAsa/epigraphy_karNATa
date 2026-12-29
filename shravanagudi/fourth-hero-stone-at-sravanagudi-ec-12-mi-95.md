@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्î छॉळि[क]-मुत्तरस पॊ. .. .. अन्दु मॆऱि .........
+स्वस्ति श्री छोळि[क]-मुत्तरस पॊ. .. .. अन्दु मॆऱि .........
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

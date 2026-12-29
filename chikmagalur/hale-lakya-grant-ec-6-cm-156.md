@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 . . आवनारु . . . . आ-देवण्ण तोटद दिण्ण्य यप्पत्तारु धर्म्म-सहायिगळु परमेश्वरन करुण
 
-क्ड़् . . श्री श्री श्री
+कृ . . श्री श्री श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

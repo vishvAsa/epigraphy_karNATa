@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 गळराजि-अय्यनवरू श्री-दीव्य-लिङ्ग-श्री-अणिलेश्वर-देवरिगॆ अङ्ग-भोगक्कॆ धारा-पूर्व्वकव् आगि कॊट्ट
 
-तोटद अडॆकॆय-मरद स्थळ सा . . .. (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆ)
+तोटद अडॆकॆय-मरद स्थळ सा . . .. (usual final phrases and verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

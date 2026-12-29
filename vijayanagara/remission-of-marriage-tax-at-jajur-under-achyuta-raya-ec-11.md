@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 दवरु दुम्मिय पट्टण-स्वामि माळ्-सॆट्टियर मक्कळु नाड-पट्टण-स्वामि ... सदॆ यारु मदुवॆय
 
-सुङ्कवनु सर्व्वमान्यवागी बिट्टुदक्कॆ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+सुङ्कवनु सर्व्वमान्यवागी बिट्टुदक्कॆ (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

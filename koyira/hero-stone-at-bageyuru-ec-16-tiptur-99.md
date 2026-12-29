@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री सियगॆल्ल उराल्छि कॆर्ûर्ग्गॊलॆ अ न कुत्ति बगॆûर् ऍरिनुळ् ऎरिदु
+स्वस्ति श्री सियगॆल्ल उराल्चि कॆरूर्ग्गॊलॆ अ न कुत्ति बगॆऊर् एरिनुळ् ऎरिदु
 
-विल्दार् माल्गल्छु छिवानि कलन्
+विल्दार् माल्गल्चु चिवानि कलन्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

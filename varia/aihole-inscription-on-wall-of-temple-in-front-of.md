@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-तिऒन् इस् :—स्वस्ति श्र्î-कडपुडन्=नुडिदन्=सलिपॉ
+तिऒन् इस् :—स्वस्ति श्री-कडपुडन्=नुडिदन्=सलिपो
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

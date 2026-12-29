@@ -8,6 +8,21 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति सक-वर्षङ्गळ् ऎण्तु-नूर्-अऱुवत्त्-ऒन्दनॆय *सर्ब्ब . . -संवत्सरम् प्रवर्त्तिसॆ कन्नर-
+
+वल्लहं पृथुवी-राज्यं गॆय्यॆ बिङ्कॆय नाड् आळॆ मञ्चिगं बनवासि-पन्निर्च्चासिरक्क् अधिपतियागि
+
+पॆळ्दॆसॆयॊळ् इल्दु राज्यं गॆय्यॆ . . . . नाळ्-गावुण्डु गॆय्यॆ . . . . . . . . . . पॆर्ग्गॆडॆ-चट्टय्यन् आ . . . बण्ट
+
+सर्वम्मण मग अक्क . . . अग्गसं गोसषम् इळ्दु . . . . . . .
+
+. . . . दीपको चन्द्रः प्रभाते रवि-दीपकः ।
+
+त्रैलोक्य . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ǁ
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti Saka-varṣaṅgaḷ eṇtu-nūr-aṟuvatt-ondaneya *Sarbba . . -saṁvatsaram pravarttise Kannara-
 
 vallahaṁ pṛthuvī-rājyaṁ geyye Biṅkeya nāḍ āḷe Mañcigaṁ Banavāsi-pannirccāsirakk adhipatiyāgi

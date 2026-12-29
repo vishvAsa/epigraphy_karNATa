@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-प्âलि. सन्स्क्रित्.
+पालि. सन्स्क्रित्.
 
 आंबि आम्रि
 

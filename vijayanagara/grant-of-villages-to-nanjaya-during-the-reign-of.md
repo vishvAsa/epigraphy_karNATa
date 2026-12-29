@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 ग्राम १ सोलिगिरि-ग्राम १ अन्तु ३ ग्राम हरिहर-देवरिगॆ ........ माडिद मान्य ..............
 
-(उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्) मलैयन बरह
+(usual imprecatory phrases) Malaiyana baraha
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

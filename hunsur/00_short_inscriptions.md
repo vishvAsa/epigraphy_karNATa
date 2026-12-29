@@ -115,7 +115,7 @@ Viṣṇunāthapurada basadiya gadde maṁgaḷam ahā śrī śrī
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्îमतु मरगण्ड बिळणनु म्âडिसिद कन्नडि कम्ब
+स्वस्ति श्रीमतु मरगण्ड बिळणनु माडिसिद कन्नडि कम्ब
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

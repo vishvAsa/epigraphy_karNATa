@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 कुदॆऱॆयर् क्कुङ्क-विल् ..............प्पेऱुम् म्मण्णुम् म्मनॆयुं ब्रह्मि-देय उ (उसुअल् इम्प्रॆचतॊर्य्
 
-फ्रसॆस्)
+phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

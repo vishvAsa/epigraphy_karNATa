@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(थॆ उप्पॆर् पर्त् इस् दॆफ़चॆद्) स्वस्ति श्रीमच्-चाळुक्य-विक्रम-कालद ... नॆय जय-संवत्सरद
+(The upper part is defaced) स्वस्ति श्रीमच्-चाळुक्य-विक्रम-कालद ... नॆय जय-संवत्सरद
 
 कार्त्तिक-शुद्ध २ सोमवारद् अन्दु नॊणम्बवाडि ... त्तिर्च्छासिरद् ऒळगण ...... सायिरद
 
@@ -42,7 +42,7 @@ unicode_script = "devanagari"
 
 देवर्ग्गॆ बिट्ट दत्ति इन्त् ई-शासन-मर्य्यादॆय कब्बूर महाजनम् तप्पदॆ प्रतिपाळ्सुव .. || (उसुअल्
 
-फ़िनल् फ्रसॆस्—रॆस्त् इल्लॆगिब्लॆ.)
+final phrases—rest illegible.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

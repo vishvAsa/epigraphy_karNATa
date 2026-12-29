@@ -8,6 +8,21 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+१. ॐ श्री गणाधिपतयॆ नमः । नमस्=तूङ्ग-शिरश्-चुम्-
+
+२. बि चन्द्र-चामर-चारवॆ ॥ त्रैलोक्य-नगराराण्-
+
+३. भं मूल-स्तम्भाय शाम्बवॆ ॥ स्वस्ति श्री विजयाभ्यु-
+
+४. दय शक वरुष १२८४ नॆय प्लव संवत्सरद का-
+
+५. र्तिक शु
+
+१ आ श्री मनु महामण्डलॆश्वरम् श्री वीर बु-
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 1. Ōm śrī Gaṇādhipataye namaḥ । Namas=tūṅga-śiraś-chum-
 
 2. bi chandra-chāmara-chārave ॥ trailōkya-nagarārāṇ-

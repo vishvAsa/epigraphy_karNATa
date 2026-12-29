@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 शर्म्मणे वेद . . उदक-पूर्व्वं दत्तवान् निक्कीर्त्ति . . . . सॆङ्ग्न्- . . . श्रोता ||
 
-उक्तं च | (उसुअल् फ़िनल् वॆर्सॆस्.) ...(ऒन् थॆ तॊप्) ...... कास्यप-गोत्रेण श्री-सोम..........
+उक्तं च | (usual final verses.) ...(on the top) ...... कास्यप-गोत्रेण श्री-सोम..........
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

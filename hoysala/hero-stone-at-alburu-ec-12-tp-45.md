@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+मलॆयाळर कूडि काळग ......... कसव-नाय्कन मग सितगर गण्ड ........ काळग
+
+........ कडु ....... हेमळम्बि-संवछरद माघ-सुद १५ मं-। वारदलु .... स्वरद
+
+काळगदलु श्रीमनु महा-मण्डळ्क रौत्त-रायर गण्ड भाषॆगॆ तप्पुव रायर गण्ड श्री-
+
+वीर ........ वॊडॆयर मग .... बैचॆय-दण्णायकरु मलॆयाळर मेलॆ (stops here)
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Maleyāḷara kūḍi kāḷaga ......... Kasava-Nāykana maga sitagara gaṇḍa ........ kāḷaga
 
 ........ kaḍu ....... Hēmaḷambi-saṁvacharada Māgha-suda 15 Maṁ-। vāradalu .... svarada

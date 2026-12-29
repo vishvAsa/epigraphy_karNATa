@@ -10,6 +10,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+शालि ॥ वरुष १७९३ नॆ प्रमोदुत सं ॥ पुष्य ब १० मॊ ॥ वीरप्प शा ल् नुतन-
+
+वागि देवस्तन माडिशिद ॥ पा ॥ वपिशिद्द सेवार्थ ल्
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śāli ॥ varuṣa 1793 ne Pramōduta saṃ ॥ Puṣya ba 10 Mo ॥ Vīrappa śā l nutana-
 
 vāgi dēvastana māḍiśida ॥ pā ॥ vapiśidda sēvārtha l

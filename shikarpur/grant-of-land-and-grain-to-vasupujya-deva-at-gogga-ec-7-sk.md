@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(थॆ तॊप् पॊर्तिऒन् इस् ऎफ़्फ़चॆद्) . . नेक-रिषिय . . . . . . . . वैशाख-शुद्ध ५ ब्रि . . . . . . . . .
+(The top portion is effaced) . . नेक-रिषिय . . . . . . . . वैशाख-शुद्ध ५ ब्रि . . . . . . . . .
 
 अदकॆ सीम बडगलू . . . . . . वण तुम्ब कॆळगॆ पडुवलु . . . . . . . . . . . मत्तरु १ . . . ब ५०
 
@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 धारा-पूर्व्वक माडिदरु यिन्त् ई-धर्म्ममं नाग-गौडन् . . नय-प्रभॆतॆय् आगि प्रतिपाळ्सुवरु ||
 
-(उसुअल् फ़िनल् वॆर्सॆस्).
+(usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

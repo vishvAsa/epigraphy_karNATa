@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-šरीमतु तो..šउरम्म्-उडैयर् कोयिल् तानत्तु-प्पट्टर्
+श्रीमतु तो..शुरम्म्-उडैयर् कोयिल् तानत्तु-प्पट्टर्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

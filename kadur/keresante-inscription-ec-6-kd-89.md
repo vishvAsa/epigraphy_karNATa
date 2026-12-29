@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 गाणिकॆय सुङ्क . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . प्रति गॊट्टु नडसुत बहरु . . . . . . . . (उसुअल्
 
-फ़िनल् वॆर्सॆ)
+final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

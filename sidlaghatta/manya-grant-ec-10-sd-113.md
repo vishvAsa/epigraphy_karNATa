@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+सर्वधारि-संवचर-चैत्र-सुध . . . . लु । श्रीमतु नागि-नायडु मल्ल-
+
+पगारु यिङ्क सरव-पशुलकु वीरयकु काळचि-मान्यं यी-मान्यकु तपिन . .
+
+(imprecatory phrases) . . . . वानि सॊम्मु . . . . वानि बिडकु . . . . . . . .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Sarvadhāri-saṁvacara-Caitra-sudha . . . . lu । śrīmatu Nāgi-nāyaḍu Malla-
 
 pagāru yiṅka sarava-paśulaku Vīrayaku kāḷaci-mānyaṁ yī-mānyaku tapina . .

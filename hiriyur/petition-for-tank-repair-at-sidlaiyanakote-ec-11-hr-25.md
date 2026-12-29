@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 पडण-नायकरिगॆ बिन्नहं माडि आ-कॆरॆयनु कटिसि नम्मगळ आ-कॆरॆय कॆळगॆ . . . . . . कल-तूबिन
 
-. . . . . . कटिसि (रॆस्त् ऎफ़्फ़चॆद्).
+. . . . . . कटिसि (rest effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

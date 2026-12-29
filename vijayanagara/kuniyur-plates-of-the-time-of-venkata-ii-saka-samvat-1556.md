@@ -8,535 +8,535 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-śrīveṃkaṭeśāya namaḥ | yasya saṃparkapuṣpe-
+श्रीवेंकटेशाय नमः । यस्य संपर्कपुष्पे-
 
-na nārīratnamabhūtsilā | yadupāsyaṃ sumanasāṃ
+न नारीरत्नमभूत्सिला । यदुपास्यं सुमनसां
 
-tadvastudvaṃdamāśraye | [1*] yasya dviradavaktrādyāḥ pāriṣa-
+तद्वस्तुद्वंदमाश्रये । [१*] यस्य द्विरदवक्त्राद्याः पारिष-
 
-dyāḥ paraśśataṃ | vighnannighnaṃti bhajatāṃ viṣvaksenaṃ
+द्याः परश्शतं । विघ्नन्निघ्नंति भजतां विष्वक्सेनं
 
-tamāśraye | [2*] jayati kṣīrajaladherjātaṃ savyekṣaṇaṃ ha-
+तमाश्रये । [२*] जयति क्षीरजलधेर्जातं सव्येक्षणं ह-
 
-reḥ | ālaṃbanaṃ cakorāṇāmamarāyuṣkaraṃ mahaḥ | [3*] pautrasta-
+रेः । आलंबनं चकोराणाममरायुष्करं महः । [३*] पौत्रस्त-
 
-sya purūravā budhasutastasyāyurasyātmajassaṃjña-
+स्य पुरूरवा बुधसुतस्तस्यायुरस्यात्मजस्संज्ञ-
 
-[jñe] nahuṣo yayātira[bha]vattasmācca pūrustataḥ | tadvaṃśe
+[ज्ञे] नहुषो ययातिर[भ]वत्तस्माच्च पूरुस्ततः । तद्वंशे
 
-bharato babhūva nṛpatistatsaṃtatau śaṃtanuḥ (|) tatturyyo vija-
+भरतो बभूव नृपतिस्तत्संततौ शंतनुः (।) तत्तुर्य्यो विज-
 
-yobhimanyurudabhūttasmātparīkṣittataḥ | [4*] naṃdastasyāṣṭa-
+योभिमन्युरुदभूत्तस्मात्परीक्षित्ततः । [४*] नंदस्तस्याष्ट-
 
-mobhūtsamajani navamastasya rājñaścaḻikṣmāpatta-
+मोभूत्समजनि नवमस्तस्य राज्ञश्चळिक्ष्मापत्त-
 
-tsaptama[:*] śrīpatirucirabhavadrājapūrvo nareṃdraḥ | tasyāsī-
+त्सप्तम[:*] श्रीपतिरुचिरभवद्राजपूर्वो नरेंद्रः । तस्यासी-
 
-dvijjaḻeṃdro daśama yaha nṛpo vīraheṃmāḻirāyastārtī-
+द्विज्जळेंद्रो दशम यह नृपो वीरहेंमाळिरायस्तार्ती-
 
-īko murārau kṛtanatirudabhūttasya māyāpurīśaḥ | [5*] ta-
+ईको मुरारौ कृतनतिरुदभूत्तस्य मायापुरीशः । [५*] त-
 
-tturyorjani tātapiṃnamamahīpālo nijālokanatrasta[T]-
+त्तुर्योर्जनि तातपिंनममहीपालो निजालोकनत्रस्त[त्]-
 
-mitragaṇastatojana dharan durgāṇi saptāhitāt | anhai-
+मित्रगणस्ततोजन धरन् दुर्गाणि सप्ताहितात् । अन्है-
 
-kena sa somidevanṛpatistasyaiva jajñe suto (|) vīro rā-
+केन स सोमिदेवनृपतिस्तस्यैव जज्ञे सुतो (।) वीरो रा-
 
-ghavadevarāḍiti tataḥ śrīpiṃnabhobhūnṛpaḥ | [6*] āravī-
+घवदेवराडिति ततः श्रीपिंनभोभूनृपः । [६*] आरवी-
 
-ṭinagarīvibhorabhūdasya bukkadharaṇīpatissutaḥ |
+टिनगरीविभोरभूदस्य बुक्कधरणीपतिस्सुतः ।
 
-ena sāḻuvanṛsiṃharājyamapyedhamānamahasā
+एन साळुवनृसिंहराज्यमप्येधमानमहसा
 
-sthirīkṛtaṃ | [7*] svaḥkāminī[:*] svatanuqāṃtibhirā-
+स्थिरीकृतं । [७*] स्वःकामिनी[:*] स्वतनुक़ांतिभिरा-
 
-kṣipaṃtīṃ (|) bukkāvanīpatiyalakī budhakalpaśā-
+क्षिपंतीं (।) बुक्कावनीपतियलकी बुधकल्पशा-
 
-khī | kalyāṇinīṃ kamalanābha ivābdhikanyāṃ (|) ballāṃvi-
+खी । कल्याणिनीं कमलनाभ इवाब्धिकन्यां (।) बल्लांवि-
 
-kāmudavahadbahumānyasīlāṃ | [8*] suteva kalaśāṃbudhe-
+कामुदवहद्बहुमान्यसीलां । [८*] सुतेव कलशांबुधे-
 
-ssurabhikrāśagaṃ (|) mādhavātkumāramiva śaṃkarātkulama-
+स्सुरभिक्राशगं (।) माधवात्कुमारमिव शंकरात्कुलम-
 
-hībhṛtaḥ kanyakā | jayaṃtamamaraprabhorapi śacīva bukkā-
+हीभृतः कन्यका । जयंतममरप्रभोरपि शचीव बुक्का-
 
-dhipā[cchu]taṃ jagati ballamālabhata rāmarājaṃ sutaṃ | [ε*] śrī-
+धिपा[च्छु]तं जगति बल्लमालभत रामराजं सुतं । [ε*] श्री-
 
-rāmarājakṣitipasya tasya ciṃtāmaṇerarthikadaṃbakā-
+रामराजक्षितिपस्य तस्य चिंतामणेरर्थिकदंबका-
 
-nāṃ | lakṣmīrivāṃbhoruhalocanasya lakāṃbbikāmutha [ma]hi-
+नां । लक्ष्मीरिवांभोरुहलोचनस्य लकांब्बिकामुथ [म]हि-
 
-ṣīlāsīt | [10*] tasyādhikaissamabhavattanayastapobhi[:*] śrī-
+षीलासीत् । [१०*] तस्याधिकैस्समभवत्तनयस्तपोभि[:*] श्री-
 
-raṃgarājanṛpatiśśaśivaṃśadīpaḥ | āsan samulla-
+रंगराजनृपतिश्शशिवंशदीपः । आसन् समुल्ल-
 
-sati dhāmanī yasya citraṃ netrāṇi vairisudṛśāṃ ca niraṃ-
+सति धामनी यस्य चित्रं नेत्राणि वैरिसुदृशां च निरं-
 
-janāni | [11*] satīṃ tirumalāṃbikāṃ caritalīlayāruṃdha-
+जनानि । [११*] सतीं तिरुमलांबिकां चरितलीलयारुंध-
 
-tīprathāmapi titikṣayā vasūmatīyaśo ruṃdhatīṃ | hi-
+तीप्रथामपि तितिक्षया वसूमतीयशो रुंधतीं । हि-
 
-māṃśuriva rohiṇīṃ hṛdayahāriṇīṃ sadguṇairamodata
+मांशुरिव रोहिणीं हृदयहारिणीं सद्गुणैरमोदत
 
-[sa]dharmiṇīmayamavāpya vīrāgraṇīḥ | [12*] racitanaya-
+[स]धर्मिणीमयमवाप्य वीराग्रणीः । [१२*] रचितनय-
 
-vicāraṃ rāmarājaṃ ca dhīraṃ varatirumalarāyaṃ veṃ-
+विचारं रामराजं च धीरं वरतिरुमलरायं वें-
 
-kaṭādrīkṣitīśaṃ | ajanayata sa yetānānupūrvyā ku-
+कटाद्रीक्षितीशं । अजनयत स येतानानुपूर्व्या कु-
 
-mārā(l)niha tirumaladevyāmiva rājā mahaujāḥ | [13*] saka-
+मारा(ल्)निह तिरुमलदेव्यामिव राजा महौजाः । [१३*] सक-
 
-labhuvanakaṃṭakānarātīn samiti nihatya sa rāma-
+लभुवनकंटकानरातीन् समिति निहत्य स राम-
 
-rājavīraḥ | bharatamanubhagaurathādirājapathi-
+राजवीरः । भरतमनुभगौरथादिराजपथि-
 
-tayaśāḥ praśaśāsa cakramurvyāḥ | [14*] triṣu śrīraṃgakṣmā-
+तयशाः प्रशशास चक्रमुर्व्याः । [१४*] त्रिषु श्रीरंगक्ष्मा-
 
-parivṛ[ḍha]kumāreṣvadhiraṇaṃ vijityārickṣmāpān
+परिवृ[ढ]कुमारेष्वधिरणं विजित्यारिच्क्ष्मापान्
 
-tirumalamahārāyanṛpatiḥ | mahaujāssāmrājye su-
+तिरुमलमहारायनृपतिः । महौजास्साम्राज्ये सु-
 
-matirabhiṣikto nirū[pa*]me praśāstyurvīṃ sarvāmapi
+मतिरभिषिक्तो निरू[प*]मे प्रशास्त्युर्वीं सर्वामपि
 
-tisṛṣu mūrtiṣviva hariḥ | [15*] yaśasvināmagrasarasya
+तिसृषु मूर्तिष्विव हरिः । [१५*] यशस्विनामग्रसरस्य
 
-yasya paṭṭābhiṣeke śati pārthiveṃdvoḥ | dānāṃbupū-
+यस्य पट्टाभिषेके शति पार्थिवेंद्वोः । दानांबुपू-
 
-rairabhiṣicyamānā devīpadaṃ bhūmiriyaṃ dadhāti | [16*]
+रैरभिषिच्यमाना देवीपदं भूमिरियं दधाति । [१६*]
 
-sāmādayo vidhisukhādiva satyavācaḥ sāmādyupā-
+सामादयो विधिसुखादिव सत्यवाचः सामाद्युपा-
 
-yanivahā yuva sāṃyugīnāt | rāmādayo daśarathādi-
+यनिवहा युव सांयुगीनात् । रामादयो दशरथादि-
 
-va rājamauleḥ tasmādameyayaśasastanayā babhūvuḥ | [17*] rā-
+व राजमौलेः तस्मादमेययशसस्तनया बभूवुः । [१७*] रा-
 
-jā tatobhūdraghunāthanāmā śrīraṃgarāya[:*] śritapāri-
+जा ततोभूद्रघुनाथनामा श्रीरंगराय[:*] श्रितपारि-
 
-jātaḥ | śrīrāmarāja[:*] śiśurāṃgururvyā(ḥ) vikhya[ā*]timān
+जातः । श्रीरामराज[:*] शिशुरांगुरुर्व्या(ः) विख्य[आ*]तिमान्
 
-veṃkaṭadevarāyaḥ | [18*] śrīraṃgarāyassahajeṣu teṣu pāraṃ
+वेंकटदेवरायः । [१८*] श्रीरंगरायस्सहजेषु तेषु पारं
 
-gato nītipayaḥpayogheḥ | aṣṭāsu dikṣu prathitassa le[bhe]
+गतो नीतिपयःपयोघेः । अष्टासु दिक्षु प्रथितस्स ले[भे]
 
-paṭṭābhiṣekaṃ penagoṃḍarājye | [16*] atha śrīveṃkaṭapani-
+पट्टाभिषेकं पेनगोंडराज्ये । [१६*] अथ श्रीवेंकटपनि-
 
-devarāyo nayojvalaḥ | avanīmaśiṣatkīrtyā di[śī] da-
+देवरायो नयोज्वलः । अवनीमशिषत्कीर्त्या दि[शी] द-
 
-śa viśobhayan | [20*] tajjāgrayassasuradrumalajjāvahca-
+श विशोभयन् । [२०*] तज्जाग्रयस्ससुरद्रुमलज्जावह्च-
 
-ritarāmarājavibhoḥ | jātastirumalarāja[:*] khyāta[:*]
+रितरामराजविभोः । जातस्तिरुमलराज[:*] ख्यात[:*]
 
-śrīraṃgarāyopi | [21*] tayo[:*] śrīraṃgarāyasya tana[yā] vi-
+श्रीरंगरायोपि । [२१*] तयो[:*] श्रीरंगरायस्य तन[या] वि-
 
-nayādhikāḥ | ajāyaṃta dayāvaṃta[:*] śṛtavaṃto
+नयाधिकाः । अजायंत दयावंत[:*] शृतवंतो
 
-yaśasvinaḥ | [22*] śrīraṃgarāyanṛpatestanayeṣu teṣu
+यशस्विनः । [२२*] श्रीरंगरायनृपतेस्तनयेषु तेषु
 
-pāraṃ girāmadhigataḥ kavipuṃgavānāṃ | raneṣu kau-
+पारं गिरामधिगतः कविपुंगवानां । रनेषु कौ-
 
-stubha ivāṃbudhisaṃbhaveṣu śrīrāmarāyanṛpatissuci-
+स्तुभ इवांबुधिसंभवेषु श्रीरामरायनृपतिस्सुचि-
 
-[raṃ] vyalāsīt || [23*] pūrvaṃ viśrutarāmarājanṛpateḥ śrīrāma-
+[रं] व्यलासीत् ॥ [२३*] पूर्वं विश्रुतरामराजनृपतेः श्रीराम-
 
-bhadrākṛteḥ (|) kalyāṇīdayaśālinastanubhavā[:*] paṃca prapaṃcā-
+भद्राकृतेः (।) कल्याणीदयशालिनस्तनुभवा[:*] पंच प्रपंचा-
 
-vane | dakṣā nītipathāṃnugāssamabhavan kṣīrāpagākāmi-
+वने । दक्षा नीतिपथांनुगास्समभवन् क्षीरापगाकामि-
 
-nī (|) gīrvāṇālaya[bhūru]hā iva budhaśreṇīṣṭadānotsukāḥ | [24*] ā-
+नी (।) गीर्वाणालय[भूरु]हा इव बुधश्रेणीष्टदानोत्सुकाः । [२४*] आ-
 
-[nna]āvijitasugrīvāḥ (|) prājñāvanakṛtāgrahāḥ | [25*] vikhyātacaryye-
+[न्न]आविजितसुग्रीवाः (।) प्राज्ञावनकृताग्रहाः । [२५*] विख्यातचर्य्ये-
 
-ṣu nṛpeṣu teṣu śrī[raṃ]garājaśśiśirāṃśururvyāṃḥ | viśva-
+षु नृपेषु तेषु श्री[रं]गराजश्शिशिरांशुरुर्व्यांः । विश्व-
 
-traye viśrutakīrttirāsīt saureṣu śāleṣviva pāri-
+त्रये विश्रुतकीर्त्तिरासीत् सौरेषु शालेष्विव पारि-
 
-jātaḥ | [26*] yadvairīghanabhāṃkṛtiśravaṇato bhītyā mahatyā
+जातः । [२६*] यद्वैरीघनभांकृतिश्रवणतो भीत्या महत्या
 
-raṇī (|) pratyarthikṣitipaiḥ palāyanaparaiḥ muktā lu[ṭhaṃ]-
+रणी (।) प्रत्यर्थिक्षितिपैः पलायनपरैः मुक्ता लु[ठं]-
 
-ta[:*] kṣmāt | kāṃtārābharaṇībhavaṃti kalaśacchatradhva-
+त[:*] क्ष्मात् । कांताराभरणीभवंति कलशच्छत्रध्व-
 
-[jaṃ]kāṃcitā(|)nyunmārjatyadhibhūpadāni tadanuvrajjā-
+[जं]कांचिता(।)न्युन्मार्जत्यधिभूपदानि तदनुव्रज्जा-
 
-[bhi]yā kiṃ hayāḥ | [27*] śrīraṃgarājasya tapoviśeṣaiḥ [saṃ]-
+[भि]या किं हयाः । [२७*] श्रीरंगराजस्य तपोविशेषैः [सं]-
 
-toṣaṇaśśeṣagirīśvarasya | kāruṇyabhūmnā kama[nī]-
+तोषणश्शेषगिरीश्वरस्य । कारुण्यभूम्ना कम[नी]-
 
-yaśobhau putrāvabhūtāṃ puruhūtabhogau | [28*] pedaveṃka[ṭeṃ]-
+यशोभौ पुत्रावभूतां पुरुहूतभोगौ । [२८*] पेदवेंक[टें]-
 
-drapinaveṃkaṭādhirāḍitināmakau prakṛtipālano-
+द्रपिनवेंकटाधिराडितिनामकौ प्रकृतिपालनो-
 
-tsukau | kharadūṣaṇaprahṛtidattiṇābubhau dadataḥ pramo-
+त्सुकौ । खरदूषणप्रहृतिदत्तिणाबुभौ ददतः प्रमो-
 
-damiva rāmalakṣmaṇau | [29*] śrīśālī pedaveṃkaṭeṃ-
+दमिव रामलक्ष्मणौ । [२९*] श्रीशाली पेदवेंकटें-
 
-dranṛpatirjyeṣṭo vayobhistayoḥ (|) śauryaudāryagabhī-
+द्रनृपतिर्ज्येष्टो वयोभिस्तयोः (।) शौर्यौदार्यगभी-
 
-ryādhṛtikalā(:)pūrvveśca sarvairguṇaiḥ | yasyārātinṛ-
+र्याधृतिकला(:)पूर्व्वेश्च सर्वैर्गुणैः । यस्यारातिनृ-
 
-pālabhedanakalāyācāsu senārajaḥpūrairbhūrjaladhi-
+पालभेदनकलायाचासु सेनारजःपूरैर्भूर्जलधि-
 
-rbhavediti hariściteśca dhatte sthitiṃ | [30*] śrīṃgārarācyā[sya]-
+र्भवेदिति हरिश्चितेश्च धत्ते स्थितिं । [३०*] श्रींगारराच्या[स्य]-
 
-dadivyamūrtyā(:) vaṃgāramāṃbāramayā sametaḥ | vibhātya-
+ददिव्यमूर्त्या(:) वंगारमांबारमया समेतः । विभात्य-
 
-sau veṃkaṭabhūmipālaḥ śaśceva śakro ramayeva śauriḥ | [31*] śrī-
+सौ वेंकटभूमिपालः शश्चेव शक्रो रमयेव शौरिः । [३१*] श्री-
 
-raṃgarājeṃdrakumārakesmin vīrottame veṃkaṭadevarā-
+रंगराजेंद्रकुमारकेस्मिन् वीरोत्तमे वेंकटदेवरा-
 
-ye | paṭṭābhiṣikte penugoṃḍarājye tadābhiṣiktā[:*] sudhiyo-
+ये । पट्टाभिषिक्ते पेनुगोंडराज्ये तदाभिषिक्ता[:*] सुधियो-
 
-pi hemnā | [32*] yathā raghukulīdvaha[:*] svayamakuṃṭhatojāni[n|*]
+पि हेम्ना । [३२*] यथा रघुकुलीद्वह[:*] स्वयमकुंठतोजानि[न्।*]
 
-svagotraguruṇā sudhītilakatātayāryeṇa yaḥ | yathāvi-
+स्वगोत्रगुरुणा सुधीतिलकतातयार्येण यः । यथावि-
 
-dhi yaśasvinā viracitābhiṣeka[:*] kṣaṇa[|*]ddhibhidya yavanā-
+धि यशस्विना विरचिताभिषेक[:*] क्षण।द्धिभिद्य यवना-
 
-śurānvijayate praśāsanmahīṃ | [33*] vārāsigāṃbhīryaviśe-
+शुरान्विजयते प्रशासन्महीं । [३३*] वारासिगांभीर्यविशे-
 
-ṣadhuryaścaurāsidurgaikavibhāvaḻavaryaḥ | parāṣṭadigpā[ya]-
+षधुर्यश्चौरासिदुर्गैकविभावळवर्यः । पराष्टदिग्पा[य]-
 
-manaḥprakāmabhayaṃkaraḥ śārṅadharāṃtaraṃgaḥ | [34*] sāra[vo]-
+मनःप्रकामभयंकरः शार्ङधरांतरंगः । [३४*] सार[वो]-
 
-raramayā samullasan āravīṭipurahāranāyakaḥ [|]
+ररमया समुल्लसन् आरवीटिपुरहारनायकः [।]
 
-kuṃḍalīśvaramahābhuja[:*] śyan maṃḍalīkadharaṇīvarāha-
+कुंडलीश्वरमहाभुज[:*] श्यन् मंडलीकधरणीवराह-
 
-tāṃ | [35*] ātreyagotrajānāmagrasaro bhūbhujāsudāraya-
+तां । [३५*] आत्रेयगोत्रजानामग्रसरो भूभुजासुदारय-
 
-śāḥ | [36*] soyaṃ nītijitādibhūpatitatissutrāmaśākhī
+शाः । [३६*] सोयं नीतिजितादिभूपतिततिस्सुत्रामशाखी
 
-sudhī(|)sārthānāṃ bhujatejasā svavaśayan karnāṭa[siṃ]-
+सुधी(।)सार्थानां भुजतेजसा स्ववशयन् कर्नाट[सिं]-
 
-hāsanaṃ | ā setorapi cāhimādri vimatān saṃhṛ[tya]
+हासनं । आ सेतोरपि चाहिमाद्रि विमतान् संहृ[त्य]
 
-śāsanamudā (|) sarvovīṃ pracakāsti veṃkaṭapatiśrī-
+शासनमुदा (।) सर्वोवीं प्रचकास्ति वेंकटपतिश्री-
 
-devarāyāgraṇīḥ || [37*] ritubāṇakaḻaṃbaṃdhugaṇite śaka-
+देवरायाग्रणीः ॥ [३७*] रितुबाणकळंबंधुगणिते शक-
 
-vatsare | bhāvābhidānake varṣe māsi vaiśākhanāmani | [38*] pakṣe
+वत्सरे । भावाभिदानके वर्षे मासि वैशाखनामनि । [३८*] पक्षे
 
-vaḻace puṇyarce paurnamāsyāṃ mahātithau | śrīveṃkaṭeśa-
+वळचे पुण्यर्चे पौर्नमास्यां महातिथौ । श्रीवेंकटेश-
 
-pādābjasaṃnidhau śreyasānnidhau | [39*] nānāśākhābhi[dha]āgo-
+पादाब्जसंनिधौ श्रेयसान्निधौ । [३९*] नानाशाखाभि[ध]आगो-
 
-trasūtrebhyaḥ śāstravittayā | vikhyātebhyo dvijedrebhyo veda-
+त्रसूत्रेभ्यः शास्त्रवित्तया । विख्यातेभ्यो द्विजेद्रेभ्यो वेद-
 
-vidbhyo viśeṣataḥ || [40*] śrīmattirvaḍirājyasthaṃ muḻḻināḍu iti
+विद्भ्यो विशेषतः ॥ [४०*] श्रीमत्तिर्वडिराज्यस्थं मुळ्ळिनाडु इति
 
-śrutaṃ | śrīmadīravanaṅkūrumāghāṇi [ḍ*]ti śobhitaṃ | [41*] tāṃmraparnīma-
+श्रुतं । श्रीमदीरवनङ्कूरुमाघाणि [ड्*]ति शोभितं । [४१*] तांम्रपर्नीम-
 
-hānadyā (:) dakṣiṇasyāṃ disi sthitaṃ | kārukurcimahāgrāmāt
+हानद्या (:) दक्षिणस्यां दिसि स्थितं । कारुकुर्चिमहाग्रामात्
 
-prācyāṃ diśi ca saṃsthitaṃ | [42*] [bhra]timaṃgalasīmā[yā] dakṣiṇāśāmu-
+प्राच्यां दिशि च संस्थितं । [४२*] [भ्र]तिमंगलसीमा[या] दक्षिणाशामु-
 
-pāśritaṃ | śrīśeravaṃnmahādevigrāmātyātmacimata[:*] sthitaṃ | [43*] parva-
+पाश्रितं । श्रीशेरवंन्महादेविग्रामात्यात्मचिमत[:*] स्थितं । [४३*] पर्व-
 
-todaṅkahāmārgāduttarāśāmupāśritaṃ | kārukūrcyāḥ paṃcada-
+तोदङ्कहामार्गादुत्तराशामुपाश्रितं । कारुकूर्च्याः पंचद-
 
-śakulyāyāṃ kṣetrayugmagaṃ | [44*] [gra]āmaṃ ca sarvasasyāḍhyaṃ diṣaṣṭiga-
+शकुल्यायां क्षेत्रयुग्मगं । [४४*] [ग्र]आमं च सर्वसस्याढ्यं दिषष्टिग-
 
-ṇasayutaṃ | sudbukṛṣṇāpuramiti pratināmnā suśobhitaṃ [|| 45*]
+णसयुतं । सुद्बुकृष्णापुरमिति प्रतिनाम्ना सुशोभितं [॥ ४५*]
 
-kūniyūriti vikhyātaṃ gṛhārā mopaśobhitaṃ | sarvamā-
+कूनियूरिति विख्यातं गृहारा मोपशोभितं । सर्वमा-
 
-nyaṃ catussīmāsahitaṃ ca samaṃtataḥ | [46*] nidhinikṣepapā-
+न्यं चतुस्सीमासहितं च समंततः । [४६*] निधिनिक्षेपपा-
 
-ṣāṇasiddhasādhyajalānvitaṃ | akṣīṇyāgāmisaṃyuktaṃ ga-
+षाणसिद्धसाध्यजलान्वितं । अक्षीण्यागामिसंयुक्तं ग-
 
-ṇabhogyaṃ sabhūruhaṃ | [47*] putrapautrādibhirbhojyaṃ kramādācaṃdratā-
+णभोग्यं सभूरुहं । [४७*] पुत्रपौत्रादिभिर्भोज्यं क्रमादाचंद्रता-
 
-rakaṃ | [48*] āsītkāsyapasaṃtaterghanatapassaṃtṛṣṭaviśveśvarasvai-
+रकं । [४८*] आसीत्कास्यपसंततेर्घनतपस्संतृष्टविश्वेश्वरस्वै-
 
-rānugrahabhājanādguṇanidheḥ śrīnāgapṛthvīpateḥ | vidvansaṃ-
+रानुग्रहभाजनाद्गुणनिधेः श्रीनागपृथ्वीपतेः । विद्वन्सं-
 
-ḍalavāṃchitārthakalatirmūrdhanyādavanyāṃ mahāvīrāṇāṃ dhu-
+डलवांछितार्थकलतिर्मूर्धन्यादवन्यां महावीराणां धु-
 
-ri viśvanāthadharaṇīsaṃkraṃdano mānitaḥ | [49*] tasmādajāya-
+रि विश्वनाथधरणीसंक्रंदनो मानितः । [४९*] तस्मादजाय-
 
-ta dhaneśasamānadharmā dharmānuśāsitadharātalajīva-
+त धनेशसमानधर्मा धर्मानुशासितधरातलजीव-
 
-lokaḥ | ākhyānurūpavijitārinṛpālamauḻirvinyā-
+लोकः । आख्यानुरूपविजितारिनृपालमौळिर्विन्या-
 
-timān jagati kkūṣṇapanāyakeṃdraḥ | [50*] tasyājaniṣṭa
+तिमान् जगति क्कूष्णपनायकेंद्रः । [५०*] तस्याजनिष्ट
 
-tatakīrtimahassametaḥ (|) śrīvīrapeṃdradharaṇītala[śo]-
+ततकीर्तिमहस्समेतः (।) श्रीवीरपेंद्रधरणीतल[शो]-
 
-tabhānuḥ | ā[mo]dayan kuvalayasya tathā budhānāmālaṃ-
+तभानुः । आ[मो]दयन् कुवलयस्य तथा बुधानामालं-
 
-banaṃ śithilitārimanīvinodaḥ | [51*] tasyodabhūdviśvapanā-
+बनं शिथिलितारिमनीविनोदः । [५१*] तस्योदभूद्विश्वपना-
 
-yakeṃdvaḥ (|) pratīpabhūpālatamassudhāṃśuḥ | śrīsudbukṛṣṇapra-
+यकेंद्वः (।) प्रतीपभूपालतमस्सुधांशुः । श्रीसुद्बुकृष्णप्र-
 
-dhurasya jajñe pratāpavān merusamānadhairyaḥ | [52*] tasyāstāṃ
+धुरस्य जज्ञे प्रतापवान् मेरुसमानधैर्यः । [५२*] तस्यास्तां
 
-muhuvīraprabhūtirumalamabhūpālakau naṃdanī dvau (|) mīnākṣī-
+मुहुवीरप्रभूतिरुमलमभूपालकौ नंदनी द्वौ (।) मीनाक्षी-
 
-suṃdareśasthiratarakaruṇāpūradhārānidhānī | ākèlā-
+सुंदरेशस्थिरतरकरुणापूरधारानिधानी । आके᳙ला-
 
-sādrīsetuprathitanijapaśodbhāsamānau yadīyāpyājñā rā-
+साद्रीसेतुप्रथितनिजपशोद्भासमानौ यदीयाप्याज्ञा रा-
 
-jñāṃ kirīṭasphuritamaṇimayālaṃkṛtirmānanīyā | [53*] atha
+ज्ञां किरीटस्फुरितमणिमयालंकृतिर्माननीया । [५३*] अथ
 
-tirumalabhūpau ma̭cisukhyairanekaiḥ (|) sakutukamabhiṣikta-
+तिरुमलभूपौ म॑चिसुख्यैरनेकैः (।) सकुतुकमभिषिक्त-
 
-ssarvarājyādhipatye [|*] samadhikakṛpayāsau suṃdarèsasya
+स्सर्वराज्याधिपत्ये । समधिककृपयासौ सुंदरे᳙सस्य
 
-labdhvā dharaṇivalamaśeṣaṃ rājate bhūtalem̐draḥ | [54*] yètasya para-
+लब्ध्वा धरणिवलमशेषं राजते भूतलेꣳद्रः । [५४*] ये᳙तस्य पर-
 
-durvārabhujavikramaśālinaḥ | bhoge bhūlokasutrāṇṇastyāge
+दुर्वारभुजविक्रमशालिनः । भोगे भूलोकसुत्राण्णस्त्यागे
 
-bhūkalpaśākhinaḥ | [55*] karīṃdrārohamātreṇa girrīṃdrārūḍhavidvi-
+भूकल्पशाखिनः । [५५*] करींद्रारोहमात्रेण गिर्रींद्रारूढविद्वि-
 
-ṣaḥ | laṃghite nagare jetuṃ laṃghitārṇavavairiṇaḥ | [56*] kanyānna-
+षः । लंघिते नगरे जेतुं लंघितार्णववैरिणः । [५६*] कन्यान्न-
 
-svarṇabhūdānaiḥ kālakṣepaṃ mitānvitaḥ | jayaṃtacaṃdrakaṃdarpa-
+स्वर्णभूदानैः कालक्षेपं मितान्वितः । जयंतचंद्रकंदर्प-
 
-jayasauṃdaryaśālinaḥ | [57*] śrīmattirumaleṃdrasya vignaptim-
+जयसौंदर्यशालिनः । [५७*] श्रीमत्तिरुमलेंद्रस्य विग्नप्तिम्-
 
-nupālayan | śrīvīraveṃkaṭapatimhārāyamhīpati[: |] [58*]
+नुपालयन् । श्रीवीरवेंकटपतिम्हारायम्हीपति[: ।] [५८*]
 
-[sa]hiraṇyapayodhārāpūrvakaṃ dattavān mudā || vṛtti-
+[स]हिरण्यपयोधारापूर्वकं दत्तवान् मुदा ॥ वृत्ति-
 
-maṃtoca likhyaṃte viprā vedāṃtapāragāḥ | [59*] vèṃkaṭādrīṃ[dra]-
+मंतोच लिख्यंते विप्रा वेदांतपारगाः । [५९*] वें᳙कटाद्रीं[द्र]-
 
-tanayo bhāradvājo ca yājuṣaḥ | kṣetraṃ sa labdhavāne[kaṃ]
+तनयो भारद्वाजो च याजुषः । क्षेत्रं स लब्धवाने[कं]
 
-raghunāthābhiyo makhī | [60*] lakṣmītṛsihmayajvè-
+रघुनाथाभियो मखी । [६०*] लक्ष्मीतृसिह्मयज्वे᳙-
 
-dra(:)suta[:*] śrīvatsagotrajaḥ | lakṣmīnarahariyaṃjvā vṛ-
+द्र(:)सुत[:*] श्रीवत्सगोत्रजः । लक्ष्मीनरहरियंज्वा वृ-
 
-rttimardhādhikāmagāt | [61*] gotre haritase jātaḥ prāptasti-
+र्त्तिमर्धाधिकामगात् । [६१*] गोत्रे हरितसे जातः प्राप्तस्ति-
 
-marasātmajaḥ | vèṃkaṭādridvijopyekāṃ vṛttiṃ yājuṣikottamaḥ [|| 62*]
+मरसात्मजः । वें᳙कटाद्रिद्विजोप्येकां वृत्तिं याजुषिकोत्तमः [॥ ६२*]
 
-ātreyagotra[:*] saṃprāptodhyākhalāyanasūtravān | sadāṃsiva-
+आत्रेयगोत्र[:*] संप्राप्तोध्याखलायनसूत्रवान् । सदांसिव-
 
-sutaḥ kṣetraṃ tripādaṃ dhruvamīśvaraḥ | [63*] śrīraṃgarājaputraḥ kana-
+सुतः क्षेत्रं त्रिपादं ध्रुवमीश्वरः । [६३*] श्रीरंगराजपुत्रः कन-
 
-kasabhāpatiratīva medhāvī | kausikakulaprabhūto gṛhṇā[|*]-
+कसभापतिरतीव मेधावी । कौसिककुलप्रभूतो गृह्णा।-
 
-vṛttidvayaṃ yajurvedī | [64*] pratītakausikānvavāyasiṃdhubaṃdhucaṃ-
+वृत्तिद्वयं यजुर्वेदी । [६४*] प्रतीतकौसिकान्ववायसिंधुबंधुचं-
 
-dramāciraṃ dharātale ricā dhuraṃdharaḥ sa baṃdhumān | anaṃ-
+द्रमाचिरं धरातले रिचा धुरंधरः स बंधुमान् । अनं-
 
-tabhaṭataṃ[dano]pi cādyabhaṭṭabhūsurastripādyuktavṛtti-
+तभटतं[दनो]पि चाद्यभट्टभूसुरस्त्रिपाद्युक्तवृत्ति-
 
-paṃcakaṃ sametya śobhate | [65*] kāsyapānvayajaḥ śrīmānāpastaṃ-
+पंचकं समेत्य शोभते । [६५*] कास्यपान्वयजः श्रीमानापस्तं-
 
-bī ca labdhavān | tirumallāryasuto mallubhaṭṭo vṛttiṃ sa e-
+बी च लब्धवान् । तिरुमल्लार्यसुतो मल्लुभट्टो वृत्तिं स ए-
 
-kāikāṃ | [66*] mārubhaṭṭasuto bhāradvājī yājuṣikottamaḥ | veṃka-
+काइकां । [६६*] मारुभट्टसुतो भारद्वाजी याजुषिकोत्तमः । वेंक-
 
-ṭādrīśvaraḥ śrīmānvṛttimekāṃ samaśrute | [67*] aruṇadrisuto bhā-
+टाद्रीश्वरः श्रीमान्वृत्तिमेकां समश्रुते । [६७*] अरुणद्रिसुतो भा-
 
-radvājī ṛgvedavānayaṃ | yallappabhūsuraḥ kṣetraṃ prāptavānardha-
+रद्वाजी ऋग्वेदवानयं । यल्लप्पभूसुरः क्षेत्रं प्राप्तवानर्ध-
 
-matra tu | [68*] kāsyapānvayajo labdhvā yajurvedī virājate | bhrāṃtīśva-
+मत्र तु । [६८*] कास्यपान्वयजो लब्ध्वा यजुर्वेदी विराजते । भ्रांतीश्व-
 
-rī maṅgānkṛttimardhāmappalayyātmabhūḥ | [66*] āśvalāyanasūtrī-
+री मङ्गान्कृत्तिमर्धामप्पलय्यात्मभूः । [६६*] आश्वलायनसूत्री-
 
-yaṃ bhāradvājānvayī sutaḥ | śrīveṃkaṭapaterekāṃ vṛttiṃ nāgara-
+यं भारद्वाजान्वयी सुतः । श्रीवेंकटपतेरेकां वृत्तिं नागर-
 
-sośrute | [70*] bhāradvājakulodbhūtopyardhaṃ yājuṣikottamaḥ | kṣe-
+सोश्रुते । [७०*] भारद्वाजकुलोद्भूतोप्यर्धं याजुषिकोत्तमः । क्षे-
 
-traṃ raghupateḥ sūnuraḻagādririhāśrute | [71*] śrīvatsagotragoviṃ-
+त्रं रघुपतेः सूनुरळगाद्रिरिहाश्रुते । [७१*] श्रीवत्सगोत्रगोविं-
 
-dasuto ghaṭalayābhidhaḥ | ṛgvedavānayaṃ prāpya tripādāṃ vṛtti-
+दसुतो घटलयाभिधः । ऋग्वेदवानयं प्राप्य त्रिपादां वृत्ति-
 
-medhate | [72*] ātreyagotrajo[ggṛhya]ātmavedābdhipāragaḥ | śrī-
+मेधते । [७२*] आत्रेयगोत्रजो[ग्गृह्य]आत्मवेदाब्धिपारगः । श्री-
 
-nivāsātmajo vṛttidvayaṃ(r) naraharirmahān | [73*] ātreyagotraja(:)-
+निवासात्मजो वृत्तिद्वयं(र्) नरहरिर्महान् । [७३*] आत्रेयगोत्रज(:)-
 
-ssomanātho yājuṣikottamaḥ | narasaṃbhaṭṭaputroyaṃ kṣetre-
+स्सोमनाथो याजुषिकोत्तमः । नरसंभट्टपुत्रोयं क्षेत्रे-
 
-ṇārdhena rājate | [74*] anaṃtabhaṭṭaputrosau śrīnivāso-
+णार्धेन राजते । [७४*] अनंतभट्टपुत्रोसौ श्रीनिवासो-
 
-tidhārmikaḥ | kausikānvayajodheka(r)kṣetraṃ yājuṣiko-
+तिधार्मिकः । कौसिकान्वयजोधेक(र्)क्षेत्रं याजुषिको-
 
-gṛhīta | [75*] kāsyapānvayabhūṣāyamāpastaṃbī mahāyaśāḥ |
+गृहीत । [७५*] कास्यपान्वयभूषायमापस्तंबी महायशाः ।
 
-veṃkaṭayyasutaḥ kṣetraṃ sidhayyopyekam(r)śrute | [76*] basavāvadhā-
+वेंकटय्यसुतः क्षेत्रं सिधय्योप्येकम्(र्)श्रुते । [७६*] बसवावधा-
 
-ninaḥ putro nāgādīkṣitaśekharaḥ | bhāradvājī ca ṛkchākhī kṣe-
+निनः पुत्रो नागादीक्षितशेखरः । भारद्वाजी च ऋक्छाखी क्षे-
 
-tramardhaṃ prapedivān | [77*] jāto haritase vaṃśe yajurvedī sameivā-
+त्रमर्धं प्रपेदिवान् । [७७*] जातो हरितसे वंशे यजुर्वेदी समेइवा-
 
-n | kāḻahastisutaḥ kṣetraṃ tripādaṃ dhruvamaṃgayaḥ | [78*] vatsagotra-
+न् । काळहस्तिसुतः क्षेत्रं त्रिपादं ध्रुवमंगयः । [७८*] वत्सगोत्र-
 
-bhavaḥ satyāṣāḍhasūtropi caikakaṃ | śrīnallaperumāḻsūnu-
+भवः सत्याषाढसूत्रोपि चैककं । श्रीनल्लपेरुमाळ्सूनु-
 
-raṅgaraḥ kṣetramaśrute | [76*] saṃjātaḥ kāsyape śrīmān yajuḥśā-
+रङ्गरः क्षेत्रमश्रुते । [७६*] संजातः कास्यपे श्रीमान् यजुःशा-
 
-khī sameivān | narasiṃhyātmajaḥ kṣetraṃ pādatrayamaho-
+खी समेइवान् । नरसिंह्यात्मजः क्षेत्रं पादत्रयमहो-
 
-balaḥ | [80*] kāśya[pā*]nvayajo vṛṃdāvananāthasutottamaḥ | ṛskā-
+बलः । [८०*] काश्य[पा*]न्वयजो वृंदावननाथसुतोत्तमः । ऋस्का-
 
-khī naṅnāruṃbhaṭṭaḥ kṣetramardhaṃ sa labdhavān | [81*] siṃgaperu-
+खी नङ्नारुंभट्टः क्षेत्रमर्धं स लब्धवान् । [८१*] सिंगपेरु-
 
-māḻnanandanoyaṃ (|) veṃgaḍattappabhūsuraḥ | kṣetradvayaṃ ca ṛgve-
+माळ्ननन्दनोयं (।) वेंगडत्तप्पभूसुरः । क्षेत्रद्वयं च ऋग्वे-
 
-do śrayatyātreyagotrajaḥ | [82*] yajurvedavidāṃ śreṣṭī bhāradvāja-
+दो श्रयत्यात्रेयगोत्रजः । [८२*] यजुर्वेदविदां श्रेष्टी भारद्वाज-
 
-kulodbhavaḥ | peddibhaṭṭasuto nīlakaṃṭho bṛtyārdhayāṃcati | [83*] śrī-
+कुलोद्भवः । पेद्दिभट्टसुतो नीलकंठो बृत्यार्धयांचति । [८३*] श्री-
 
-vatsagotrabhūḥ sīmābhaṭṭajo yājuṣottamaḥ | śrīmān lakṣmaṇa-
+वत्सगोत्रभूः सीमाभट्टजो याजुषोत्तमः । श्रीमान् लक्ष्मण-
 
-śāstrīndraḥ kṣetramardhaṃ samaśnute | [84*] āpastaṃbī ca gauviṃdadīkṣi-
+शास्त्रीन्द्रः क्षेत्रमर्धं समश्नुते । [८४*] आपस्तंबी च गौविंददीक्षि-
 
-tiḥ kausikānvayaḥ | kriṣṇaṃbhaṭṭopi kedāramardhaṃ labdhvā samedhate | [85*]
+तिः कौसिकान्वयः । क्रिष्णंभट्टोपि केदारमर्धं लब्ध्वा समेधते । [८५*]
 
-perubhaṭṭasuta[sti]māvadhānī yājuṣottamaḥ | bhāradvājaku-
+पेरुभट्टसुत[स्ति]मावधानी याजुषोत्तमः । भारद्वाजकु-
 
-lodbhūto vṛttimardhāṃ sameddhavān | [86*] kausikānvayavān liṃgā-
+लोद्भूतो वृत्तिमर्धां समेद्धवान् । [८६*] कौसिकान्वयवान् लिंगा-
 
-vadhānī mallubhaṭjaḥ | āpastaṃbī ca kedāramardhaṃ prāpya vi-
+वधानी मल्लुभट्जः । आपस्तंबी च केदारमर्धं प्राप्य वि-
 
-śobhate | [87*] putro naraharerāpastaṃbi śeṣādribhūsuraḥ | śālā-
+शोभते । [८७*] पुत्रो नरहरेरापस्तंबि शेषाद्रिभूसुरः । शाला-
 
-vatasagotrīyaṃ kṣetradvayamahimāśnute | [88*] bhāradvājānvaye jāto yallu-
+वतसगोत्रीयं क्षेत्रद्वयमहिमाश्नुते । [८८*] भारद्वाजान्वये जातो यल्लु-
 
-bhaṭṭasya naṃdanaḥ | nārasiṃho yajurvedī vṛtimekāmahimāśnute | [89*] śrī-
+भट्टस्य नंदनः । नारसिंहो यजुर्वेदी वृतिमेकामहिमाश्नुते । [८९*] श्री-
 
-(mān)tirumalabhaṭṭopi jāto haritase kule | nāgābhaṭṭasuta[:*]
+(मान्)तिरुमलभट्टोपि जातो हरितसे कुले । नागाभट्टसुत[:*]
 
-kṣetramekaṃ labdhvā vijṛṃbhate | [90*] kauṃḍinyavaṃśasaṃbhūtaḥ kṛṣṇa-
+क्षेत्रमेकं लब्ध्वा विजृंभते । [९०*] कौंडिन्यवंशसंभूतः कृष्ण-
 
-bhāgavatottamaḥ | kedāreṇa tripādena kubera i-
+भागवतोत्तमः । केदारेण त्रिपादेन कुबेर इ-
 
-va rājate | [91*] liṃgāvadhāninaḥ putro bhāradvājī ca yā-
+व राजते । [९१*] लिंगावधानिनः पुत्रो भारद्वाजी च या-
 
-juṣaḥ | rāmaliṃgāvadhānīṃdraḥ kṣetramekamihāśnute | [92*]
+जुषः । रामलिंगावधानींद्रः क्षेत्रमेकमिहाश्नुते । [९२*]
 
-ātreyagotrajo gaṃgādharayajvānmajīśnute | yajurvedī śrī-
+आत्रेयगोत्रजो गंगाधरयज्वान्मजीश्नुते । यजुर्वेदी श्री-
 
-nivāsaśāsti kedāramarddakaṃ | [93*] śeṣādrinaṃdanastimāvadhā-
+निवासशास्ति केदारमर्द्दकं । [९३*] शेषाद्रिनंदनस्तिमावधा-
 
-nī yājuṣottamaḥ | bhāradvājakule jātastripādāṃ vṛttimaśnu-
+नी याजुषोत्तमः । भारद्वाजकुले जातस्त्रिपादां वृत्तिमश्नु-
 
-te | [94*] yalluyajvasuto lakṣmīnarasiṃhabudhograhīt | āpasta-
+ते । [९४*] यल्लुयज्वसुतो लक्ष्मीनरसिंहबुधोग्रहीत् । आपस्त-
 
-[mbī] mahānekaṃ kṣetramātreyagotravān | [95*] ātreyagotrajopyāḻvārsuta[:*] śrī-
+[म्बी] महानेकं क्षेत्रमात्रेयगोत्रवान् । [९५*] आत्रेयगोत्रजोप्याळ्वार्सुत[:*] श्री-
 
-veṃkaṭeśvaraḥ | kṣetramekaṃ tripādaṃ ca labdhavāngavibhūṣaṇaḥ | [96*] ātre-
+वेंकटेश्वरः । क्षेत्रमेकं त्रिपादं च लब्धवान्गविभूषणः । [९६*] आत्रे-
 
-yagotro ṛgvedī dhīmānīśvaranaṃdanaḥ | kṣetraṃ kaḻpparāmpādatrayaṃ
+यगोत्रो ऋग्वेदी धीमानीश्वरनंदनः । क्षेत्रं कळ्प्पराम्पादत्रयं
 
-[prā]pya samedhate | [97*] viśvāmitrakule jāto ṛkśākhī cāyyapo ma-
+[प्रा]प्य समेधते । [९७*] विश्वामित्रकुले जातो ऋक्शाखी चाय्यपो म-
 
-hān | anaṃtakṛṣṇatanayo vṛttimarddhāmihāśnute | [98*] perīyyatiruva-
+हान् । अनंतकृष्णतनयो वृत्तिमर्द्धामिहाश्नुते । [९८*] पेरीय्यतिरुव-
 
-ḍi[ḥ*] śrīmān cokanāthamakhīṃdrajaḥ | dhanaṃjayānvaī kṣetradvayam-
+डि[ः*] श्रीमान् चोकनाथमखींद्रजः । धनंजयान्वई क्षेत्रद्वयम्-
 
-rvedavānagāt | [99*] ātreyavaṃśyo ṛkśākhī nārāyaṇavarātmajaḥ |
+र्वेदवानगात् । [९९*] आत्रेयवंश्यो ऋक्शाखी नारायणवरात्मजः ।
 
-śrīrāmabhaṭṭaḥ kedāramekamāsādya vardhate | [100*] āpastaṃbī bharadvāja-
+श्रीरामभट्टः केदारमेकमासाद्य वर्धते । [१००*] आपस्तंबी भरद्वाज-
 
-vaṃśyaḥ śiṃgirinaṃdanaḥ | nārāyaṇīpyarddhavṛttiṃ sametya dhana-
+वंश्यः शिंगिरिनंदनः । नारायणीप्यर्द्धवृत्तिं समेत्य धन-
 
-dāyate | [101*] giriyappakumārīyaṃ śrīveṃkaṭapatirmahān | śrīva-
+दायते । [१०१*] गिरियप्पकुमारीयं श्रीवेंकटपतिर्महान् । श्रीव-
 
-tsagotro ṛkśākhī vṛttimekāṃ prapedivān | [102*] labdhāruṇagireḥ
+त्सगोत्रो ऋक्शाखी वृत्तिमेकां प्रपेदिवान् । [१०२*] लब्धारुणगिरेः
 
-putraḥ sūryanārāyaṇīciti | kauḍinyavaṃ[śa]jaḥ kṣetramekaṃ yā-
+पुत्रः सूर्यनारायणीचिति । कौडिन्यवं[श]जः क्षेत्रमेकं या-
 
-[ju]ṣikottamaḥ | [103*] tiruveṃgaḍanāthasya putro vaḍamalosute | va-
+[जु]षिकोत्तमः । [१०३*] तिरुवेंगडनाथस्य पुत्रो वडमलोसुते । व-
 
-tsagotrabhava[ḥ*] kṣetramekaṃ yājuṣikottamaḥ | tasyānujī kṣetra-
+त्सगोत्रभव[ः*] क्षेत्रमेकं याजुषिकोत्तमः । तस्यानुजी क्षेत्र-
 
-mekaṃ śrīniveṃkaṭanāmakau | [104*] kauṃḍinyagotrajonaṃtanārā-
+मेकं श्रीनिवेंकटनामकौ । [१०४*] कौंडिन्यगोत्रजोनंतनारा-
 
-yaṇasutośrute | rāmābhaṭṭavaraḥ kṣetramekaṃ yājuṣikottamaḥ |
+यणसुतोश्रुते । रामाभट्टवरः क्षेत्रमेकं याजुषिकोत्तमः ।
 
-tasyānujo rāghavaśca kṣetramekaṃ sa labdhavān | [105*] yajñayo raṃ-
+तस्यानुजो राघवश्च क्षेत्रमेकं स लब्धवान् । [१०५*] यज्ञयो रं-
 
-gayyasaiva veṃkaṭādriśca veṃkapaḥ | catvāraḥ kṣetramekaṃ tu vardhate
+गय्यसैव वेंकटाद्रिश्च वेंकपः । चत्वारः क्षेत्रमेकं तु वर्धते
 
-[pra]tigṭaṃhya te | [106*] kauṃḍinyavaṃśajaḥ satyāṣāḍhasūtrakṣameivān |
+[प्र]तिग्टंह्य ते । [१०६*] कौंडिन्यवंशजः सत्याषाढसूत्रक्षमेइवान् ।
 
-veṃkaṭādrivaraḥ kṣetratrayaṃ gaṇapatessutaḥ | [107*] raghunā-
+वेंकटाद्रिवरः क्षेत्रत्रयं गणपतेस्सुतः । [१०७*] रघुना-
 
-thamakhī [vyā]sarāyabhaṭṭasutośrute | vṛttimekāṃ sāma-
+थमखी [व्या]सरायभट्टसुतोश्रुते । वृत्तिमेकां साम-
 
-vedī bhāradvājakulodbhavaḥ | [108*] nārāyaṇīnaṃtabhaṭṭasutaḥ saṃ-
+वेदी भारद्वाजकुलोद्भवः । [१०८*] नारायणीनंतभट्टसुतः सं-
 
-kṛtigotrajaḥ | labdhavānardhakedāraṃ śrībodhāyanasūtravān | [109*]
+कृतिगोत्रजः । लब्धवानर्धकेदारं श्रीबोधायनसूत्रवान् । [१०९*]
 
-dharmarājo vatsagotrī pādakṣetramihāśnute | [110*] nārāyaṇo
+धर्मराजो वत्सगोत्री पादक्षेत्रमिहाश्नुते । [११०*] नारायणो
 
-rāghavasya suto bhārgavagotrajaḥ | prāptavā[na]rdhakedāraṃ dhī-
+राघवस्य सुतो भार्गवगोत्रजः । प्राप्तवा[न]र्धकेदारं धी-
 
-mān jaiminisūtravān | [111*] āpastaṃbī bharadvājavaṃśye bhāska-
+मान् जैमिनिसूत्रवान् । [१११*] आपस्तंबी भरद्वाजवंश्ये भास्क-
 
-rabhaṭṭajaḥ | sūryanārāyaṇakhīyaṃ vṛttimekāṃ samaśrute | [112*]
+रभट्टजः । सूर्यनारायणखीयं वृत्तिमेकां समश्रुते । [११२*]
 
-[śiṃ]girernaṃdanaśśrīkāvadhānī yājuṣottamaḥ | lohitā-
+[शिं]गिरेर्नंदनश्श्रीकावधानी याजुषोत्तमः । लोहिता-
 
-nvayabhūrarddhāṃ vṛttimāsādya vardhate | [113*] cidaṃbarāvadhānī ca
+न्वयभूरर्द्धां वृत्तिमासाद्य वर्धते । [११३*] चिदंबरावधानी च
 
-śrīmān varadubhaṭṭajaḥ | kausikānvayavānāpastaṃ[bi] vṛttyā-
+श्रीमान् वरदुभट्टजः । कौसिकान्वयवानापस्तं[बि] वृत्त्या-
 
-rddhayāṃcati | [114*] ātreyavaṃśajo rāmāvadhānī yājuṣīttamaḥ [|*]
+र्द्धयांचति । [११४*] आत्रेयवंशजो रामावधानी याजुषीत्तमः ।
 
-jagannāthakumāroyamarddhaṃ kṣetramihāsnuvān | [115*] kauśikā-
+जगन्नाथकुमारोयमर्द्धं क्षेत्रमिहास्नुवान् । [११५*] कौशिका-
 
-nvayajo rāmacaṃdrabhaṭṭasutośnute | śrīnivāsadvijodhye[kaṃ]
+न्वयजो रामचंद्रभट्टसुतोश्नुते । श्रीनिवासद्विजोध्ये[कं]
 
-kṣetraṃ yājuṣikottamaḥ | [116*] śrīmānagastyavibudhodhyarddhavṛ-
+क्षेत्रं याजुषिकोत्तमः । [११६*] श्रीमानगस्त्यविबुधोध्यर्द्धवृ-
 
-ttimihāśnute | arddhavṛttiṃ koṃḍavīṭirārmālaṃgabudhoya-
+त्तिमिहाश्नुते । अर्द्धवृत्तिं कोंडवीटिरार्मालंगबुधोय-
 
-hīt | [117*] ātreyagotrajaḥ sarvanātho dīkṣitaśekharaḥ | a[rdha]-
+हीत् । [११७*] आत्रेयगोत्रजः सर्वनाथो दीक्षितशेखरः । अ[र्ध]-
 
-vṛttiṃ samāsādya caṭaṅgākhyī dhanadāyate | [118*] yete sarve dvijaśre-
+वृत्तिं समासाद्य चटङ्गाख्यी धनदायते । [११८*] येते सर्वे द्विजश्रे-
 
-ṣṭhāḥ pūrvoktaṃ grāmamuttamaṃ | śrīkurnāṭakakulyāyāstīra[stha]-
+ष्ठाः पूर्वोक्तं ग्राममुत्तमं । श्रीकुर्नाटककुल्यायास्तीर[स्थ]-
 
-taruśobhitaṃ | [119*] bhaṭṭavṛttiṃ vinā sarvadevadāyasamanvitaṃ | ka-
+तरुशोभितं । [११९*] भट्टवृत्तिं विना सर्वदेवदायसमन्वितं । क-
 
-paṭājoleसहितṃ tirutulavalayānvitaṃ | [120*] maṭappayutaṃ koḻaika-
+पटाजोलेसहितं तिरुतुलवलयान्वितं । [१२०*] मटप्पयुतं कोळैक-
 
-ḻippaḻasamanvitaṃ | kārukurcāmardhayuktapaṃcamāvasusamanvi[taṃ |] [121*]
+ळिप्पळसमन्वितं । कारुकुर्चामर्धयुक्तपंचमावसुसमन्वि[तं ।] [१२१*]
 
-tattaddiccu stitaśrīmaddāmanāṃkitasīmakaṃ | sthitaṃ dakṣiṇavāhi-
+तत्तद्दिच्चु स्तितश्रीमद्दामनांकितसीमकं । स्थितं दक्षिणवाहि-
 
-nyāḥ kulyāyāḥ paścime taṭe || [122*] kārukurcyaḥ pūrvanicavāṭikāyā-
+न्याः कुल्यायाः पश्चिमे तटे ॥ [१२२*] कारुकुर्च्यः पूर्वनिचवाटिकाया-
 
-stu pūrvataḥ | sarvamānyatayā labdhvā jayaṃtyācaṃdratārakaṃ || [123*]
+स्तु पूर्वतः । सर्वमान्यतया लब्ध्वा जयंत्याचंद्रतारकं ॥ [१२३*]
 
-grāmadevataku koni viḍicina kṣetraṃ ardhe ||
+ग्रामदेवतकु कोनि विडिचिन क्षेत्रं अर्धे ॥
 
-śrīveṃkaṭapatirāyakṣitipativaryyasya
+श्रीवेंकटपतिरायक्षितिपतिवर्य्यस्य
 
-kīrttidhuryyasya | śāsanamidaṃ sudhījanaku-
+कीर्त्तिधुर्य्यस्य । शासनमिदं सुधीजनकु-
 
-valayacaṃdrasya [bhū]maheṃdrasya | [124*] vīraveṃkaṭarāyoktā prā-
+वलयचंद्रस्य [भू]महेंद्रस्य । [१२४*] वीरवेंकटरायोक्ता प्रा-
 
-ha pautrassabhāyateḥ | kāmakoṭisuto rāmakaviśśā-
+ह पौत्रस्सभायतेः । कामकोटिसुतो रामकविश्शा-
 
-sanavāṅmayaṃ | [125*] śrīvīraṇācāryyavareṇyapautro varā-
+सनवाङ्मयं । [१२५*] श्रीवीरणाचार्य्यवरेण्यपौत्रो वरा-
 
-cutāryoṃ gaṇapāryyaputraḥ | sūtrā[r*]likhadveṃkaṭa-
+चुतार्यों गणपार्य्यपुत्रः । सूत्रा[र्*]लिखद्वेंकट-
 
-rāyamauleḥ padyāni hṛdyānyatha śāsanasya | [126*] dāna-
+रायमौलेः पद्यानि हृद्यान्यथ शासनस्य । [१२६*] दान-
 
-pālanayormadhye dānācchreyonupālanaṃ | dānā(t)tsvarga-
+पालनयोर्मध्ये दानाच्छ्रेयोनुपालनं । दाना(त्)त्स्वर्ग-
 
-mavāpnoti pālanādacyutaṃ padaṃ [|| 127*] svadattā[d*]dviguṇaṃ puṇyaṃ
+मवाप्नोति पालनादच्युतं पदं [॥ १२७*] स्वदत्ता[द्*]द्विगुणं पुण्यं
 
-paradattānupālanaṃ [|*] paradattāpahāreṇa svadattaṃ niṣphalaṃ
+परदत्तानुपालनं । परदत्तापहारेण स्वदत्तं निष्फलं
 
-bhavet | [128*] svadattāṃ paradattāṃ vā yo hareta vasuṃdharāṃ | ṣaṣṭivarṣa-
+भवेत् । [१२८*] स्वदत्तां परदत्तां वा यो हरेत वसुंधरां । षष्टिवर्ष-
 
-[sa]hasrāṇi viṣṭhā[yāṃ*] jāyate krimiḥ | [129*] yekaiva bhaginī loke sarvveṣāṃmeva
+[स]हस्राणि विष्ठा[यां*] जायते क्रिमिः । [१२९*] येकैव भगिनी लोके सर्व्वेषांमेव
 
-bhubujāṃ | na bhojyā na karagrāhyā[|*] vipradattā vasuṃdharā | [130*] sāmā[nyo]-
+भुबुजां । न भोज्या न करग्राह्या। विप्रदत्ता वसुंधरा । [१३०*] सामा[न्यो]-
 
-yaṃ dharmasetuṃ nṛpāṇāṃ kāle kāle pālanīyo bhavadbhiḥ | sarvvānetān bhāvinaḥ pārthiveṃdrān (|) bhūyo bhūyo yācate rāmacaṃ-
+यं धर्मसेतुं नृपाणां काले काले पालनीयो भवद्भिः । सर्व्वानेतान् भाविनः पार्थिवेंद्रान् (।) भूयो भूयो याचते रामचं-
 
-draḥ || [131*]
+द्रः ॥ [१३१*]
 
-श्रीवेंकटेश [॥*] | Donee's name. | Relation. | Śâkhâ. | Gôtra. | Sûtra. | Number of shares. | |---|---|---|---|---|---| | Raghunâtha | Son of Veṅkaṭâdri | Yajus | Bhâradvâja. | … | 1 | | Lakshmînarahari | " Lakshmînṛisiṁha | … | Śrîvatsa | … | 1½ | | Veṅkaṭâdri | " Timmarasa | Yajus | Haritasa | … | 1 | | Îśvara | " Sadâśiva | … | Âtrêya | Âśvalâyana | ¾ | | Kanakasabhâpati | " Śrîraṅgarâja | Yajus | Kauśika | … | 2 | | Ayyabhaṭṭa | " Anantabhaṭṭa | Ṛich | Do. | … | 5½ | (Line 266.) Śrî-Veṅkaṭêśa.
+श्रीवेंकटेश [॥*] । दोनेएऽस् नमे. । रेलतिओन्. । शाखा. । गोत्र. । सूत्र. । नुम्बेर् ओफ़् स्हरेस्. । ।---।---।---।---।---।---। । रघुनाथ । सोन् ओफ़् वेङ्कटाद्रि । यजुस् । भारद्वाज. । … । १ । । लक्स्ह्मीनरहरि । " लक्स्ह्मीनृसिंह । … । श्रीवत्स । … । १½ । । वेङ्कटाद्रि । " तिम्मरस । यजुस् । हरितस । … । १ । । ईश्वर । " सदाशिव । … । आत्रेय । आश्वलायन । ¾ । । कनकसभापति । " श्रीरङ्गराज । यजुस् । कौशिक । … । २ । । अय्यभट्ट । " अनन्तभट्ट । ऋछ् । दो. । … । ५½ । (Line 266.) श्री-वेङ्कटेश.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

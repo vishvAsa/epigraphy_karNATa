@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 ष्यद पुण्णमी-सोमवार-उत्तरायण-व्यतीपातद् अन्दु मूवत्तिर्च्चासिरकॆ .. नदलु धारा-पूर्व्-
 
-वकं माडि बिट्ट धर्म्मवन् (उसुअल् फ़िनल् फ्रसॆस्).
+वकं माडि बिट्ट धर्म्मवन् (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

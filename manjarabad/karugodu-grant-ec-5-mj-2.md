@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 यरु कारुगोडलु अड्डद-मण्णं बिट्ट माहेश्वर-बिट्टय्यङ्गॆ देव-दानवं
 
-बिट्ट (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+बिट्ट (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

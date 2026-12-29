@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-प्रमादीच-संवत्स[र]-चैत्र-ब ५ लु श्रीमतु कोनम-नायनि क्ड़्ष्णप्प-
+प्रमादीच-संवत्स[र]-चैत्र-ब ५ लु श्रीमतु कोनम-नायनि कृष्णप्प-
 
 नायनिन्गारु आयप्प-कॊमारुडु चिन्तयकु कॊडग-मान्यं विवरं (रॆस्त्
 
-चॊन्तैन्स् दॆतैल्स् ऒफ़् गिफ़्त्)
+contains details of gift)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

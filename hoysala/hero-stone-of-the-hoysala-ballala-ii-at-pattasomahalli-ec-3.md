@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री-वीर-बल्लाळ-देवरु प्ड़्थ्वी-राज्यं गॆय्तम् इरॆ | रौद्र-संवत्सर . . . . . . . . . . . . . . . . . .
+स्वस्ति श्री-वीर-बल्लाळ-देवरु पृथ्वी-राज्यं गॆय्तम् इरॆ | रौद्र-संवत्सर . . . . . . . . . . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

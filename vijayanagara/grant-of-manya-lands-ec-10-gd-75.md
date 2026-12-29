@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति šरी चोळ-महाराजन आळ् दादियन् दादिग महेन्द्ररॊळ् . . नडि दळ
+स्वस्ति श्री चोळ-महाराजन आळ् दादियन् दादिग महेन्द्ररॊळ् . . नडि दळ
 
-मण्णु (रॆस्त् इल्लॆगिब्लॆ)
+मण्णु (rest illegible)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+(South side) स्वस्ति श्रीमतु महा-सामन्त वॊक्कलुगॆऱॆय आदॆय-नायकनुम् बीर-गावुण्डनुम् सान्त-
+
+गावुण्डनुम् चट्टॆय्य-नायकगॆ परोक्ष-विनयवागि चट्टेश्वर-देवर्ग्गॆ हुल्लॆयकॆऱॆयल्लि गद्दॆ कॊ
+
+१० बॆद्दलॆ कम्ब ५०० वम् देवर्ग्गॆ धारा-पूर्व्वकं माडि कॊट्टरु । करडिय-कॆऱॆय मूडण तॆवरलि
+
+देवरिगॆ कॊट्ट बॆद्दलॆ मत्तर् ऒन्दु ।
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 (South side) Svasti śrīmatu mahā-sāmanta Vokkalugeṟeya Ādeya-Nāyakanum Bīra-Gāvuṇḍanum Sānta-
 
 Gāvuṇḍanum Caṭṭeyya-Nāyakage parōkṣa-vinayavāgi Caṭṭēśvara-dēvargge Hulleyakeṟeyalli gadde ko

@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 कॊट्ट धर्म्म-शासन यि-धर्म्मक्कॆ मुन्दॆ आळुवन्तावरुगळ्गॆ देवप-नायक बिन्नह यी-
 
-धर्मक्कॆ चन्द्र सूरिय उळ्ळतनक नडसुवरु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+धर्मक्कॆ चन्द्र सूरिय उळ्ळतनक नडसुवरु (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

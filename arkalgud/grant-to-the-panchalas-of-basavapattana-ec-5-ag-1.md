@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 बसवापट्टणद स्थळद पञ्चाळरिगॆ कॊट शासनद क्रमव् ऎन्त् ऎन्दरॆ
 
-बसवापट्टणद स्थळद सुङ्कव् इप्पडि बन्दु कॊट शासन (इम्प्रॆचतॊर्य् फ्रसॆस्).
+बसवापट्टणद स्थळद सुङ्कव् इप्पडि बन्दु कॊट शासन (imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

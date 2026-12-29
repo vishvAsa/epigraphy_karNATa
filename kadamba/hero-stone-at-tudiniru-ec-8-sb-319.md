@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 कॆड्सि हलबरं कॊन्दु सुर-लोक-प्राप्तन् आदनु || यातन तम्म हॆग्गडॆ-बैचय्य माडिसिद कलु ||
 
-(उसुअल् फ़िनल् वॆर्सॆ).
+(usual final verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

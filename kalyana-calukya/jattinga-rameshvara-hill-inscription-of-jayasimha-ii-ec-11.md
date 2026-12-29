@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 वर . . . . बॆसदि . ळ्ळ् . . . . . . . . . . . . . . . . . . . . द पु . . र . . . . . . . ब्रित्य चि . . . म-दण्डनायक
 
-गङ्गय अ . . वर्म्म (रॆस्त् ऎफ़्फ़चॆद्).
+गङ्गय अ . . वर्म्म (rest effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

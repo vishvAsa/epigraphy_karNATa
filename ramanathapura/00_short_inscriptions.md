@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-लिन्गम-र्âमय्न मग वॆन्कटप.
+लिन्गम-रामय्न मग वॆन्कटप.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

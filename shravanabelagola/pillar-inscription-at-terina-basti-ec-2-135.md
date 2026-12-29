@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(नोर्थ् फ़चे.)
+(North face.)
 
 स्वस्ति
 

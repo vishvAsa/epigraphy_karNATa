@@ -32,7 +32,7 @@ unicode_script = "devanagari"
 
 आ-देवर पूजारिगळु यी-कट्टलॆयनू तप .... पूर्व्वकव् आगि कॊट्ट देव-दायिय कट्टळॆय धर्म्म-
 
-शासन....... (उसुअल् फ़िनल् फ्रसॆस्)
+शासन....... (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -62,9 +62,9 @@ unicode_script = "devanagari"
 
 वष्टम्भदिम् प्रतिपाऌसुत्तम् श्रीमद्-राजधानि-दोरसमुद्रद नेलेवीडिनोऌउ सुख-सङ्कथा-
 
-विनोददिम् पृथ्वी-राज्यम् गेय्युत्तम् इर्द्दु (७ लिनेस् फ़ोल्लोwइन्ग् अरे थे समे अस् इन् प्रेविओउस् नुम्बेर्) श्री-
+विनोददिम् पृथ्वी-राज्यम् गेय्युत्तम् इर्द्दु (7 lines following are the same as in previous number) श्री-
 
-केशवाय नमः (उसुअल् फ़िनल् वेर्सेस्) .........
+केशवाय नमः (usual final verses) .........
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

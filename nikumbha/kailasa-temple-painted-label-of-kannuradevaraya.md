@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति कन्नुरद्êवर्âय,
+स्वस्ति कन्नुरदेवराय,
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 ऒळगण ....... बॆद्दल-स्थळ-सहितव्-आगि ऊळ्ग-मान्यवागि चन्द्रादित्यर् उळ्ळन्न-बरं कॊट्ट
 
-अग्रहार (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+अग्रहार (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

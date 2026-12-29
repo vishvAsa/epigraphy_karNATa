@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 देवरिगॆ यिनामिकॆ कॊट्टदु हिरेकॆरे-कॆळगॆ गदॆ ख ½ अयिगुळ गदॆ हॊल यॆरडु-मानकॆ हॊल
 
-मटनु कटिकॊण्डु शाश्वतवागि अनुभविसिकॊण्डु बहदु (उसुअल् फ़िनल् फ्रसॆस्)
+मटनु कटिकॊण्डु शाश्वतवागि अनुभविसिकॊण्डु बहदु (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

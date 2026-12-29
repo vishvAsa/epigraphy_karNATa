@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-—[*सव्व*]छ्छ्हरं बिटियं गिह्मपक्खं पडमं दिवसं पडमं . . .
+—[*सव्व*]च्छरं बिटियं गिह्मपक्खं पडमं दिवसं पडमं . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

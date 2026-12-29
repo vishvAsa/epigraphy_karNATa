@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 जीयात् त्रैळोक्य-नाथस्य शासनं जिन-शासनं ||
 
-(फ़िनल् वॆर्सॆ)
+(final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

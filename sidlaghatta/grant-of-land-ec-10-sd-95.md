@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 गद्दॆयन्नु अनुभविसि यिरुवदु यॆन्दु बरसि कॊट्ट दान-पत्रिकॆ दान-मान्य
 
-šरी-नन्दीšअ
+श्री-नन्दीश
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 भाव-सम्[व]त्सर-फाल्गुणद शुद्ध १० लू देवप्रिथि मरि-मक्कळ् आद नञ्जय-देवरिगॆ करिय-
 
-वीरयनू काटिवाळनू भक्ति माडिद (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+वीरयनू काटिवाळनू भक्ति माडिद (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

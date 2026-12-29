@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 वागिद्द हॊल्लवानिय बरिविन वॊळगण कडि कल्लकॊडगिय (दॆतैल्स् ऒफ़् लन्द् & बॊउन्दरिऎस् अन्द् उसुअ
 
-फ़िनल् वॆर्सॆस्).
+final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . [स]ण-जनान स-नाति-मित-बधवानं दानं वेतिकाय छ्ह हथा
+. . . . [स]ण-जनान स-नाति-मित-बधवानं दानं वेतिकाय छ हथा
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

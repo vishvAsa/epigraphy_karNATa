@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 वस्त्रक्कॆ यी-ऊर मदुवॆ-दॆऱॆयॊळगॆ ऒन्दु मदुवॆ-दॆऱॆयनु नडसि बहॆवु
 
-(उसुअल् फ़िनल् फ्रसॆस्).
+(usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

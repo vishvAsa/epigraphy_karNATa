@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति स . न्नरप्प श्र्îमतु परपिलॆयन मक मळुमु-
+स्वस्ति स . न्नरप्प श्रीमतु परपिलॆयन मक मळुमु-
 
-कनु दसनु गदि बरुत कळ्ळरुतवु कदि सुरलॉककॆ सन्दरु
+कनु दसनु गदि बरुत कळ्ळरुतवु कदि सुरलोककॆ सन्दरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

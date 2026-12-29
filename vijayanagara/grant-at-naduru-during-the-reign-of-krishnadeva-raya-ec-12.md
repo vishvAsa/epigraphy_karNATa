@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 रायरिगॆ समा .. वागबेक् ऎन्दु देवरिगॆ अभिषेककॆ ब्राह्मण ........ मूर्त्ति विष्णु-
 
-भट्टर मग दाति-भटरिगॆ (दॆतैल्स् ऒफ़् गिफ़्त् & उसुअल् फ़िनल् वॆर्सॆ).
+भट्टर मग दाति-भटरिगॆ (details of gift & usual final verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

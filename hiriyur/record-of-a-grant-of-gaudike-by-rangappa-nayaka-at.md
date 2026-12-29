@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 .......यनु गौड-सेनबोवरु तम्म चौगा....वकॆ ससन बरदु उभय-सम्मथदि
 
-अनु..गिरिय-गॊण्डगॆ...........रुद्राक्षॆय (*रॆस्त् ऎफ़्फ़चॆद्*).
+अनु..गिरिय-गॊण्डगॆ...........रुद्राक्षॆय (*rest effaced*).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

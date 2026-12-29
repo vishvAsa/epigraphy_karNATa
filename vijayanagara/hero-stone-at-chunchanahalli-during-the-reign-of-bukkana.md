@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+............ बुकण-वॊडॆयर . . . . . . . . . नॆलवीडिनॊळु सुक-विनोददिम् राज्यं . . . . . सक-वर्श
+
+१३४७ पराबव-संवत्सर । माग ५ सु श्रीमन्-महा-सावन्ताधिप कलियर गण्ड नाय्कर . . . . .
+
+तम गण्डर गूळ हटद नाय्कर गण्ड . . . . . . . नाय्करू . . . . . बीरम्मलॆयल्लि कादि बिद चिक-
+
+नाय्करु ऎत्तिसिद बीरगलु . . . . .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 ............ Bukaṇa-Voḍeyara . . . . . . . . . nelavīḍinoḷu suka-vinōdadim rājyaṁ . . . . . Saka-varśa
 
 1347 Parābava-saṁvatsara । Māga 5 Su śrīman-mahā-sāvantādhipa kaliyara gaṇḍa nāykara . . . . .

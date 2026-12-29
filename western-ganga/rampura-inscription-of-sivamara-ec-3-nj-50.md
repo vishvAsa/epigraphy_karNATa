@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्रीमत्-कॊङ्गुणि-अरसर शिवमार प्ड़्थ्वी-राज्यम् गॆयॆ ऎळॆ . . . . . . . . . . . . .
+स्वस्ति श्रीमत्-कॊङ्गुणि-अरसर शिवमार पृथ्वी-राज्यम् गॆयॆ ऎळॆ . . . . . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

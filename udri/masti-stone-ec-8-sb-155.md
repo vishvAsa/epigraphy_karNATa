@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+शक-कालं *ससि-वह्नि-वेद-हर-द्रुक्-सङ्ख्यान्तदॊळ् क्रोधना- ।
+
+ब्दकदॊळ् पुष्य-विशुद्धद् एकादशदॊळ् गुर्व्वारदॊळ् रात्रियॊळ् ।
+
+सकलात्मं गुरु-पण्डिताख्य-वर-शिष्यं मल्ल-गौडात्मजं ।
+
+प्रकटं श्री-मॊरसाङ्कन् ऎय्दिदन् *अमर्त्योद्दुर्ग्गमं स्वर्ग्गमं ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śaka-kālaṃ *sasi-vahni-vēda-Hara-druk-saṅkhyāntadoḷ Krōdhanā- ।
 
 bdakadoḷ Puṣya-viśuddhad ēkādaśadoḷ Gurvvāradoḷ rātriyoḷ ।

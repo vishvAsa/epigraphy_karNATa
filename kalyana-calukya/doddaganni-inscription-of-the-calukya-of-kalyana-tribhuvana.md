@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 महाजनङ्गळु सन्दर् आ-मठद गोपीचन्दनक्कॆ यी-ऊर मग्गदॊळगॆ मूऱु-
 
-वीसद ऒन्दु मग्ग-दॆऱॆयनू नडसि बहॆवु (उसुअल् फ़िनल् फ्रसॆस्).
+वीसद ऒन्दु मग्ग-दॆऱॆयनू नडसि बहॆवु (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

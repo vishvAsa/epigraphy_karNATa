@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 आळुत्तुम् इरॆ कन्नण्ड ...... वन् ...... . इरिदु सत्त कादुवट्ट बीरय्यर वीरवन् अभ्यन्तरिसि
 
-श्री कल्नाटु गॊट्टर् (इम्प्रॆचतॊर्य् फ्रसॆस्)
+श्री कल्नाटु गॊट्टर् (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

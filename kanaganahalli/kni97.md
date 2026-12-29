@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[स]वछर १० गिम्हान
+[स]वचर १० गिम्हान
 
 [देय]धम सहा भयाय
 
-छतधयो मातापि
+चतधयो मातापि
 
 तुन हितसुघाय
 </details>

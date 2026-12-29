@@ -36,7 +36,7 @@ unicode_script = "devanagari"
 
 . . . . . . . . . . . . . . । . . . . . . . . . . . . . . . . ॥
 
-. . . . गोपणन यशस्-सुर-भूजद बीज-राजिय् अन्ददिन् (रेस्त् एफ़्फ़चेद्).
+. . . . गोपणन यशस्-सुर-भूजद बीज-राजिय् अन्ददिन् (rest effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

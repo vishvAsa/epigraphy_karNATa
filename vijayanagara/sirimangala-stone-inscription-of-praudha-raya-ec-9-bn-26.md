@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 डलेश्वर चङ्गाळ्व-श्रीकण्ठरसुगळु लिङ्गण्ण्-ऒडेरु-देवरिगॆ बागुवळकोटॆगॆ सल्लुव भूमि-
 
-यनु सर्वमान्यवागि कॊट्टरु (उसुअल् फ़िनल् फ्रसॆस्)
+यनु सर्वमान्यवागि कॊट्टरु (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

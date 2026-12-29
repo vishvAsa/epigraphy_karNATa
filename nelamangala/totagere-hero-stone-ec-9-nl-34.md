@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 स्वस्ति श्री कलि . ऎत्तल्धॊर .. .. कुक्कनरॆ-नाद् .. .. जत्त तळवार पॊगुण्डि काळॆगदुळ ऎऱिदु सत्त
 
-.. .. .. (इम्प्रॆचतिऒन्).
+.. .. .. (imprecation).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

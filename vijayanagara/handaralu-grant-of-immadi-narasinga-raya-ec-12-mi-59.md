@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 तिम्मॆ-नायकर मक्कळु तम्मॆ-नायकरु हन्दरहाळ-ग्रामवनु तिरुमाल-देवरिगॆ पुरव
 
-कॊटरु (उसुअल् फ़िनल् फ्रसॆस्)
+कॊटरु (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

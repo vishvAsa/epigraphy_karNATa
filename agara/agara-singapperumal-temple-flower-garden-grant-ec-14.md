@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 तातन् तिरुनन्दवानम् चन्द्रादि . . . . आलळ् कॊल्लै अरैक्काणियुम् विट्टु इदुक्कु
 
-शीवितम्-पॊन् मूण्ड़ु पणम् अञ्जु.
+शीवितम्-पॊन् मूण्ऱु पणम् अञ्जु.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

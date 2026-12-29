@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 गण्ड मरॆ-हॊकरॆ काव निडुगल्ल तिम्म-नायक-अय्य(म) पॆदपगॆ तिम्मि- .. कालुवॆनु
 
-सर्वमान्यवागि कॊट्टॆउ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+सर्वमान्यवागि कॊट्टॆउ (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

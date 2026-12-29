@@ -48,7 +48,7 @@ Temple which Tiruvâdam caused to be made.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ई-देवस्तानौ आगुवाग उळ्गा माडिद अर्ड़्ळ्कॆरॆ-मुद्द.
+ई-देवस्तानौ आगुवाग उळ्गा माडिद अरृळ्कॆरॆ-मुद्द.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -69,11 +69,11 @@ When this temple was being made, Arrilikere Mudda acted as servant.
 
 इस्वर
 
-छ्âकन्न
+छाकन्न
 
 जकन्न
 
-सरॉज
+सरोज
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -93,7 +93,7 @@ Sarôja
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ब्रम्हलिन्ग-दॅवरिगॆ कॊत्त्ûरैयन भक्ति
+ब्रम्हलिन्ग-देवरिगॆ कॊत्तूरैयन भक्ति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -116,7 +116,7 @@ No ॥ śrī॥ Gō ॥ svā॥ mige ॥ bā ॥ 5॥ Garudammana sēvārta
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ऒ स्वत्ति स्रीमनु मन्छॆ-सुरदॅवरिगॆ म्âदयनाक ऊर ब्âगकॊ इगण्डुग .
+ऒ स्वत्ति स्रीमनु मन्छॆ-सुरदेवरिगॆ मादयनाक ऊर बागकॊ इगण्डुग .
 
 गलु सा
 </details>
@@ -562,7 +562,7 @@ ho ta mangula śrī śrī srī
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-यिसु वत्सरद म्â सु १ . ल . हिदसिगॆरॆ सुबॆगड
+यिसु वत्सरद मा सु १ . ल . हिदसिगॆरॆ सुबॆगड
 
 हॊसगौदि कवि लस पवित्र
 </details>

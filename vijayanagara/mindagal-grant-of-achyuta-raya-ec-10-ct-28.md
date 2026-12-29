@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नमस् तुङ्ग-एत्च्. ॥
+नमस् तुङ्ग-etc. ॥
 
 हरेर् लीला-वराहस्य दंष्ट्रा-दण्डस् स पातु वः ।
 
@@ -292,7 +292,7 @@ unicode_script = "devanagari"
 
 त्वष्ता श्री-वीरणाचार्यो व्यलिखच् च शिला-तले ॥ ५७ ॥
 
-(उसुअल् फ़िनल् वेर्सेस्)
+(usual final verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

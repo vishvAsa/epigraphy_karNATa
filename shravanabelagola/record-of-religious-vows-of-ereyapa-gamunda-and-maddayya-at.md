@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्रीमत्-ऎऱॆयप-ग्âमुण्डनु मद्दय्यनु बन्द् इल्लि व्रत-कॊण्डर्
+श्रीमत्-ऎऱॆयप-गामुण्डनु मद्दय्यनु बन्द् इल्लि व्रत-कॊण्डर्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

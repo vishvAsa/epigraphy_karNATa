@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-शुभम् अस्तु विरोधिक्ड़्त्-संवत्सरद आश्वीज श्री-नारसिंह-देवर अर्च्च-
+शुभम् अस्तु विरोधिकृत्-संवत्सरद आश्वीज श्री-नारसिंह-देवर अर्च्च-
 
 नादि राजश्री-माडण सामिय कार्य्य धारा-पूर्व्वकवागि कॊट्ट तळवाऱु (उसुअल्
 
-फ़िनल् वॆर्सॆ).
+final verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

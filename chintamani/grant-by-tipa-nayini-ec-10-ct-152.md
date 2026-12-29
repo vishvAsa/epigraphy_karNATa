@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 कुमारु . . तिप-नायनिगारु वीरय-दणायक-वॊडॆयलकु धर्म . . . . . वीरण्ण्-
 
-ऒडॆयलकु सर्व्वमान्यमुगानु यिच्चिन . . . (उसुअल् फ़िनल् फ्रसॆस्)
+ऒडॆयलकु सर्व्वमान्यमुगानु यिच्चिन . . . (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

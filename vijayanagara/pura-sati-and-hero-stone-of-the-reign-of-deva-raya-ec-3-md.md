@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+...... वद.... रा ........ वीर-प्रताप-श्री .... राय-महारायरु प्ऱिथ्वी-राज्यं गॆयुतिरॆ शख-
+
+वरुष १३३९ नॆ हेमळम्बि-संवत्सरद भाद्रपद-सु ५ श्री-सहाद्ळयपुरद मरॆ .... मग
+
+बुतिखरनु स्वर्गस्तन् आदलि आतन हॆण्डतियरु मूवरु तोळु-कयि कॊट कम्ब । अविनय-बसव-
+
+भक्तन मग बॊम्मण्णनु दनव कादि बसव-भक्तन मगं बिजय श्री
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 ...... vada.... rā ........ vīra-pratāpa-śrī .... Rāya-mahārāyaru pṟithvī-rājyaṁ geyutire Śakha-
 
 varuṣa 1339 ne Hēmaḷambi-saṁvatsarada Bhādrapada-su 5 śrī-Sahādḷayapurada mare .... maga

@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 पूजॆ-पुनस्कारकॆ ऊरिं मूडण ...... ब्रह्मपुरिय .. .. पडुवलु पञ्च-लिङ्ग-दे ...... कम्-
 
-ब १२ नू सङ्किय-साहणिगरु बिट्ट धर्म्म यी .. .. (उसुअल् फ़िनल् फ्रसॆस्).
+ब १२ नू सङ्किय-साहणिगरु बिट्ट धर्म्म यी .. .. (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 नमगॆ सलुव मरगल्ल-कॆरॆय कॆळगण क.....गद्दॆयनु निनगॆ नॆ (रॆस्त्
 
-ऎफ़्फ़चॆद्)
+effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

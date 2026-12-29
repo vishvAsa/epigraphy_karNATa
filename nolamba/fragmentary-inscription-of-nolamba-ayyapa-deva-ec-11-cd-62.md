@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 आगॆ स्वस्ति समधिगत-पञ्च-महा-शब्द *पल्लवात्मयम् नन्निग् आश्रयम् स्रीमतु अय्यप-देवम्
 
-राज्यं गॆय्यॆ देवनूरु (रॆस्त् ऎफ़्फ़चॆद्)
+राज्यं गॆय्यॆ देवनूरु (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

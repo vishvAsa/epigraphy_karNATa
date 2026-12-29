@@ -95,7 +95,7 @@ Memorials of Jaina devotees.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्ऽर्î-कॊण्डय्य-सॆट्टियर् कम्मॆ-वरदर्
+श्री-कॊण्डय्य-सॆट्टियर् कम्मॆ-वरदर्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -109,7 +109,7 @@ S'rî-Koṇḍayya-Seṭṭiyar Kamme-varadar
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्ऽर्î-कन्दय्य कॊण्डय्यन मम्मं
+श्री-कन्दय्य कॊण्डय्यन मम्मं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -123,7 +123,7 @@ S'rî-Kandayya Koṇḍayyana mammaṁ
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्ऽर्î-पॆर्म्मनडि-न्âय्ग .. कम्मॆ-वरदर्
+श्री-पॆर्म्मनडि-नाय्ग .. कम्मॆ-वरदर्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

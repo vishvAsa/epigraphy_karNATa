@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 आचार्य्यर् म्मूलिग-पादशिव-देवर कालुं कर्च्चि .. .. धारा-पूर्व्वकम् माडि बिट्टर् (*उसुअल् फ़िनल्
 
-फ्रसॆस्*).
+phrases*).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -44,7 +44,7 @@ unicode_script = "devanagari"
 
 सुवदु . . . . . . . . . . . मत्यदिन्द आ-मल्लण्णन श्रोत्र-गुत्तिगे शिला-. . . . . . . . . . . . . कोट्ट . . . . . . .
 
-. . . . . . . . . . . . . जनङ्गऌगे कोट्ट क्षेत्रद विवर (रेस्त् चोन्तैन्स् नमेस् ओफ़् दोनोर्स् अन्द् देतैल्स् ओफ़् गिफ़्त्)
+. . . . . . . . . . . . . जनङ्गऌगे कोट्ट क्षेत्रद विवर (rest contains names of donors and details of gift)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+विळम्बि-सं । पुष्य-ब ११ लु श्रीमतु-कॆळदि-मल्ले-गौडरु यलगणलॆय दीवरु बॊम्मय्य-
+
+मग-कामगॆ कॊट्ट नॆत्तरु-गॊडिगॆय क्रमव् ऎन्त् ऎन्दरॆ निम्म बॊम्मिउ नम्म सेवॆगॆ सत्त[द]कॆ
+
+नाऊ बॆळलमत्तीलि मत्तिय ...... नड कोनॆगॆ दन-गॊडिगॆ हॊलवागि कॊट्टॆउ मङ्गळ महा श्री
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Viḷambi-saṁ । Puṣya-ba 11 lu śrīmatu-Keḷadi-Mallē-Gaüḍaru Yalagaṇaleya dīvaru Bommayya-
 
 maga-Kāmage koṭṭa nettaru-goḍigeya kramav ent endare nimma Bommiü namma sēvege satta[da]ke

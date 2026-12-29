@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छिकमॆळॆय-दण्ण्âयकरु स्त्âनिकरु.
+छिकमॆळॆय-दण्णायकरु स्तानिकरु.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

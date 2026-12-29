@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 दण्णायकर ……मलॆसिगॆरॆय …… नञ्जनहळ्ळ्य मञ्चे-गौडन मग विजि-गौड ………
 
-……… (इम्प्रॆचतॊर्य् फ्रसॆस्)
+……… (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

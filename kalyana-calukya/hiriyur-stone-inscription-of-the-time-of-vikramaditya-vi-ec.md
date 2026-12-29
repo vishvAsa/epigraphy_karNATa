@@ -116,7 +116,7 @@ unicode_script = "devanagari"
 
 देवर कालम् कर्च्चि धारा-पूर्व्वकं माडिय् आ . . . . . . . भोगक्कं आहार-दानक्कं
 
-जीर्ण्णो (७ लिनेस् फ़ोल्लोwइन्ग् चोन्तैन् देतैल्स् ओफ़् ग्रन्त् अन्द् उसुअल् फ़िनल् फ्रसे अन्द् वेर्से)
+जीर्ण्णो (7 lines following contain details of grant and usual final phrase and verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

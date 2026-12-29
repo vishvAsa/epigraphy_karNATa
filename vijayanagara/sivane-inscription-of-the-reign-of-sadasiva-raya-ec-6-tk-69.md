@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 विद्वन्-महाजनङ्गळु . . . . पट्टण-स्वामिगळ्गॆ गौड-प्रजॆगळ्गॆ . . . . ट्ट शासनद क्रमव् ऎन्त् ऎन्-
 
-दरॆ नाउ निमगॆ कॊट्ट सॊस्तिन विवर (रॆस्त् चॊन्तैन्स् दॆतैल्स् ऒफ़् गिफ़्त् अन्द् उसुअल् फ़िनल् फ्रसॆस् &च्.)
+दरॆ नाउ निमगॆ कॊट्ट सॊस्तिन विवर (rest contains details of gift and usual final phrases &c.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

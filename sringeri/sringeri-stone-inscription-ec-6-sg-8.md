@@ -40,7 +40,7 @@ unicode_script = "devanagari"
 
 ............ दि .... कलिगळनू आ ................... सकल-पूर्व ........................
 
-भट्टरु (रॆस्त् ऎफ़्फ़चॆद्)
+भट्टरु (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

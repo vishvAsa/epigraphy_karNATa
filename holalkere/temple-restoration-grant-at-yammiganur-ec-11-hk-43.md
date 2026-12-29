@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 हॊन्नु-चिन्नप्प-नायकरु गुडिय कट्टिसि कॆरॆय कॆळगॆ हॊलन्नु मान्यव कॊट्टु जीर्ण्णोद्धारव
 
-माडि निलिसिदर् आगि (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्) ऎन्दु कॊट्ट धर्म्म-शासन श्री
+माडि निलिसिदर् आगि (usual imprecatory phrases) ऎन्दु कॊट्ट धर्म्म-शासन श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

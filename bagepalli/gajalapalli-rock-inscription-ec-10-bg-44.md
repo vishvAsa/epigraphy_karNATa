@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 .......... आ-चन्द्रार्कङ्गा पुत्र-पौत्र-वारम्पर्यङ्गा अनुभविञ्चु-
 
-कॊनि सुखान वुण्डेदि (उसुअल् फ़िनल् फ्रसॆस्) पण्डॆण्डु आयगाण्ड्ल ऒप्पितमु
+कॊनि सुखान वुण्डेदि (usual final phrases) पण्डॆण्डु आयगाण्ड्ल ऒप्पितमु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

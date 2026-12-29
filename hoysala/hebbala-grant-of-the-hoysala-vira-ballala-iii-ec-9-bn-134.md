@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 . हॆबाळ .... हक ........... नाड-गौडुगळु आकारि हरिपण्ण .................. वुमियण्ण-
 
-न .... गडि स १३ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्) मङ्गळ महा श्री
+न .... गडि स १३ (usual imprecatory phrases) मङ्गळ महा श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 पितव् आगि कॊट ग्रामगळु मादनूरु यिट्टापट्टण ग्राम २ नु निरुपाधिक-
 
-सर्वमान्यव् आगि श्रीयवर पडितर दीपाराधनॆगॆ वॊपि-यिधॆ (उसुअल् फ़िनल् फ्रसॆस्).
+सर्वमान्यव् आगि श्रीयवर पडितर दीपाराधनॆगॆ वॊपि-यिधॆ (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

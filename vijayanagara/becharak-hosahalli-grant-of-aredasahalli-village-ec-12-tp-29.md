@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 गॊण्डन्-ऒळगाद प्रजॆगळु ...... टियरिगॆ बिन्नहं माडलागि तण्डग...... अरॆदासहळ्ळ्य ग्राम
 
-...... ..... रावि-सॆट्टियरु कॊट्टु हाकिसिद (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+...... ..... रावि-सॆट्टियरु कॊट्टु हाकिसिद (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

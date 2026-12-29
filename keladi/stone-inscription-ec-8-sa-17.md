@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+(5 lines gone) परिधावि-सम्वत्सरद स्रावण-शु ४ लु श्रीमत्-कॆळदि-चॆन्नमाजियवरु विरण्णगॆ
+
+बरसि-कळ्हिद कार्य हळेपयिकद जम्बानि हूचगॆ कॆळदि-सीमॆ-देवस्थान्द-होबलि जम्बानि-
+
+ग्रामदिन्द उम्बळ्य् आगि .. ३ .. रु वरहान बिट्टिदेवॆ । रेखॆ-प्रमाणु भूमि विङ्गडिसिकॊण्डु .. त्
+
+आ-विवरकॆ हुजूर बरवदु यी-कागदव सेनबोग . . . . . . . . . . . . . . . . . .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 (5 lines gone) Paridhāvi-samvatsarada Srāvaṇa-śu 4 lu śrīmat-Keḷadi-Cennamājiyavaru Viraṇṇage
 
 barasi-kaḷhida kārya Haḷēpayikada Jambāni Hūcage Keḷadi-sīme-Dēvasthānda-hōbali Jambāni-

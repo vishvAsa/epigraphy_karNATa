@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 म .. .. मं हॊरतागि तॆरुव सतगॆ नूऱकॆ गम् ८२½ अळु-कुरि हॊरतागि अवुग .. .. .. य गदॆयलि
 
-नडसि.. .. .. (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+नडसि.. .. .. (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

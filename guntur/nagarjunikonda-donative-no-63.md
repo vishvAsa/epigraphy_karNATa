@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-⟨१⟩ गण-वथवस कुलपुत[स] ⟨२⟩ रबिण र • मि सिरकल • ⟨३⟩ • • समरस पतस • ⟨४⟩ सबंस पो • म परछ • ⟨५⟩ पुछातस • यथस
+⟨१⟩ गण-वथवस कुलपुत[स] ⟨२⟩ रबिण र • मि सिरकल • ⟨३⟩ • • समरस पतस • ⟨४⟩ सबंस पो • म परच • ⟨५⟩ पुचातस • यथस
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

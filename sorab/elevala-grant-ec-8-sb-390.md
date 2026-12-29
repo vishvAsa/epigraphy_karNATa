@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 पॆर्ग्गडॆ चाकिमय्यं मादि-राज बल-देवय्य शुङ्खर देवपय्यन् इन्त् इ-नाल्वरु ऎळबळ्ळ्य
 
-तीर्तद रामेस्वर-देवर नन्दादिविगॆगॆ (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् गिफ़्त् अन्द् उसुअल् फ़िनल् फ्रसॆस्).
+तीर्तद रामेस्वर-देवर नन्दादिविगॆगॆ (here follow details of gift and usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

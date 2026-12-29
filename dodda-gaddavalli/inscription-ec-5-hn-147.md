@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 तर मग . . . . . . . . ऒक्कल् ऒन्दु इन्त् ई-ऒक्कलु मूऱक्कं बण्णिगॆ . . . . . . . . . .
 
-(उसुअल् इम्प्रॆचतॊर्य् फ्रसॆ)
+(usual imprecatory phrase)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

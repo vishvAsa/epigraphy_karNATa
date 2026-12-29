@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-šरी-चिक्क-राय तिम-गवुडनिगॆ कॊट्ट मान्य पुण्यव् आगबेक् ऎन्दु (स्तॊप्स् हॆरॆ)
+श्री-चिक्क-राय तिम-गवुडनिगॆ कॊट्ट मान्य पुण्यव् आगबेक् ऎन्दु (stops here)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

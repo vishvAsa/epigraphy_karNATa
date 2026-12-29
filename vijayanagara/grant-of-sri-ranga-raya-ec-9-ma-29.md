@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 अनुभविसलुळ्ळवरु ऎन्दु सोमोपराग-पुण्य-कालदलु स-हिरण्योदक-धारा-पूर्वकवागि कॊट्ट
 
-दान-शासन (उसुअल् फ़िनल् वॆर्सॆस्)
+दान-शासन (usual final verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

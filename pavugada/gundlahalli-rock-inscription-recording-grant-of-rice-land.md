@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 श्रीमदु जवणिय मगन् निट्ट-रामन् ई-कॆयन् इर्-प्पदिम्बर्ग्गॆ कॊट्टन् कॆऱॆय कट्टिसि... अकॆलतिगळ्
 
-(उसुअल् फ़िनल् फ्रसॆस्)
+(usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

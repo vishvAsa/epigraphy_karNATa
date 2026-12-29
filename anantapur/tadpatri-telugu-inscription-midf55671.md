@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) कैक[यि*] माटलु विनि वनवा- (२) सान-किय्यकॊम्̄न्न अम्̄न्ननु (३) लक्स्ह्मणुं कोपिंछ्छिन (४) ठावु ॥
+(१) कैक[यि*] माटलु विनि वनवा- (२) सान-किय्यकॊम्̄न्न अम्̄न्ननु (३) लक्ष्मणुं कोपिंच्चिन (४) ठावु ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

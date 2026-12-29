@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 गैतिरलु शकद १३६८ क्षय-वरुषदलि बॊलरु-कुल-गङ्गल-राजर कुमाररु तिरुमल-राजर
 
-धर्म्मऊ यी-व्ड़्न्दावन धर्म्मक्कॆ शुभम् अस्तु
+धर्म्मऊ यी-वृन्दावन धर्म्मक्कॆ शुभम् अस्तु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

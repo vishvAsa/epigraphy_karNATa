@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्रीमनु-महाराजाधिराज देव-राय-महारायर अर्धाङ्गि कामल-देवियर निरूपदिम् लकुमण्ण-
+
+ऒडॆयरू विरोधिकृतु-संवत्सरद माघ-ब १० सो पम्पा-क्षेत्र-विरूपाक्ष-देवर सन्निधियलु
+
+बिदिरॆय कलिनाथ-देवर अङ्ग-रङ्ग-भोगक्क्̂ऎ बिदिरॆय कॆऱॆय हिन्दॆ चटन आऱु-घण्डुग-
+
+गदॆयनु पम्पा-विरूपाक्ष-देवर सन्निधियलि धारॆयन् ऎऱदु कॊटॆउ । यी-धर्म्मकॆ ऎलरू-
+
+स्वार्त्थवागि नडसूवदु (usual final phrase)
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 śrīmanu-mahārājādhirāja Dēva-Rāya-mahārāyara ardhāṅgi Kāmala-Dēviyara nirūpadim Lakumaṇṇa-
 
 Oḍeyarū Virōdhikṛtu-saṃvatsarada Māgha-ba 10 Sō Pampā-kṣētra-Virūpākṣa-dēvara sannidhiyalu

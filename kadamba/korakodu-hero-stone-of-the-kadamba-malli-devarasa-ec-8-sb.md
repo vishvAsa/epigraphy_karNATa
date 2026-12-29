@@ -8,6 +8,23 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्तिमतु कादम्ब-चक्रवर्त्ति मल्लिदेवरसरु प्रिथ्वी-राज्यम् गॆयुतम् इरॆ शक-वर्ष(रुस)
+
+सासिरद-नूर-नाल्वत्त्-एळने पार्थिव-सं[व]त्सरद वैशाख-सुद्ध-दसमी-सुक्रवारद्-अन्दु उद्-
+
+धरॆ(रॆ)यल्लि आरिय-नायकर् मुनिदु कॊऱकोडम् पायिद तुऱुवम् कॊळुवल्लि
+
+भयम् इनिस् इल्लदॆ कविद् ।
+
+आय्-अरि-बलमं मल्लि-सॆट्टिय्-अग्ग्र-सुतं का-।
+
+ळॆयन् इऱिदु तगुळुदु तानुं ।
+
+जयमं पडॆद् अमर-पति निंसक्क् आदङ् ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svastimatu Kādamba-cakravartti Mallidēvarasaru prithvī-rājyam geyutam ire Śaka-varṣa(rusa)
 
 sāsirada-nūra-nālvatt-ēḷanē Pārthiva-saṃ[va]tsarada Vais'ākha-suddha-dasamī-Sukravārad-andu Ud-

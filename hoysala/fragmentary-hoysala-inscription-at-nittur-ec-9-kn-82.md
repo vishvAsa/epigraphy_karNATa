@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 ब्र-वारदलु श्रीमतु चिक्क-गङ्गवाडिय्-आद किळॆ-नाड निट्टूर श्रीम . . . . . . . . श्री-प्रतिष्टॆ-माडलु
 
-(रॆस्त् ऎफ़्फ़चॆद्)
+(rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

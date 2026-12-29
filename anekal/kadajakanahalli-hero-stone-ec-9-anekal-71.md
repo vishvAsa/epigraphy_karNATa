@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 सुगटूर इम्मडि-चिक्क-राय-तम्मे-गौडरय-अयनवरु काडजकनहळ्ळ्यरु आ-तिम्मनिगॆ
 
-नॆत्तर-कॊडिगॆ आकि-कॊट मान्य (इम्प्रॆचतॊर्य् फ्रसॆस्)
+नॆत्तर-कॊडिगॆ आकि-कॊट मान्य (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

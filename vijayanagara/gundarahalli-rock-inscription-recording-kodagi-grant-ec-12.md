@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 य हिन्दण अरळ्-मरद ............................. गदॆयनु सूर्य-चन्द्र उळ्ळ-परि-
 
-यन्तरदलु अनुभविसूदु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+यन्तरदलु अनुभविसूदु (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 ख २ बाभॆय गद्दॆ ख ८ सलगॆ भूवि यॆण्टु-नूऱु बामिनु दर्म्मार्तवागि कॊट्ट कॊडगॆ (उसुअल्
 
-वॆर्सॆस्).
+verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

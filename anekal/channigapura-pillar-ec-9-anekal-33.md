@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-...................... वदु अरट्ट्âम .. .. वलि-प्पल्लवरैवन् शॆय्वित्त त्ûण्
+...................... वदु अरट्टाम .. .. वलि-प्पल्लवरैवन् शॆय्वित्त तूण्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+॥ मुद्दुलिङ्गेश्वर ॥
+
+(ऒन् थॆ ब्रस्स् दॊऒर्-फ़्रमॆ ऒफ़् थॆ समॆ ष्रिनॆ.)
+
+चामराजनगरदल्लि मदनविलासत्तॊट्टि-सं ॥ द हॆसरिनिन्द प्रतिष्ठितराद
+
+मुद्दुलिङ्गेश्वर-देवस्थानक्कॆ हॊसहळ्ळ्-मल्लिकार्जुनप्पनवरिन्द हित्ताळॆ-चौ-
+
+कट्टु गुब्बी-कद-सह माडिसि वप्पिशिद निलुविन सेवार्थ ||
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 ॥ Mudduliṅgēśvara ॥
 
 (On the brass door-frame of the same ṣrine.)

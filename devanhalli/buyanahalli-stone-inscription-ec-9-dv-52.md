@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 सर्वधारि-संवत्सरद भाद्रपद-शु १ लु श्रीमतु सॊण्णप्प-गौडरु पॆद्दपनिगॆ कॊट्ट मान्यॆ
 
-(इम्प्रॆचतॊर्य् फ्रसॆस्).
+(imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

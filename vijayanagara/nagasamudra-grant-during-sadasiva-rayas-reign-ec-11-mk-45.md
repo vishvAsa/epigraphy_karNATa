@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 ग्रामद तिम्मण-गौड ........ सेनबोव-रङ्गप्प ........ राद समस्त-प्र . ..........
 
-स्थिरवाग् इरुवन्तागि (रॆस्त् ऎफ़्फ़चॆद्).
+स्थिरवाग् इरुवन्तागि (rest effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

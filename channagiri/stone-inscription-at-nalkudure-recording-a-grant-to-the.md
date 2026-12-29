@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(अल्ल् थॆ फ़िर्स्त् पर्त्, ४१ लिनॆस्, इस् ऎफ़्फ़चॆद्)................ सामन्त-नागण्णनम् ||
+(All the first part, 41 lines, is effaced)................ सामन्त-नागण्णनम् ||
 
 स्थिर-सत्य-ब्रतन् आत्त ...........|
 
@@ -32,7 +32,7 @@ unicode_script = "devanagari"
 
 जीर्ण्णोद्धारवम् . . ... रङ्ग-भोग त्रि-काल-निवेद्य नन्दादीविगॆ इनिसुवम् नडॆसुवन्तागि बिट्ट ..
 
-दॆरॆ . . डि बयल नडुव गद्दॆ गङ्गन गलॆयलु मत्तरु २ (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆस्).
+दॆरॆ . . डि बयल नडुव गद्दॆ गङ्गन गलॆयलु मत्तरु २ (usual final phrases and verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

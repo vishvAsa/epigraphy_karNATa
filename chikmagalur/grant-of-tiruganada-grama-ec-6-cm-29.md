@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्रीमतु मन्(म)मथ-सम्वत्सरद आषाध-ब १५ लु क्ड़्ष्[ण्]अप्प-नायकरु सकुनिरायगॆ
+श्रीमतु मन्(म)मथ-सम्वत्सरद आषाध-ब १५ लु कृष्[ण्]अप्प-नायकरु सकुनिरायगॆ
 
-पालिसिद तिरुगणद-ग्रामवनु कॊट्टॆवु (फ़िनल् फ्रसॆस्)
+पालिसिद तिरुगणद-ग्रामवनु कॊट्टॆवु (final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

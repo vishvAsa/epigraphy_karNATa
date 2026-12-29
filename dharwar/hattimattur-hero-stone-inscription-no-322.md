@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[फ़िर्स्त् पनेल्] ⟨१⟩ स्वस्तिश्री [चिदि]यण्न • • • • • ⟨२⟩ • • • • • • • • • • [सेचोन्द् पनेल्] ⟨३⟩ • • • • • • • • • • डिदन् • • • • • ⟨४⟩ • • कऌइद • • • • • • • • • •
+[First Panel] ⟨१⟩ स्वस्तिश्री [चिदि]यण्न • • • • • ⟨२⟩ • • • • • • • • • • [Second Panel] ⟨३⟩ • • • • • • • • • • डिदन् • • • • • ⟨४⟩ • • कऌइद • • • • • • • • • •
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

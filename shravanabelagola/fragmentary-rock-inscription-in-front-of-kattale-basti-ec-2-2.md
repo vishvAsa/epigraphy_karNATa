@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . कन्âदॊ . . . . . . . . . . ण-वंश्â . . . . कळ्वप्पिन् दुर्ग्ग . . . . . . . . .
+. . कनादॊ . . . . . . . . . . ण-वंशा . . . . कळ्वप्पिन् दुर्ग्ग . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

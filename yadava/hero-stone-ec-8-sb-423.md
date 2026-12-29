@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 जीतेन लभ्यते &च्. ||
 
-(उसुअल् फ़िनल् वॆर्सॆ) कॆसहण्टिय देवण कडिद कल्लार-देव बरद
+(usual final verse) कॆसहण्टिय देवण कडिद कल्लार-देव बरद
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

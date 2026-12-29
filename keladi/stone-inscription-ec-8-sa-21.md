@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+प्रजोत्पत्य-संवत्सरद आश्विज-शु १० लु कॆळदि .. रामराज-नायक-अय्यनवरु हिरिय-कलियर
+
+तिम्मन मलरसगॆ कॊट्ट नॆत्तर-गॊडिगॆ उम्बळ्य् आगि .... द हॆन्नगेरिय-ग्रामदॊळगॆ दॊड-गडॆ ।
+
+गॊळ्य कानॆयॊळगॆ बीजवरि ख ५ क्कॆ सिद्दाय ग ३½ मनॆ-वळ सह आगुमाडिकॊण्डु सुखदलि आळ्
+
+भोगिसि बह ऎन्दु कॊट्ट नॆत्तरु-गॊडगॆय उम्बळ् (imprecatory phrases).
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Prajōtpatya-saṁvatsarada Āśvija-śu 10 lu Keḷadi .. Rāmarāja-Nāyaka-ayyanavaru Hiriya-Kaliyara
 
 Timmana Malarasage koṭṭa nettara-goḍige umbaḷy āgi .... da Hennagēriya-grāmadoḷage doḍa-gaḍe ।

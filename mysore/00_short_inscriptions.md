@@ -1172,6 +1172,13 @@ A grant by Râma-gâmuṇḍa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्री-कान्तानुग्रहेणेदं श्रीनिवासेन कारितम् ।
+
+जयत्व् आ-चन्द्र-तारार्कं गुप्त-गङ्गा-सरोवरम् ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śrī-kāntānugrahēṇēdaṃ Śrīnivāsēna kāritam ।
 
 jayatv ā-candra-tārārkaṃ gupta-Gaṅgā-sarōvaram ॥

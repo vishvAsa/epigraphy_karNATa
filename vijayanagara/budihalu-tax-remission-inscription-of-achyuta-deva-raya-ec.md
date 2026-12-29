@@ -34,7 +34,7 @@ unicode_script = "devanagari"
 
 बूदिहाळ-सीमॆय मदुवॆय सुङ्कवनु स्व-रुच्या ऒडम्बट्टु पालिसि बिट्ट धर्म-शासन || श्री
 
-(उसुअल् फ़िनल् वॆर्सॆस्).
+(usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

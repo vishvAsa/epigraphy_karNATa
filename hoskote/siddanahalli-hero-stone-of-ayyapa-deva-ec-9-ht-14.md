@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति अय्यप-देव प्ड़्थुवी-रा.........गॊळल् सत्त माडिसिदम् दुग्गप
+स्वस्ति अय्यप-देव पृथुवी-रा.........गॊळल् सत्त माडिसिदम् दुग्गप
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

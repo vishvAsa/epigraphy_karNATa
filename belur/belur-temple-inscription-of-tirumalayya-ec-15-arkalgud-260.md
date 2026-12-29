@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 भाव-संवत्सरद भाद्रपद शु ११ लू यिङ्गुळद मल्ल राजन मग तिरु-
 
-मलय्यनु केशव-देवरिगॆ हॊडवन्टु क्ड़्तार्त्थन् आदनू.
+मलय्यनु केशव-देवरिगॆ हॊडवन्टु कृतार्त्थन् आदनू.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

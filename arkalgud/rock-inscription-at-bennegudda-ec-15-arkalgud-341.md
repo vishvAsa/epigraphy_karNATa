@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 मन विस्णुयुपाध्यरु राजगुरु
 
-(तॊ थॆ रिघ्त् ऒफ़् थॆ समॆ) ऎल-जन मुळुक . . . .
+(To the right of the same) ऎल-जन मुळुक . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 श्री-नरसिङ्ग-राय-महारायरिगॆ धर्मव् आगबेक् ऎन्दु कॊट्ट ........ .. .. .. (इम्प्रॆचतॊर्य्
 
-फ्रसॆस्)
+phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

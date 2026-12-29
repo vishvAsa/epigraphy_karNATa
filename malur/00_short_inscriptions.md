@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-šरी-रायलु मिराच वीरमण-कॊमारुडु स्रीरमण-कॊटार-बण्ड
+श्री-रायलु मिराच वीरमण-कॊमारुडु स्रीरमण-कॊटार-बण्ड
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-हुलिमङ्गलद ऎल्लॆयॊळगण भ्ûमियनु क्रयक्कॆ कॊट्ट सम्मन्द ....
+हुलिमङ्गलद ऎल्लॆयॊळगण भूमियनु क्रयक्कॆ कॊट्ट सम्मन्द ....
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

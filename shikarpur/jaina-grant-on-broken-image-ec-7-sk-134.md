@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 चन्द्र-सिद्धान्त-देवर शिसीनु अनन्तकीर्त्ति-देवरु हेगडे केसव देवङ्गे धारा-पूर्व्वकं माडि
 
-कोटेवु प्रथिष्टे पुण्य सान्ति (हेरे फ़ोल्लोw देतैल्स् ओफ़् गिफ़्त्).
+कोटेवु प्रथिष्टे पुण्य सान्ति (here follow details of gift).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

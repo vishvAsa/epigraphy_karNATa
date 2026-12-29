@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 शुभम् अस्तु स्वस्ति श्री विजयाभ्युदय-शालिवाहन-शक-वर्ष *१४८४ नॆय शुक्ल-संवत्सरद
 
-वैशाख-शु १५ पुण्य-कालदलु (रॆस्त् चॊर्रॆस्पॊन्द्स् wइथ् थॆ अबॊवॆ नॊ.)
+वैशाख-शु १५ पुण्य-कालदलु (rest corresponds with the above No.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

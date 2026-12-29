@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 ......... मॆय-मदुवॆय सुङ्क .............. ऎन्दु हाकिस्त धर्मदलि नव-सिला-शासन (फ़िनल् इम्प्रॆ-
 
-चतॊर्य् फ्रसॆस्).
+catory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

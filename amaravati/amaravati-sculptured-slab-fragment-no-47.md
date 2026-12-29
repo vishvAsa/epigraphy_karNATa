@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . क स-भरियाय छक[दत]य स-पितुकाय
+. . . . क स-भरियाय चक[दत]य स-पितुकाय
 
 . . . . ह[य] स-नाति-मित-बधवेहि देय-धम
 
-. . . . पतिठपित सोठिक-पटो अबात-माला छ
+. . . . पतिठपित सोठिक-पटो अबात-माला च
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

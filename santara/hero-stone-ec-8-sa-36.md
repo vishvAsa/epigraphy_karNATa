@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति समधिगत-पञ्च-महा-शब्द महा-मण्डलेश्वरं पॊम्बुच्च-पुर-वराधीश्वरं
+
+महा-उग्र-वं ............ देवी-लब्ध-वर-प्रसादरुं मृगमदा (3 lines gone) भुजा-दण्ड-
+
+प्रचण्ड .. प्रशस्ति-सहितं श्रीमन्-महा-मण्डळेश्वर त्रिभुवन-मल्ल भुज-बल-प्रताप
+
+सान्तिय-देवरसरु सान्तळ्य-सायिरव ऎरडुं सुख-सङ्कथा-विनोददिं राज्यं गॆय्युत्तम् इरॆ
+
+शक-वरिष १११२ नॆ ... संवत्सरद चयित्र-सुध । (rest effaced).
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti samadhigata-pañca-mahā-śabda mahā-maṇḍalēśvaraṃ Pombucca-pura-varādhīśvaraṃ
 
 mahā-Ugra-vaṃ ............ dēvī-labdha-vara-prasādaruṃ mṛgamadā (3 lines gone) bhujā-daṇḍa-

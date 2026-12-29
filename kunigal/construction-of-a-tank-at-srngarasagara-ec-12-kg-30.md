@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 श्रीमतु ऎलहङ्क्क-नाड-प्रभु यिम्मडि-हिरि-कॆम्प्पय-गौडरवर पट्टद नाटक-शालॆय
 
-स्ऽड़्ङ्गारम्मनवरु कट्टिसिद कॆरॆ
+शृङ्गारम्मनवरु कट्टिसिद कॆरॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

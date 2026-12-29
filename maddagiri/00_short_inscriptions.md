@@ -122,7 +122,7 @@ bhakti ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-शुभम् अस्तु . . . . न . . . . ग तम्म मथद हिरिय्â ग्र्âमगलु
+शुभम् अस्तु . . . . न . . . . ग तम्म मथद हिरिया ग्रामगलु
 
 अत . . , . . . . . नौ तम . . .
 </details>
@@ -140,7 +140,7 @@ ata . . , . . . . . nau tama . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्रीमुख-सम् | फाल्गु सु १ तॊन्दोज्î स | सुब्बनगारु सेव
+श्रीमुख-सम् | फाल्गु सु १ तॊन्दोजी स | सुब्बनगारु सेव
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -260,7 +260,7 @@ deyanāyakanāka . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्î कॆरॆ भम् ऒळकररद्î
+स्वस्ति श्री कॆरॆ भम् ऒळकररदी
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -288,7 +288,7 @@ svasti śrî kere bham Oḷakararadî
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्î कञ्छॆयरसर्-âळु अय्छय्य
+स्वस्ति श्री कञ्चॆयरसर्-आळु अय्चय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -346,6 +346,19 @@ oralu . . sana
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+(South face) दुन्दुभी-सम्वत्सरड माघ शुद्ध १० लु जामलकद-रायनु
+
+मग छिक-कदुरयनु कॆर्çय हि पॊदह कतिसुदकॆ नम्म मम् . कॆयलु
+
+भोग्यादॆयगि . गाद ऊरनु ग १२० गॆ गद्दॆ कॆ . र . दि . मरद
+
+स्तलदलु ख १॥
+
+(East face) idanu alu (lu) pidavara, vam vam
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 (South face) Dundubhī-samvatsaraḍa Māgha śuddha 10 lu Jāmalakada-Rāyanu
 
 maga Chika-Kadurayanu kerçya hi podaha katisudake namma mam . keyalu
@@ -377,7 +390,7 @@ Koganī batudu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-लकर᳙म सकळ जनकॆ लेस्âगलि
+श्री-लकर᳙म सकळ जनकॆ लेसागलि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -493,7 +506,7 @@ kaṁpayagaḷāḍatiṁmana . 4
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-प्लवङ्ग-संवत्सरद भ्âद्रपद शुद्ध १२ ब
+प्लवङ्ग-संवत्सरद भाद्रपद शुद्ध १२ ब
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -535,7 +548,7 @@ Iśvara samll puṣya ba 6 llu Bāgalukōte sahā durastu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-हम्पम्मन्û वकल्û ३
+हम्पम्मनू वकलू ३
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

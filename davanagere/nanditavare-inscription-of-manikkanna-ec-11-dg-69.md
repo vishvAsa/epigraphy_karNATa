@@ -8,6 +8,23 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्री जयाभ्युदय सक-वर्ष ११४२ नॆय विक्रम-संवत्सरद मार्गशिर-सुद्ध-पञ्चमि-
+
+सोमवारदन्दु तावरॆगॆय श्री-अमृतलिङ्ग-माणिकेश्वर-देवर्गॆ श्रीमनु-मह-प्रधानम् श्रीकर-
+
+णद हॆग्गडॆ नागण्णङ्गळ मग माणिक्कण्णनु देवर अङ्ग-भोग-नैवेद्यक्कॆ धारा-पूर्वक्कव्
+
+आगि बिट्ट गद्दॆ हिरिय-कॆरॆय कॆळगॆ गद्दॆ कम्ब १६ जिगुळॆ-दारियिम् तॆङ्कलु कॆङ्गाडु मत्तरु १
+
+मल्लिकार्ज्जुन-देवर कॆय्यिम् मूडलु हरिद्रॆयिम् तॆङ्कलु नट्ट कल्लु मूडलु वुरियरळ्-मेरॆ
+
+मत्तरु २ कम्ब ५० . . . . . . . . ब ५० (usual final phrases) श्री-शङ्कर-नारायण मङ्गळ महा
+
+श्री श्री ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti śrī jayābhyudaya Saka-varṣa 1142 neya Vikrama-saṁvatsarada Mārgaśira-suddha-pañcami-
 
 Sōmavāradandu Tāvaregeya śrī-Amṛtaliṅga-Māṇikēśvara-dēvarge śrīmanu-maha-pradhānam śrīkara-

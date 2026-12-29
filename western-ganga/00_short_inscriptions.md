@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिवम्âरण-बसदि
+सिवमारण-बसदि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -29,7 +29,7 @@ The basadi or Jina temple of Śivamâra.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[शिव]म्âर-पॆर्म्âनडि जय-संवत्स..... उम्बळियु.....
+[शिव]मार-पॆर्मानडि जय-संवत्स..... उम्बळियु.....
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -48,7 +48,7 @@ The basadi or Jina temple of Śivamâra.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-छ्âवुण्डय्य
+श्री-छावुण्डय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -143,7 +143,7 @@ Châmuṇḍa-Râjan caused (this image) to be made.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îमद्-गङ्ग्âन्व
+श्रीमद्-गङ्गान्व
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 कॊण्डोजिगॆ मॆच्चि बिट्टदु .. द नाविन्दरिगॆ कुळ-तॆरिगॆ सुङ्क एनु उण्टा लुदवु सर्व्वमान्यव् आगि
 
-बिट्टरु (उसुअल् फ़िनल् फ्रसॆस्)
+बिट्टरु (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

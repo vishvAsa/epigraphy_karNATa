@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 दसवन्दवन्नु पुत्र-पौत्र-पारम्परॆयागि अनुभविसिकॊण्डु यिरुवदु यन्दु
 
-बरसि कॊट्ट दान-शासन (उसुअल् फ़िनल् फ्रसॆस्)
+बरसि कॊट्ट दान-शासन (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

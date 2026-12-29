@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 पुण्य-कालदलू स-हिरण्योदक-दान-धारा-पूर्वकवागि धारॆयन् ऎऱॆदु कॊट्टॆनु || (हॆरॆ फ़ॊल्लॊw थॆ
 
-उसुअल् फ़िनल् वॆर्सॆस्).
+usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

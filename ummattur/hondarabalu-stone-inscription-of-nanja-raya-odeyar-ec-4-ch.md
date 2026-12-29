@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 चन्द्रार्क-स्थायि आगि आ-निरासि-मठक्कॆ पारम्परॆय् आगि सलुवुदु ऎन्दु आ-नञ्ज-रायरु धर्मकॆ
 
-कॊट्ट कॊडगॆ शासन (ऒन् थॆ लच्क्, ५ लिनॆस् इल्लॆगिब्लॆ ; नॆxत् फ़ॊल्लॊw उसुअल् फ़िनल् फ्रसॆस्)
+कॊट्ट कॊडगॆ शासन (on the lack, 5 lines illegible ; next follow usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

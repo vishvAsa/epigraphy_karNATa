@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 सर्व्वजितु-संवत्सरद आस्विज-सुद्ध ५ लु कम्पण-नायकनु धर्म्मकॆ कॊडिसिद भूमियनु
 
-सिङ्गेगॊडग-गौडन मग सिगपनु कटिसिद धर्म्म-कट्टॆ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+सिङ्गेगॊडग-गौडन मग सिगपनु कटिसिद धर्म्म-कट्टॆ (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

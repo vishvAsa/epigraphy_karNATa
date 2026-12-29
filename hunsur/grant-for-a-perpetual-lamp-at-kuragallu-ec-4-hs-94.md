@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 गळु कूडि अन्नदानि-मल्लिकार्जुन-देवरलि नडव नन्दा-दीपद धर्म्मञ् तिप्परसू . . द्रियरिग् आग-
 
-बेकॆन्दु . . . . मग . . . . . सुङ्कवनु बिटु . . . . . . . (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+बेकॆन्दु . . . . मग . . . . . सुङ्कवनु बिटु . . . . . . . (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

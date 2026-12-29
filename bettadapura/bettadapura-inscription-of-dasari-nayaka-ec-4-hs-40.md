@@ -8,6 +8,21 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+चित्रभानु-संवत्सरद स्रावण-शुध १४ लु श्रीमन्-महा-देवोत्तम श्रीगिरि-अन्नदानि-मल्लि-
+
+कार्जुन-स्वामियवर दिव्य-श्री-पाद-पद्मङ्गळलि यिटगैयनुर दासरि-नाय्कनु कॊट्ट बङ्गरुवळ्य
+
+ग्रा.. मव् ऎन्तॆन्दरॆ । स्वामियवर पादकॆ नानु नाड-कार्य्य माडि .... देवरु स्वामियवर पादकॆ
+
+नम्म अरुकलुगोड-सीमॆयलि सिरङ्गालद-स्तळवनु कल्ल नॆट्टु कॊट्टॆनु यॆन्दु बिन्नहव माडि-
+
+कॊण्डदक्कॆ नम्म कुल-स्वामि अन्नदानीश्वर-स्वामियवर पाददलि वीरण-स्वामियवर पाद
+
+(rest illegible)
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Citrabhānu-saṁvatsarada Srāvaṇa-śudha 14 lu śrīman-mahā-dēvōttama Śrīgiri-Annadāni-Malli-
 
 kārjuna-svāmiyavara divya-śrī-pāda-padmaṅgaḷali Yiṭagaiyanura Dāsari-Nāykanu koṭṭa Baṅgaruvaḷya

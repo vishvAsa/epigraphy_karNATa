@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) [ध्]रुवसेनस नागबोधिकस स-बं[ध्]उस छंदस छ भतुकानं ख. (२) स.
+(१) [ध्]रुवसेनस नागबोधिकस स-बं[ध्]उस चंदस च भतुकानं ख. (२) स.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -38,7 +38,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-गबोधिकस स [बंधुस] छ[ंदस] छ [खभो]..
+गबोधिकस स [बंधुस] च[ंदस] च [खभो]..
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

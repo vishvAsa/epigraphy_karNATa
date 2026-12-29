@@ -8,6 +8,27 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+महाराजस असमेधयाजिस अनेकहिरणकोडि-गोस-
+
+तसहस-हलसतसहस-पदायिस स्वामि-सिरि-चंतमूलस
+
+पपुण्ह़आय महाराजस स्वामि-सिरि-वीरपुरि[सदतस]
+
+सुण्ह़आय महाराजस [स्वामि]-सिरि-एह़वलचंतमूलस
+
+पत्तीय रञो वासिठीपुतस इखाकूनं सिरि-रुद-
+
+पुरिसदतस मातुय महादेवीय महाखतप-धूतूय बह-
+
+फळ-सगोताय सिरि-वंभटाय संवछर एक्कारं १०(+*)१
+
+वासापखं पथमं १ दिवसं अठमं ८ सग-गताय छाय-
+
+खं[भो] ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 mahārājasa asamedhayājisa anekahiraṇakoḍi-gosa-
 
 tasahasa-halasatasahasa-padāyisa svāmi-siri-caṃtamūlasa

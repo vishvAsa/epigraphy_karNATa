@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 समनि-गौडनु बिटु तन तन्दॆ-तायगॆ गुरुविगॆ ... . यतिगळ्गॆ पुण्यव् आगल् ऎन्दु दाऱॆयन् ऎरदु
 
-बिट्टनु (उसुअल् फ़िनल् फ्रसॆस्).
+बिट्टनु (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

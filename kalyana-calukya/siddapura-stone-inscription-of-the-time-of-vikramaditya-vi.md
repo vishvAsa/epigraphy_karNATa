@@ -40,7 +40,7 @@ unicode_script = "devanagari"
 
 काव पापिगं . . . वारणासि-कुरुक्षेत्रङ्गऌओऌउ एक्को . . . . . द्ररं वेदाढ्यरुम् कोन्द-
 
-पातकव् अक्कुं . . . . . . . . . . . . स्थानमुमं ॥ (उसुअल् फ़िनल् वेर्से)
+पातकव् अक्कुं . . . . . . . . . . . . स्थानमुमं ॥ (usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

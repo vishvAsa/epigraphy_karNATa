@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 बगॆय समस्त गौडप्रजॆगळु बै . . . . . . . देवर कौवॊळिगगि उम्बळि
 
-अरळू . . . . . . अळुपिदवरु . . . . पापकॆ होह्राû
+अरळू . . . . . . अळुपिदवरु . . . . पापकॆ होह्राऊ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

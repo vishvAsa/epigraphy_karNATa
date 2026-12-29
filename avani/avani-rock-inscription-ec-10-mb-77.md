@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 म . . पायिट्ट विळुप्परैयनुक्कु-प्पिन्ब्-इरेन् विरुद-मण्डन मादेवनॆन
 
-वल्लवरैयन् šअत्तियम्
+वल्लवरैयन् शत्तियम्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

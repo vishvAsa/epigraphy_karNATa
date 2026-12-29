@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री इऱिव-नॊळम्ब प्ड़्थ्वी-राज्यं गॆय्युतिरॆ .....
+स्वस्ति श्री इऱिव-नॊळम्ब पृथ्वी-राज्यं गॆय्युतिरॆ .....
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

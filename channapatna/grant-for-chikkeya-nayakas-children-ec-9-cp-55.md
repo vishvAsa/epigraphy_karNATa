@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 चतुस्-समुद्राधिपति श्री-वीर-मल्लपॊडॆयर कुमार तिम्मण्ण .. .. .. .. .. .. .. ......... (इम्प्रॆच-
 
-तॊर्य् फ्रसॆस्)
+tory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

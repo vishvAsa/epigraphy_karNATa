@@ -42,7 +42,7 @@ unicode_script = "devanagari"
 
 .. म्बनियन् ऒत्तिदम् आगळ् अत्तलु देव-लोकक् अचर-गणिकॆयुर् उयदर् ...... नॆरदम् (इम्प्रॆचतॊर्य्
 
-फ्रसॆस्).
+phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

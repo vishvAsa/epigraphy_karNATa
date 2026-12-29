@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 रु कॆम्पोहळ्ळ्य कॆम्प्-ऒडॆयरिगॆ ऊर-सुत्त बिरुद सलुहिदक्कॆ कॊट्ट शिला-शासन सूर-चन्द्रादि-
 
-गळु वुळ्ळ-परियन्तलु (इम्प्रॆचतॊर्य् फ्रसॆस्)
+गळु वुळ्ळ-परियन्तलु (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

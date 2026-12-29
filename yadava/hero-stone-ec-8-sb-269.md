@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 ळ्गॆयवर कूडॆ कादुवल्लि म . य बसवनु हलव्-आळु-कुदुरॆयं तळ्त् इरिदु मॆऱॆ . . . सुर-लोक-
 
-प्राप्तङ् आदनु | (उसुअल् फ़िनल् वॆर्सॆ) श्री मङ्गळ महा श्री
+प्राप्तङ् आदनु | (usual final verse) श्री मङ्गळ महा श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

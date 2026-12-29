@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 ब ७ यु बुधवारदलु श्री-क्रुष्ण-देव-महारायरु प्रिथुवी-राज्यं गॆयत् इरलु हिरिय-तिरुमल-
 
-देवरिगॆ काळ्गिरामनहळ्लि सिण-भागवनु . . . . . लक-गौड (उसुअल् फ़िनल् फ्रसॆस्)
+देवरिगॆ काळ्गिरामनहळ्लि सिण-भागवनु . . . . . लक-गौड (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

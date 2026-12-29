@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(इब्)
+(Ib)
 
 नमस् तुङ्ग-&च्. ||
 

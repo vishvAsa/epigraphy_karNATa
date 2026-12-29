@@ -8,13 +8,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(थॆ फ़िर्स्त् त्wऒ लिनॆस् अरॆ गॊनॆ ; अन्द् थॆन् चॊमॆ उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्) तम्म तन्दॆ-ताय वारणासियल्
+(The first two lines are gone ; and then come usual imprecatory phrases) तम्म तन्दॆ-ताय वारणासियल्
 
 कॊन्द पापकॆ होहनु ऎन्दु कॊट्ट शासन स्वस्ति विजयाभ्युदय-शालिवाहन-शक-वरुष १४८४ नॆय
 
 दुर्मति-संवत्सरद श्रावण-शु १२ आ^ श्रीमन्... ... हाराजाधिराज राज-परमेश्वर... ... यर
 
-.. .. राज . . .. कर्तराद (रॆस्त् ऎफ़्फ़चॆद्)
+.. .. राज . . .. कर्तराद (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

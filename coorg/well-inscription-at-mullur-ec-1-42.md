@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 स्वस्ति श्री-गुणसेन-पण्डित-देवर् अगळिसिद नाग-वावि नकरद धर्म.
 
-(फ़िगुरॆ ऒफ़् अ चॊब्र)
+(Figure of a cobra)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

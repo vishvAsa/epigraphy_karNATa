@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-थेर्âणं भंयंत-(१) इ[ं]ददेवस हथि छ पुवदो हथिनं छ उपरिम्â हेथिम्â छ वेयिक्â द्âनं.
+थेराणं भंयंत-(१) इ[ं]ददेवस हथि च पुवदो हथिनं च उपरिमा हेथिमा च वेयिका दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

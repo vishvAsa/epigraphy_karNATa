@@ -32,7 +32,7 @@ unicode_script = "devanagari"
 
 आ-चन्द्रार्क्क-तारम्बरं सलुवन्तागि कॊट्ट सिला-सासन मङ्गळम् अहा श्री श्री ई-सासन-मर्य्यादियन् उ
 
-आवन् ऒब्बन् अळ्पिद (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+आवन् ऒब्बन् अळ्पिद (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

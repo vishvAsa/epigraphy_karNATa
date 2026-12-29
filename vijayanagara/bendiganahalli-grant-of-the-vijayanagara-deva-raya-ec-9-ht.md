@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 अवर सेनाधिपति सॊण्णय-नायकरु (ऒथॆर्स् नमॆद्) वॊळगाद हतु-हळ् ...... रवरु ......
 
-मित्यवागि दारॆयन् ऎऱदु कॊटॆवु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+मित्यवागि दारॆयन् ऎऱदु कॊटॆवु (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

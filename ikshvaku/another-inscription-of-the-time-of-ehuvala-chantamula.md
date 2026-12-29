@@ -8,13 +8,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . अक-सिरि-एहवल-छंतमूलस [स] . . . . .
+. . . अक-सिरि-एहवल-चंतमूलस [स] . . . . .
 
 . . . हेम . . . . दिव १० अरक-भडरकस . . . . .
 
 यति-समण-खंधिकतस कोड[रकस]
 
-[छ्हा]य-खंभो [।]
+[छा]य-खंभो [।]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

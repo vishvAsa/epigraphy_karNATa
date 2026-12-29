@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 मर.. विमानदिन् ऒय्यलु | सुर-लोक-प्राप्तर् आदर् ई-कलि-युगदॊळ् ||
 
-(उसुअल् फ़िनल् वॆर्सॆ) काम-मार
+(usual final verse) काम-मार
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

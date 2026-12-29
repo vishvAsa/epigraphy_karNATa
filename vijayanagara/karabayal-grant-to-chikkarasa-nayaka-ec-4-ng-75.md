@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 मग चिकरस-नायकरिगॆ दण्डिगॆ उम्बळ् कॊट ग्राम अरसिन अप्पणॆयिन्द बेळूर हॆबारुवरु सिदि-
 
-गौडग . . . वोवदु . . . . हागॆ कॊतरु (उसुअल् फ़िनल् फ्रसॆस्)
+गौडग . . . वोवदु . . . . हागॆ कॊतरु (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

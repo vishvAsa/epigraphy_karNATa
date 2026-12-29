@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 वॆच्च बिराड गौड-सेनबोव-आयगि᳙ररिगॆ कॊडुव उप्पु सहा ऎनिसि सर्वमान्यद शिला-शासन
 
-(उसुअल् इम्प्रॆचतिऒन्).
+(usual imprecation).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

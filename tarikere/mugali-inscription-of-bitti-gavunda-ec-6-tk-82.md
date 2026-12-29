@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 आदिवार-उत्तरायण-सङ्क्रान्ति-व्यतीपातदन्दु . . . . . . . . . . . . . . शिवालयकॆ कावलु बिट्ट . . . . . .
 
-. . . . . . . . (उसुअल् फ़िनल् फ्रसॆस्).
+. . . . . . . . (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

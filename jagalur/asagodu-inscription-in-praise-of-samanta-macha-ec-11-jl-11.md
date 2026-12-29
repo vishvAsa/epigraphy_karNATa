@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 गुणिये मान्यन् उदार . . . . दिननाथ |
 
-साहित्यदा कणि (फ़्रॊम् हॆरॆ थॆ इन्स्च्रिप्तिऒन् इस् मुच् दॆफ़चॆद्)
+साहित्यदा कणि (from here the inscription is muc defaced)
 
 उसुवर्-आदि . . न . . . . . . . . . . . . . . . . वन्द्यनॆ अ . . म सम्भु-स्वामियॊळ् अशेष . . . . . बरॆ सितग-
 
@@ -46,7 +46,7 @@ unicode_script = "devanagari"
 
 . . . . . . . . . . . . . इरुतिर्द्द् . . . . . . एम् विचित्रमो ||
 
-(स्तॊप्स् हॆरॆ).
+(stops here).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

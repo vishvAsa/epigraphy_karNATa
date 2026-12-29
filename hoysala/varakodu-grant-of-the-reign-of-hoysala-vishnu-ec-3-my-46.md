@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 .. लेश्वर द्वारवती-पुर-वराधीश्वर यादव-कुलाम्बर-द्युमणि .... न गेहम पडॆदु विष्णु-
 
-न्ड़्पन्-अडि नोडि मॆच्छि ताम् पूजॆगॆ कि ....
+नृपन्-अडि नोडि मॆच्छि ताम् पूजॆगॆ कि ....
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

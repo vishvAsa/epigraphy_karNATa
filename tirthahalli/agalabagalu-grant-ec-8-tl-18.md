@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 धर्मङ्गळ्गॆ स-हिर . . . . . . . न-धारा-पूर्वकव् आगि कॊट्ट जीर्णोद्धार-पुरस्सरवाद भू . . . . न
 
-दक्कॆ साक्षिगळु (उसुअल् फ़िनल् वॆर्सॆस्).
+दक्कॆ साक्षिगळु (usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

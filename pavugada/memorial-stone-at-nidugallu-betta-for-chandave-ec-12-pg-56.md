@@ -8,6 +8,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्री-मूल-सङ्घद वृषभसेन-भट्टारक-देवर गुड्ड वैस्यर रामि-सॆट्टियर मग बिमि-
+
+सॆट्टिय हॆण्डति चन्दवॆय निषिधि ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 śrī-Mūla-saṅghada Vṛṣabhasēna-bhaṭṭāraka-dēvara guḍḍa Vaisyara Rāmi-seṭṭiyara maga Bimi-
 
 seṭṭiya heṇḍati Candaveya niṣidhi ॥

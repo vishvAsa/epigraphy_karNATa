@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 . . . . . . . . . . . . . ऒन्दु भरण तोट इष्तुवनु . . डाडि दवस हॊन्नगॆ दान गण्डिगॆ मूलव् आगि
 
-बिट्ट पुर (उसुअल् फ़िनल् इम्प्रॆचतॊर्य् फ्रसॆस्) मङ्गळ महा श्री
+बिट्ट पुर (usual final imprecatory phrases) मङ्गळ महा श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

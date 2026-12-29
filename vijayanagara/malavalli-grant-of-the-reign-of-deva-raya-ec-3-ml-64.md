@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 माडिसि देवङ्गॆ . . . . . . नित्य-पडियु दीप-सेवॆ वस्त्र-धूप-पुष्पद कॊट्ट . . . . . . . . . . धारा-पूर्वक-
 
-वागि तम्मडि . . . . . (५ लिनॆस् फ़ॊल्लॊwइन्ग् चॊन्तैन् उसुअल् फल-स्तुति.)
+वागि तम्मडि . . . . . (5 lines following contain usual phala-stuti.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

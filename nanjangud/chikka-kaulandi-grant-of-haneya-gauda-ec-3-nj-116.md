@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 चन्द्रार्क्क-तारम्बरं सलुवन्तागि ऎऱॆद दायिग नारसिङ्ग-देवरु तम्म तन्दॆय माडिदरु
 
-मङ्गळम् अहा यी-दानदल्लि भागगारङ्ग् यिल्ल (उसुअल् फ़िनल् वॆर्सॆस्).
+मङ्गळम् अहा यी-दानदल्लि भागगारङ्ग् यिल्ल (usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

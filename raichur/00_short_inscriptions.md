@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री अप्पर-सņअ अर-वा.......
+श्री अप्पर-सण अर-वा.......
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 चॆनि-रामस्वामि-सेवॆगॆ सन्थे-बॆन्नूर सीतारामप्प-नायकरु यी-तिम्मापुरद-ग्रामवनु कॊट्ट-
 
-नू यॆन्दु हाकिसि-कॊट्ट शिला-शासन (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆ)
+नू यॆन्दु हाकिसि-कॊट्ट शिला-शासन (usual final phrases and verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

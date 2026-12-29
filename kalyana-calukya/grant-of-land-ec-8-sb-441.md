@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 बुधवार-सङ्क्रमणदन्दु कॆलिगुन्द हरॊपॆय-नाड .. य्यनु सोमण्णनु ग ग .. तूर्-ऒडॆयरु
 
-कॆरॆगॆ बि.. दम्म सिङ्ग .... .... दि मूरु-कम्म कॆयि स्थ .. (उसुअल् फ़िनल् फ्रसॆस्).
+कॆरॆगॆ बि.. दम्म सिङ्ग .... .... दि मूरु-कम्म कॆयि स्थ .. (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

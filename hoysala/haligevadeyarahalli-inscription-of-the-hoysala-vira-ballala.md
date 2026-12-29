@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 कोटैय-नाय्कन कुमाररु मयिलॆय-नायक बन्नॆय-नायक कुमार कोटैय-नायकनवरु
 
-कुक्कल-नाडन् आळुवल्लि आ-कुक्कल-नाड प्रभुव् इत्तनु (रॆस्त् ऎफ़्फ़चॆद्).
+कुक्कल-नाडन् आळुवल्लि आ-कुक्कल-नाड प्रभुव् इत्तनु (rest effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

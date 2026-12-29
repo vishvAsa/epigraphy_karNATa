@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 वीरभद्र-गौडर मग चन्न-गौडरु कॊट्टिद ससनद क्रमव् ऎन्तॆन्दरॆ ई-देवर कॊडिगॆगॆ
 
-(रॆस्त् ऎफ़्फ़चॆद्)
+(rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

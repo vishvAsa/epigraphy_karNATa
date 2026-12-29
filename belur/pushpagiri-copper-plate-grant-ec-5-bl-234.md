@@ -50,7 +50,7 @@ unicode_script = "devanagari"
 
 निरयो निलयस् तस्य भवेद् आ-चन्द्र-तारकं ॥ १ ॥
 
-(उसुअल् फ़िनल् वेर्से)
+(usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

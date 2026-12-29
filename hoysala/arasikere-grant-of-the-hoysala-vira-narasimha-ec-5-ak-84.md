@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 श्वर-देवर्ग्गॆ बड्डियिं देव-कार्य्य नडवन्तु भक्तरु धारा-पूर्व्वक
 
-कॊट्ट कुळ (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् गिफ़्त् wइथ् नमॆस् ऒफ़् दॊनॊर्स्)
+कॊट्ट कुळ (here follow details of gift with names of donors)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

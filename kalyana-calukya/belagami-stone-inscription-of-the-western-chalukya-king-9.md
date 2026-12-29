@@ -72,7 +72,7 @@ unicode_script = "devanagari"
 
 रकर कालं कर्च्चि धारा-पूर्व्वकं सर्ब्ब-नमस्यम् आगे बिट्ट बनवसे-नाड कम्पणं
 
-मुगुन्द-पन्नेरडर बऌय बाड कुन्दविगे १ (रेस्त् चोन्तैन्स् उसुअल् फ़िनल् फ्रसेस् अन्द् अ वेर्से).
+मुगुन्द-पन्नेरडर बऌय बाड कुन्दविगे १ (rest contains usual final phrases and a verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

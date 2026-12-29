@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 [स] करदरु-कुमारस [पस] .... भ[ड]नं
 
-पडितन[ं] छ्हय-खम्भो ॥
+पडितन[ं] छय-खम्भो ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

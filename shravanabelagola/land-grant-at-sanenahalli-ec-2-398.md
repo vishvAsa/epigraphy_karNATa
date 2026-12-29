@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . रिसि-दॅवगॆ बिट्ट दत्तिय गद्दॆय . . . . . . . . . न्नडॆत्ति कवि-सॆटियुम् म-
+. . रिसि-देवगॆ बिट्ट दत्तिय गद्दॆय . . . . . . . . . न्नडॆत्ति कवि-सॆटियुम् म-
 
-डन्â बिट गदॆ सलगॆ ऒन्दु कॊळग
+डना बिट गदॆ सलगॆ ऒन्दु कॊळग
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

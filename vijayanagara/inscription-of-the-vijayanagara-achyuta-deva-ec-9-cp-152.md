@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 वीरापुरव् ऎम्ब-ग्रामवव् ई-ग्रामवम् प्रतिष्ठॆयम् माडिसि आ-वीरापुरक्कॆ सलुव चतुस्-सीमॆ-विव-
 
-र (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् बॊउन्दरिऎस्) ......
+ra (here follow details of boundaries) ......
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

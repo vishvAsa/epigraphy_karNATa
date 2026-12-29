@@ -117,7 +117,7 @@ Discus (?), moon & star and Conch (?) ⟨1⟩ parīdhāvi ⟨2⟩ saṁvvatsara 
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) वसिस्ह्ठु[कोडलि]— (२) किछ्छिन ठावु |
+(१) वसिष्ठु[कोडलि]— (२) किच्चिन ठावु |
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -159,7 +159,7 @@ Discus (?), moon & star and Conch (?) ⟨1⟩ parīdhāvi ⟨2⟩ saṁvvatsara 
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अग्निदेवुंडु | ड़िस्ह्यश्ड़िंग्गुंडु ॥
+अग्निदेवुंडु | ऋस्ह्यशृंग्गुंडु ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -299,7 +299,7 @@ Maṃddara || [Kaikayi] ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पुत्रकामेस्ह्टिकिस्ह् दॆछ्छिन अश्वं ॥
+पुत्रकामेष्टिकिष् दॆच्चिन अश्वं ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -313,7 +313,7 @@ Putrakāmēshṭikish dechchina aśvaṃ [||*]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पायसं पंछ्छि यिछ्छिन ठावु ॥
+पायसं पंच्चि यिच्चिन ठावु ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -439,7 +439,7 @@ Rāmabhadruḍu [||*]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) पुत्रकामेस्ह्टिकि वछ्छिन ब्रा- (२) ह्म[णु*]लु ||
+(१) पुत्रकामेष्टिकि वच्चिन ब्रा- (२) ह्म[णु*]लु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -453,7 +453,7 @@ Rāmabhadruḍu [||*]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) पुत्रकामे- (२) स्ह्टिकि दॆछ्छिन (३) धेनुवुलु ||
+(१) पुत्रकामे- (२) ष्टिकि दॆच्चिन (३) धेनुवुलु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -467,7 +467,7 @@ Rāmabhadruḍu [||*]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) रावणुंडु-सी (२) तनु दोंग बो- (३) [व] वछ्छिन ठावु ||
+(१) रावणुंडु-सी (२) तनु दोंग बो- (३) [व] वच्चिन ठावु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -523,7 +523,7 @@ Vasishṭhu[ḍu | *] Daśarathuṃḍu [ | *]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) तन सॊम्̄मुलु [वसि?]स्ह्ठुनि कॊ- (२) मारुनिकि यिछ्छिन ठावु ||
+(१) तन सॊम्̄मुलु [वसि?]ष्ठुनि कॊ- (२) मारुनिकि यिच्चिन ठावु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -593,7 +593,7 @@ Vasishṭhu[ḍu | *] Daśarathuṃḍu [ | *]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) कौ(कौ)सल्या आरतुलु दॆछ्छिन (२) ठावु ||
+(१) कौ(कौ)सल्या आरतुलु दॆच्चिन (२) ठावु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -607,7 +607,7 @@ Vasishṭhu[ḍu | *] Daśarathuṃḍu [ | *]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) कौ(कौ)सल्या-नगरिकि रघुप (२) ति वछ्छिन ठावु ||
+(१) कौ(कौ)सल्या-नगरिकि रघुप (२) ति वच्चिन ठावु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -635,7 +635,7 @@ Vasishṭhu[ḍu | *] Daśarathuṃḍu [ | *]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) कैक[यि*] नार-छीरलु इछ्छिन ठा (२) वु ॥
+(१) कैक[यि*] नार-चीरलु इच्चिन ठा (२) वु ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -649,7 +649,7 @@ Vasishṭhu[ḍu | *] Daśarathuṃḍu [ | *]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) सुमंत्[र्*]उनितो दशरथुडु (२) [योछिं]छिन ठावु ॥
+(१) सुमंत्[र्*]उनितो दशरथुडु (२) [योचिं]चिन ठावु ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -691,7 +691,7 @@ Vasishṭhu[ḍu | *] Daśarathuṃḍu [ | *]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) सुमंत्[र्*]उंडु रामछं- (२) द्रुनिनि बिलुछुक वछ्छि- (३) न ठावु ||
+(१) सुमंत्[र्*]उंडु रामचं- (२) द्रुनिनि बिलुचुक वच्चि- (३) न ठावु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -705,7 +705,7 @@ Vasishṭhu[ḍu | *] Daśarathuṃḍu [ | *]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) सुमंत्[र्*]उंडु [दशरथुनि बि]- (२) लुव वछ्छिन ठावु ||
+(१) सुमंत्[र्*]उंडु [दशरथुनि बि]- (२) लुव वच्चिन ठावु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -733,7 +733,7 @@ Vasishṭhu[ḍu | *] Daśarathuṃḍu [ | *]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) रामुंडु मुनुलकु अ- (२) भयं इछ्छिन ठावु ||
+(१) रामुंडु मुनुलकु अ- (२) भयं इच्चिन ठावु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -775,7 +775,7 @@ Vasishṭhu[ḍu | *] Daśarathuṃḍu [ | *]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) गॆलिछि लक्स्ह्मणुनि छेतिकि विल्लु (२) यिछ्छिन ठावु ॥
+(१) गॆलिचि लक्ष्मणुनि चेतिकि विल्लु (२) यिच्चिन ठावु ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1237,7 +1237,7 @@ Sugrīvuṁḍu ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) ड़िस्ह्यामुख-पर्व्व(व)तं मी- (२) [द] सुग्रीवुंडु [इइ*]
+(१) ऋस्ह्यामुख-पर्व्व(व)तं मी- (२) [द] सुग्रीवुंडु [इइ*]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1251,7 +1251,7 @@ Sugrīvuṁḍu ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) सुग्रीवुंनि पिलुव व- (२) छ्छिन ठा[वु.]
+(१) सुग्रीवुंनि पिलुव व- (२) च्चिन ठा[वु.]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1349,7 +1349,7 @@ Sugrīvuṁḍu ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) विलंलुं (२) सुग्री- (३) वुंडु कू- (४) र्छ्छुक वछ्छि- (५) न ठावु [|| *]
+(१) विलंलुं (२) सुग्री- (३) वुंडु कू- (४) र्च्चुक वच्चि- (५) न ठावु [|| *]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1377,7 +1377,7 @@ Sugrīvuṁḍu ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) श्री-रामछंद्रु हनु- (२) मंत्तु छेतिकि मुद्र- (३) वुंगरं यिछ्छिन ठावु [|| *]
+(१) श्री-रामचंद्रु हनु- (२) मंत्तु चेतिकि मुद्र- (३) वुंगरं यिच्चिन ठावु [|| *]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1405,7 +1405,7 @@ Sugrīvuṁḍu ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) गजि. [मा]लि- (२) क यिछ्छिन ठा- (३) वु [|| *]
+(१) गजि. [मा]लि- (२) क यिच्चिन ठा- (३) वु [|| *]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1433,7 +1433,7 @@ Sugrīvuṁḍu ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) अंग्गद-सुग्रीवुलु वा- (२) [लि]नि दहिंछ्छिन ठावु [|| *]
+(१) अंग्गद-सुग्रीवुलु वा- (२) [लि]नि दहिंच्चिन ठावु [|| *]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 अप्पन हॆसरिनलि वीर-स्तम्बव प्रतिष्टॆय निलिसि यी-कम्बव माडिद बोगोजङ्गॆ पुलुसुमामिडिय
 
-कॆड़ॆय . . कॊट्ठलि . . . . . . . . . . .
+कॆऱॆय . . कॊट्ठलि . . . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

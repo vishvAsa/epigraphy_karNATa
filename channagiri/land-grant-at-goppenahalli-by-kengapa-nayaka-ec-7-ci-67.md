@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कॆङ्गप-न्âयक दॊम्बर कॆङ्गपगॆ कॊट उरु ब्ûमि छन्द्रन् इऱुऊदु (उसुअल् इम्प्रॆचतॊर्य्
+कॆङ्गप-नायक दॊम्बर कॆङ्गपगॆ कॊट उरु बूमि छन्द्रन् इऱुऊदु (उसुअल् इम्प्रॆचतॊर्य्
 
-फ्रसॆस्).
+phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

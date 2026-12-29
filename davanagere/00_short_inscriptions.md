@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कॉणङ्गय भक्तियिन्द âयॆद ३ कं बिट्टम् गजं ५२ तमदु गदॆ मङ्गळ
+कोणङ्गय भक्तियिन्द आयॆद ३ कं बिट्टम् गजं ५२ तमदु गदॆ मङ्गळ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 कयनवरु सोलुर .. . ... सीमॆय मदुवॆय सुङ्कवनु बिट्ट समय-धर्मकॆ (उसुअल् फ़िनल् इम्प्रॆ-
 
-चतॊर्य् फ्रसॆस्)
+catory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 नैवेद्यके ग .... दिन समर्पिसुवदके कोट्ट ग ........ चऌए-मरद होलव . धर्मक्के
 
-(उसुअल् इम्प्रेचतोर्य् फ्रसेस्).
+(usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

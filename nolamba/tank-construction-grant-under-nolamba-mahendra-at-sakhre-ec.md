@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री महेन्द्रम् प्ड़्थुवी-राज्यम् गॆयॆ मऱुगऱॆयर् चित्तप्प कॆऱॆयन् कट्टिसि (हॆरॆ फ़ॊल्लॊw दॆतैल्स्
+स्वस्ति श्री महेन्द्रम् पृथुवी-राज्यम् गॆयॆ मऱुगऱॆयर् चित्तप्प कॆऱॆयन् कट्टिसि (हॆरॆ फ़ॊल्लॊw दॆतैल्स्
 
-& उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+& usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

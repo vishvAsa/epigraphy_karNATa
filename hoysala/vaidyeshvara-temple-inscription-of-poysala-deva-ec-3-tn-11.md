@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पोशळ-देवार् प्ड़्थिवी-राज्यम् पण्णि अरुळानिऱ्क मुडि-कॊण्ड . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+पोशळ-देवार् पृथिवी-राज्यम् पण्णि अरुळानिऱ्क मुडि-कॊण्ड . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

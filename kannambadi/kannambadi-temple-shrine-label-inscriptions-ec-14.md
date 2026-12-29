@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(सोउथ् वेरन्दह्)—
+(South verandah)—
 
 श्री-सरस्वति
 
@@ -40,7 +40,7 @@ unicode_script = "devanagari"
 
 श्री-बौद्ध
 
-श्री-कल्कि (wएस्त् वेरन्दह्)--
+श्री-कल्कि (West verandah)--
 
 श्री-केशव
 
@@ -64,7 +64,7 @@ unicode_script = "devanagari"
 
 श्री-पद्मनाभ
 
-श्री-दामोदर (नोर्थ् वेरन्दह्)—
+श्री-दामोदर (North verandah)—
 
 श्री-सङ्कर्षण
 

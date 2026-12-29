@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-....... कॊङ्गणि प्रिथिवि-र्âज्यं गॆयुत्तिरॆ......... कॊट्टॉर् (इम्प्रॆचतॊर्य् फ्रसॆस्)
+....... कॊङ्गणि प्रिथिवि-राज्यं गॆयुत्तिरॆ......... कॊट्टोर् (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 राज्योदयद सर्वधारि-संवत्सरद .. .... ५ गुरुवारदन्दु श्रीमन्-नाळ्-प्रभु-गडसर्प्प
 
-तरवूर हडवळ ....... (रॆस्त् ऎफ़्फ़चॆद्).
+तरवूर हडवळ ....... (rest effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

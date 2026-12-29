@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 प्राकु कॆरे-कोडि-वडदु-यिद्दलि गौड-रेवण्ण चिग-हलगैन रामैय्य महन्तॆय्य मूरु-मन्दि
 
-यी-कॆरे-कोडि वडुव कट्टिसलागि कॊडगि हाकिकॊट्टदु (हॆरॆ फ़ॊल्लॊw दॆतैल्स्).
+यी-कॆरे-कोडि वडुव कट्टिसलागि कॊडगि हाकिकॊट्टदु (here follow details).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

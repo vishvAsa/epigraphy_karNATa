@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 ..मुम्मडि-तम्मे-गौण्डरु समर्पिसिद कॆम्पापुर यिदकॆ तपिदरॆ
 
-मात्ड़्-द्रोह
+मातृ-द्रोह
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

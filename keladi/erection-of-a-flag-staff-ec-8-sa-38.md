@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+नमस् तुङ्ग-&च्. ॥
+
+............... शिवप्प-नायकरु ...... र्म्मदिन्द राज्य-परिपालनॆय माडुत शालिवाहन-
+
+शक-वरुष १६०३ नॆय दुर्म्मति-संवत्सरद वयिशाख-शु ७ यु गुरुवार बॊक्कसद सिद्द-
+
+बसप्पय्यनवर मुखान्त्र प्रतिष्ठॆय माडिसिद ध्वज-स्तम्भद सेवॆ । ......
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 namas tuṅga-&c. ॥
 
 ............... Śivappa-Nāyakaru ...... rmmadinda rājya-paripālaneya māḍuta Śālivāhana-

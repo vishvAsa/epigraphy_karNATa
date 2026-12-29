@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 सङ्कथा-विनोददिम् राज्यम् गॆय्युत्त् इरलु देवर तङ्गॆ श्रीमतु सावियब्ब्-अरसियरु काल-गॆय्द् अन्दु
 
-महा-सिदायद लकण्णगॆ मूरु-राय जटि (रॆस्त् ऎफ़्फ़चॆद्)
+महा-सिदायद लकण्णगॆ मूरु-राय जटि (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

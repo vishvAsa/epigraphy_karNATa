@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 वीर्य-नागय्य-नायकर मग. .................... माडिद कम्ब यी-कम्ब ....
 
-................ (उसुअल् इम्प्रॆचतिऒन्)
+................ (usual imprecation)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 स्वस्ति श्री विण्णुगो. . सर् आळॆ कॊळत्तूरम् पॆरमॆण्ड मगम् मॊदयर्स्स
 
-नॆमलद तॊरॆ गॊळुळ् इड़्दु स्वर्ग्गाल . . .
+नॆमलद तॊरॆ गॊळुळ् इऋदु स्वर्ग्गाल . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

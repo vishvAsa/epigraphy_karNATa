@@ -48,7 +48,7 @@ ta .......... (names &c. of vrittidars and details of gift).
 
 आदित्य-चन्द्राव् &च्. ॥
 
-(उसुअल् फ़िनल् वेर्सेस् अन्द् फ्रसेस्) नरसपगऌअ-वोप... ...श्री-विठल.........
+(usual final verses and phrases) नरसपगऌअ-वोप... ...श्री-विठल.........
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

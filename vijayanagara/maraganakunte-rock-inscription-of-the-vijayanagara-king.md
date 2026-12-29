@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 यी-ग्रामं सर्वमान्य-अग्रहारङ्गानु धार पासि यिच्चि वेयिञ्चिन शिला-
 
-शासनं (उसुअल् फ़िनल् फ्रसॆस्)
+शासनं (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

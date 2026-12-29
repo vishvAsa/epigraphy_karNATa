@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 हलग-सॆट्टियर अनुमतदिन्द भण्डिय बसवण्ण-नायकरु स-हिरण्योदक-दान-धारा-पूर्व्व-
 
-कवागि समर्पिस्त शिला-शासन (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस् & वॆर्सॆ)
+कवागि समर्पिस्त शिला-शासन (usual imprecatory phrases & verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वाग्-अर्त्थाव् इव सम्प्ड़्क्तौ वाग्-अर्त्थ-प्रतिपत्तये |
+वाग्-अर्त्थाव् इव सम्पृक्तौ वाग्-अर्त्थ-प्रतिपत्तये |
 
 जगतः पितरौ वन्दे पार्व्वती-परमेश्वरौ ||
 
@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 ऎऱहर त . . तमं . . . . आ-बालि-अरसन मुन्तॆ ... ऎर्द्दु बिळल् अवन बण्टतनकॆ बॆळरसं कॊट्ट
 
-(उसुअल् फ़िनल् फ्रसॆस्).
+(usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

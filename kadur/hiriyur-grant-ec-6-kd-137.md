@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 चट्ट-गवुड माक-गवुड कल्लि-देवर हम्प-जीय सोमनाथ-देवर सोम-जीयगळु आ-देव-भू-
 
-मियॊळगॆ कलुकुट्टिग-मडियोजगॆ धारा-पूर्व्वकवागि कॊट्ट दत्ति (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् थॆ गिफ़्त्)
+मियॊळगॆ कलुकुट्टिग-मडियोजगॆ धारा-पूर्व्वकवागि कॊट्ट दत्ति (here follow details of the gift)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+नमस् तुङ्ग-&च्. ॥
+
+.... म् अस्तु स्वस्ति श्री जयाभ्युदय-*शालिवाहन-सक-वरुश १५.. हेमळम्बि-संवत्सरद मार्ग-
+
+सिर .... श्रीमतु... .. महारायर कार्यकॆ कर्तराद.... देव-ब्राह्मण.. .. ...
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 namas tuṅga-&c. ॥
 
 .... m astu svasti śrī jayābhyudaya-*Śālivāhana-saka-varuśa 15.. Hēmaḷambi-saṁvatsarada Mārga-

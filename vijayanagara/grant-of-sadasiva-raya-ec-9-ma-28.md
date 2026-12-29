@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 अदलि नरसिङ्ग-रायर कालदलि सोलूर बसप-नाय्करू ...... प्रकार सर्वमान्यवागि कॊट पर ..
 
-.. ईग निमगॆ नाउ सर्व्वमान्यवागि कॊट्टॆउ (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆ)
+.. ईग निमगॆ नाउ सर्व्वमान्यवागि कॊट्टॆउ (usual final phrases and verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

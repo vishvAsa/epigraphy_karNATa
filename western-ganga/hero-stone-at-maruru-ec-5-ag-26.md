@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 पित शिवय्यं . . तम्म् . तद्दय्य . . सेनॆ कादि सत्तॊडॆ अवर मक्कळ् . कल्नाट्टु
 
-गॊट्टर् (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+गॊट्टर् (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 ऎन् . . दरॆ चिक-मागरवळ्ळ्गॆ सलुव आयकटिनॊळगॆ ग १ वरह ४ ख ३ मूरु सॊळगॆ गदॆ स
 
-अम्ड़्त-पडिगॆ कॊटॆउ ऎन्दु बरद शिला-शासन.
+अमृत-पडिगॆ कॊटॆउ ऎन्दु बरद शिला-शासन.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

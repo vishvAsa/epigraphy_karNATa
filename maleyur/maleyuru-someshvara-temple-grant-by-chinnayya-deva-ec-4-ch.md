@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्रीमत्-शक-वरुष १३५८ राक्षस-सं । आषाढ-शु १० यल्लु श्रीपर्व्वतद भिक्षार्त्थि-
+
+वॊडॆयरवर आज्ञाधारकरुम् अप्प चिन्नय्य-देवरवरु मलॆयूर श्री-सोमनाथ-देवर नन्दा-
+
+दीपक्कॆ अल्लिय स्थानिक सोमादित्यर . . . . . . . . . आगि काणिकॆ . . . . . . . . अन्याय . . . . . . . . . . . गाणिकॆयू
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . सर्व्वमान्यव् आगि बिट्टु कॊट्ट . . . . . . . . . . .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svasti śrīmat-Śaka-varuṣa 1358 Rākṣasa-saṃ । Āṣāḍha-śu 10 yallu Śrīparvvatada Bhikṣārtthi-
 
 Voḍeyaravara ājñādhārakarum appa Cinnayya-Dēvaravaru Maleyūra śrī-Sōmanātha-dēvara nandā-

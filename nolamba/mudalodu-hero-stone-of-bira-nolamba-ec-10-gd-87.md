@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति šरी ......विक्कप-गण्ड बीर-नॊळम्बन राज्यदॊळ्........
+स्वस्ति श्री ......विक्कप-गण्ड बीर-नॊळम्बन राज्यदॊळ्........
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

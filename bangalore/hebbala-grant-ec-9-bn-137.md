@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 समुद्रद कॆरॆय कॆळगॆ .... कट्टिद अणॆय कॆळगॆ ऽ १० अन्तु ख १ गद्दॆयनु धारॆयन् ऎऱदु
 
-कॊट्टॆव् आगि (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+कॊट्टॆव् आगि (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

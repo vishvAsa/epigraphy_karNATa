@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्रीमद्-रम्ये शकाब्दे नग-निधि-रस-भू-गण्यमाने जयाख्ये
+
+द्वादश्यां सुक्ल-पक्षे नभसि गुरु-दिने चाम-राजे नृपाले ।
+
+शासत्य् उर्वीं नवाब-प्रवर-बहदरे हैदर्-अल्य्-आख्य-भूपे
+
+प्रासादं केशवस्य स्थिर-कलश-युतं नञ्जयार्यो व्यतानीत् १६९७ ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śrīmad-ramye Śakābde naga-nidhi-rasa-bhū-gaṇyamāne Jayākhye
 
 dvādaśyāṁ sukla-pakṣe Nabhasi Guru-dine Cāma-Rāje nṛpāle ।

@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 श्री-वीर-नरसिंहपुरवाद आतकूर श्री-केशव-देवरु ...... नवाद ... मण्ट... मुख-प . . . .
 
-र-सहितवागि . . . . द साविरद (रॆस्त् ऎफ़्फ़चॆद्)
+र-सहितवागि . . . . द साविरद (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-०१. (रञो) महाखतपस सामि नहपानस ०२. (आ) मात्यस वछ्हसगोतस अयमस ०३. (दे) यधम छ (पो)ढि मतपो छ पुञथय वसे ४६ कतो
+०१. (रञो) महाखतपस सामि नहपानस ०२. (आ) मात्यस वछसगोतस अयमस ०३. (दे) यधम च (पो)ढि मतपो च पुञथय वसे ४६ कतो
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

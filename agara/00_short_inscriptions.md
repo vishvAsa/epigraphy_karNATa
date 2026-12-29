@@ -52,6 +52,11 @@ svasti śrī Madhusūdan vaicca tirunandā-viḷakku o [n] ṟu ga 3.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+. तिरुनल्लुळान् पिच्चन्-देवन् इट्ट [वि] ळक्कॊऩ्ऱु ५५ । । ।
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 . Tirunalluḷân Pichchan-dêvan iṭṭa [vi] ḷakkoṉṟu 55 । । ।
 </details>
 
@@ -167,7 +172,7 @@ nantāviḷike oṉṟu.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-शुन्कत्तिल् छ्छॆल्लर् त्ûण्.
+शुन्कत्तिल् च्चॆल्लर् तूण्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -181,7 +186,7 @@ nantāviḷike oṉṟu.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वॅदकॊम्पुरथु वरदर् त्ûण्.
+वेदकॊम्पुरथु वरदर् तूण्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

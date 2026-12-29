@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 अन मग बम्मो-जीय.. कुळ बळ्गॆलसव् अलदॆ २७ गद्याण हॊन्नन् इक्किसि शिवाल्यव कट्टिसिद (उसुअल्
 
-फ़िनल् फ्रसॆस्).
+final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

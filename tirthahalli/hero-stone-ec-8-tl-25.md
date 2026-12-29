@@ -38,7 +38,7 @@ unicode_script = "devanagari"
 
 उयिदर् आ-सिरियम हॊय्स .. यि हॊय्सय्यन बीरगल्लिन्गॆ .. ळ्चनबयललु आ-हॊय्सयन तम्म
 
-जक्कॆयन सलगॆ ऒन्द बॆदॆय कॆय्य बिट्टनु || (उसुअल् फ़िनल् फ्रसॆस्).
+जक्कॆयन सलगॆ ऒन्द बॆदॆय कॆय्य बिट्टनु || (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

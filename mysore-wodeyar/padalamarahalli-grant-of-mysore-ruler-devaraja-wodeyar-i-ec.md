@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 नडसुवद ...... वं कॊसराय-स्थळकॆ सलुव मरिहळ्ळ्-ग्रामवनु स-हिरण्योदक-दान-धारा-
 
-पूर्व्वकवागि कॊडसिद ...... (हॆरॆ फ़ॊल्लॊw उसुअल् फ़िनल् वॆर्सॆस्).
+पूर्व्वकवागि कॊडसिद ...... (here follow usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

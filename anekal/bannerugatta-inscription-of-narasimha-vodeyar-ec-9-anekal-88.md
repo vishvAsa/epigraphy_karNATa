@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 रम् अरि-राय-विबाड बासॆगॆ-तप्पुव-रायर-गण्ड श्री-तिरमण-रायन कुमार नारसिंह-वॊडॆ-
 
-यरु प्ड़्थिवी-साम्ब्राज्यम् गॆयु (रॆस्त् इल्लॆगिब्लॆ)
+यरु पृथिवी-साम्ब्राज्यम् गॆयु (rest illegible)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

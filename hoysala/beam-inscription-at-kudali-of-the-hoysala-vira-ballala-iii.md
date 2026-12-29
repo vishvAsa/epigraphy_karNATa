@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 आगुव चिक्क-कूडलिय हनसवाडिय पूर्व्वाय अपूर्व्वाय अळुय् अन्याय येनू यिल्ल् ऎन्दु धारा-पूर्-
 
-व्वक माडिद धर्म्म (उसुअल् फ़िनल् वॆर्सॆ)
+व्वक माडिद धर्म्म (usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

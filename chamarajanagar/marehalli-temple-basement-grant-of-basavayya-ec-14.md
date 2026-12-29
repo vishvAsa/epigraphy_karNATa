@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 portion is enclosed in the structure.)
 
-(ऎअस्त्)
+(East)
 
 ivara-va (Further portion is enclosed in the structure.)
 </details>

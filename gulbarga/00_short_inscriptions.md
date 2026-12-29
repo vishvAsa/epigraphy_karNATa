@@ -80,7 +80,7 @@ Akha[pa]talikāya tarasaya Vamasa[cha].
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हरिणेय जरवतेय.
+छरिणेय जरवतेय.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -388,7 +388,7 @@ bhōgatasa Putasa yaraha.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हरिणेयस[ओ].
+छरिणेयस[ओ].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -458,7 +458,7 @@ nākasa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-तरस लछ्छ्हियए.
+तरस लच्छियए.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -920,7 +920,7 @@ Akathiṇibiyākaraya Bhojasa deya dhama sasa..........
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-.... लछ्हिनिकाय....
+.... लछिनिकाय....
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -976,7 +976,7 @@ Akathiṇibiyākaraya Bhojasa deya dhama sasa..........
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-राजामछस गगनकस भारियाय राजामछय रामसिरिय.
+राजामचस गगनकस भारियाय राजामचय रामसिरिय.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1032,7 +1032,7 @@ Somanami.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कलकस छ्हय प[टिमा] ( सन्स्क्रित् : कलकस्य छ्हाया-प्रतिमा )
+कलकस छय प[टिमा] ( सन्स्क्रित् : कलकस्य छाया-प्रतिमा )
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1130,7 +1130,7 @@ vāṇiyasa Khadaṇasa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-य छ्हातय.
+य छातय.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1158,7 +1158,7 @@ Ma[gā]lasa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-लिनेस् १. राजा मवसगगनकस भरियाय. २. राजा मवछ्छ रामसेरय.
+लिनेस् १. राजा मवसगगनकस भरियाय. २. राजा मवच्च रामसेरय.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

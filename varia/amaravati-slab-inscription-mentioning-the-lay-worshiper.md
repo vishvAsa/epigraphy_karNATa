@@ -10,11 +10,11 @@ unicode_script = "devanagari"
 
 सिधं ॥ नमो भगपतो लोगतिछेस
 
-धंञकटक्âसं उपसकस
+धंञकटकासं उपसकस
 
 गोदिपुतस बुधरखितस घरनिय(ं?)
 
-छ पदुम्âय पुसछहघस बुधि, &च्.
+छ पदुमाय पुसछहघस बुधि, &च्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

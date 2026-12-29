@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 स्वस्ति श्री जयाभ्युदय-शालिवाहन-शक-वरुष १६८५ नॆय स्वभानु-सम्वत्सरद . . . . . . . . . .
 
-. . . . . . . . . लकण्ण-नायक (रॆस्त् ऎफ़्फ़चॆद्).
+. . . . . . . . . लकण्ण-नायक (rest effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

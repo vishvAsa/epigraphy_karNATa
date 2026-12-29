@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+शुभम् अस्तु
+
+हरेर् लीला-वराहस्य दंष्ट्रा-दण्डस् स पातु वः ।
+
+हेमाद्रि .... ... .. ॥
+
+... . याभ्युदय-शाळ्वाहन-शक-वरुष सा १४७४ नॆय परिधा .. .. .. .. .. .. दलु श्रीमन्-
+
+महाराजाधिराज राज-परमेश्वर श्री-वीर-सदा .. .. .. .. पृथ्वी-साम्राज्यम् गैउत्तिरलु (stops here).
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 śubham astu
 
 Harēr līlā-varāhasya daṃṣṭrā-daṇḍas sa pātu vaḥ ।

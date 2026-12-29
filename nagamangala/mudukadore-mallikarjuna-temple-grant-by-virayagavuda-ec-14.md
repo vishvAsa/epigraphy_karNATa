@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 रवुद्रि-संवत्सरद आसाड शु ५ सो लु श्री मलिकार्जुन-देवरिगॆ अभिषेककॆ
 
-नयिवेद्य अघणि दण्डॆ यिदकॆ त्ẹलनूर वीरयगवुड कॊट हॊल
+नयिवेद्य अघणि दण्डॆ यिदकॆ तॆलनूर वीरयगवुड कॊट हॊल
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

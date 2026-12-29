@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+॥ बालनञ्जराजेश्वर ॥
+
+(ऒन् थॆ ब्रस्स् दॊऒर्-फ़्रमॆ ऒफ़् थॆ समॆ ष्रिनॆ.)
+
+चामराजनगरदल्लि चिक्कबुद्दियवर हॆसरिनिन्द प्रतिष्ठितराद बाल-
+
+नञ्जराजेश्वर-देवस्थानक्कॆ समुख-तॊट्टि-गुरिकार मरिमल्लप्पनिन्द हित्ताळॆ-
+
+चौकौट्टु गुबी-कद-सहित माडिशि वप्पिशिद निलुविन सेवार्थ ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 ॥ Bālanañjarājēśvara ॥
 
 (On the brass door-frame of the same ṣrine.)

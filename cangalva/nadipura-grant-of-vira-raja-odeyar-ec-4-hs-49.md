@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 . . . . सक-वर्ष १४८५ नॆ . . . . . . संवत्सरद चयित्र . . . . . . श्ऱीगिरि-अन्नदानि . . . . . नाड महा
 
-वीर-राज-ऒडॆ . . . . . . . . . कल्लु नट्टु कॊट्ट . . . . . (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+वीर-राज-ऒडॆ . . . . . . . . . कल्लु नट्टु कॊट्ट . . . . . (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

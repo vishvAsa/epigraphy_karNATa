@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-दुन्दुबि-संवत्सरद म्âर्गशिर-शु ......... लु सुगुट्ûर तम्मॆ-गौण्डरु ........... करपहळ्ळि
+दुन्दुबि-संवत्सरद मार्गशिर-शु ......... लु सुगुटूर तम्मॆ-गौण्डरु ........... करपहळ्ळि
 
-(रॆस्त् इल्लॆगिब्लॆ).
+(rest illegible).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

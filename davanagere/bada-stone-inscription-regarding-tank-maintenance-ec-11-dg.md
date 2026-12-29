@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 आवुद्-ऒन्दु-प्रायश्चित्त दण्ड-दोष तवुकुरि तवुदायस तिप्पॆ-सुङ्कव् इनितुं कॆरॆय-भम्ळ्गॆ बिट्ट
 
-धर्म्म (उसुअल् फ़िनल् फ्रसॆस्)
+dharmma (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

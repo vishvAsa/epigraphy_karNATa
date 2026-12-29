@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री भिवॊम्म कूराळ्गद आळरॊळॆ कॊणमिरु गङ्ग दुरदुल् दुग्गमारर पडॆ ऒट्ट ऎड़्दु बिळ्द
+स्वस्ति श्री भिवॊम्म कूराळ्गद आळरॊळॆ कॊणमिरु गङ्ग दुरदुल् दुग्गमारर पडॆ ऒट्ट ऎऋदु बिळ्द
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

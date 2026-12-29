@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 य्कन तम्म जक्कॆय-नाय्कनु आ-काळदलि कादि समॆय-माडि बिदन् आगि नागॆय-नाय्कङ्गॆ कॊट्ट
 
-नॆत्तरु-कॊडगि (हॆरॆ फ़ॊल्लॊw दॆतैल्स्) चन्द्र-सूरिर् उळ्ळन्नकं (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+नॆत्तरु-कॊडगि (here follow details) चन्द्र-सूरिर् उळ्ळन्नकं (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

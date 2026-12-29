@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(सॊउथ् फ़चॆ.)
+(South face.)
 
 श्री-गॊम्मट-जिनपाग्रद चागद कम्बक्कॆ यक्षणं माडिसिदं
 

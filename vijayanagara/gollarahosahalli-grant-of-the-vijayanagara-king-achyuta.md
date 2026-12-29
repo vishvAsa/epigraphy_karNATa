@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्रीमतु-महा-मण्डलेश्वर पॊय्सळन महा-प्रधानि सन्धि-विग्रहि
+
+चावुण्ड-राजन पुत्र मादि-राजनु जिन-देवनु दण्डनायकर् त्तॆय्लपैयनु
+
+अन्तु तम्मुट मुवरु देशवाणियन् आर्द्द रायगट्ट-वॊळगागि कॆरॆयु देगुल-
+
+मुव माडिसिद द्विज-कुळ-तिळक ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti śrīmatu-mahā-maṇḍalēśvara Poysaḷana mahā-pradhāni sandhi-vigrahi
 
 Cāvuṇḍa-Rājana putra Mādi-Rājanu Jina-Dēvanu daṇḍanāyakar Tteylapaiyanu

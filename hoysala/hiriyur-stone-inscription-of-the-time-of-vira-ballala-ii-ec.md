@@ -40,7 +40,7 @@ unicode_script = "devanagari"
 
 ऊरिन्द बडगलु कॆरॆयं कट्टिसिदं देवालयवं ऎत्तिसिदं आ-धर्म्मवं प्रतिपाळ्सुत्त् इर्दं
 
-मङ्गळ्म् अहा श्री श्री (उसुअल् फ़िनल् वॆर्सॆस्)
+मङ्गळ्म् अहा श्री श्री (usual final verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

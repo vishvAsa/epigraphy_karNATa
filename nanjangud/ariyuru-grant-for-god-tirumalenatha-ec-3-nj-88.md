@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 . . . . . . देव-देवोत्तम तिरुमलॆनाथ-देवरिगॆ श्री-कार्य्यक्कॆ मुळ्ळूरलि चॆन्नजय्यनू अळ्यूर-
 
-ग्रामवनू सर्व्व-मान्यवागि कॊट्टॆवु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+ग्रामवनू सर्व्व-मान्यवागि कॊट्टॆवु (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

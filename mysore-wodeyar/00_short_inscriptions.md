@@ -95,7 +95,7 @@ The kalyâṇi or pond of Chikkadêva-Râjêndra-mahâsvâmi.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-शालिवाहन-शक-वर्षङ्गळु १७५८ श्री-क्ड़्ष्ण-राज-वडॆयरवर धर्म्म
+शालिवाहन-शक-वर्षङ्गळु १७५८ श्री-कृष्ण-राज-वडॆयरवर धर्म्म
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -184,6 +184,17 @@ Krishṇa Râja-Vaḍeyar's work of merit.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+चामराजनगरदल्लि चन्द्रविलास-सन्निधानद पुट्टतायम्मण्णियवर
+
+हॆसरिनिन्द प्रतिष्ठितराद बालकॆम्पद्यावाजेश्वर-देवस्थानक्कॆ आळ्द-महा-
+
+स्वामियवरिन्द हित्ताळॆ-चौकत्तु-सहितवागि माडिसि कॊट्ट निलुवु गुब्बी-कद-
+
+सेवार्थ ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Cāmarājanagaradalli Candravilāsa-sannidhānada Puṭṭatāyammaṇṇiyavara
 
 hesarininda pratiṣṭhitarāda Bālakempadyāvājēśvara-dēvasthānakke āḷda-mahā-
@@ -199,6 +210,17 @@ sēvārtha ॥
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+चामराजनगरदल्लि चन्द्रविलास-सन्निधानन्द दॊड्डपुट्टम्मण्णी-
+
+यवर हॆसरिनिन्द प्रतिष्ठितराद बालकॆम्पनञ्जेश्वर-देवस्थानक्कॆ
+
+आळ्द-महा-स्वामियवरिन्द हित्ताळॆ-चौकत्तु-सहितवागि माडिसि कॊट्ट निलुवु
+
+गुब्बी-बागलु-सेवार्थ ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Cāmarājanagaradalli Candravilāsa-sannidhānanda Doḍḍapuṭṭammaṇṇī-
 
 yavara hesarininda pratiṣṭhitarāda Bālakempanañjēśvara-dēvasthānakke
@@ -213,6 +235,19 @@ gubbī-bāgalu-sēvārtha ॥
 - **Pramāṇa:** [`inp.epigraphy.deccan.mysore-wodeyar.chamarajanagar-brass-door-frame-inscription-of-9`](https://indike.org/pramana/inp.epigraphy.deccan.mysore-wodeyar.chamarajanagar-brass-door-frame-inscription-of-9) · **Language:** `kn`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+॥ सहस्रलिङ्गेश्वर ॥
+
+(ऒन् थॆ ब्रस्स् दॊऒर्-फ़्रमॆ ऒफ़् थॆ समॆ ष्रिनॆ.)
+
+चामराजनगरदल्लि सहस्रलिङ्गद देवस्थानक्कॆ मोदीखानी-बक्षी वीर-
+
+भद्रैयनु हित्ताळॆ-चौकत्तु गुब्बी-कद-सहितवागि माडिसि वप्पिशिद निलुविन
+
+सेवार्थ ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 ॥ Sahasraliṅgēśvara ॥
 
@@ -231,7 +266,7 @@ sēvārtha ॥
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-महा-राजे-श्री | द्यावाजम्मण्णियवर ब्ड़्न्दावना
+महा-राजे-श्री | द्यावाजम्मण्णियवर बृन्दावना
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -244,6 +279,15 @@ Mahā-rājē-śrī | Dyāvājammaṇṇiyavara bṛndāvanā
 - **Pramāṇa:** [`inp.epigraphy.deccan.mysore-wodeyar.melukote-bell-inscription-of-parakala-svami-ec-14`](https://indike.org/pramana/inp.epigraphy.deccan.mysore-wodeyar.melukote-bell-inscription-of-parakala-svami-ec-14) · **Language:** `kn`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+श्री-योगा-नरसिम्हस्वामियवर सन्निधिगॆ श्री ॥ श्री-महीसूरु-संस्थानद
+
+परम-गुरुगळ् आदन्था श्रीनिवास-देशिकेन्द्र-ब्रह्मतन्त्र-परकाल-स्वामिगळवर
+
+सेवॆ श्रीम ॥६॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 śrī-Yōgā-Narasimhasvāmiyavara sannidhige śrī ॥ śrī-Mahīsūru-saṃsthānada
 
@@ -258,7 +302,7 @@ sēve śrīma ॥6॥
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-न्ड़्सिंह्म श्री-प्रसन्नक्ड़्ष्णस्वामी-सन्निधिगॆ मै क्ड़्ष्णराज-सेवॆ
+नृसिंह्म श्री-प्रसन्नकृष्णस्वामी-सन्निधिगॆ मै कृष्णराज-सेवॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -272,7 +316,7 @@ Nṛsiṃhma śrī-Prasannakṛṣṇasvāmī-sannidhige Mai Kṛṣṇarāja-s�
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वरदराज. प्रसन्नक्ड़्ष्णस्वामी-सन्निधिगॆ मै श्री-क्ड़्ष्णराज-सेवॆ
+वरदराज. प्रसन्नकृष्णस्वामी-सन्निधिगॆ मै श्री-कृष्णराज-सेवॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -286,7 +330,7 @@ Varadarāja. Prasannakṛṣṇasvāmī-sannidhige Mai śrī-Kṛṣṇarāja-s�
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-रङ्गस्वामि प्रसन्नक्ड़्ष्णस्वामी-सन्निधिगॆ मै श्री-क्ड़्ष्णराज-सेवॆ
+रङ्गस्वामि प्रसन्नकृष्णस्वामी-सन्निधिगॆ मै श्री-कृष्णराज-सेवॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -300,7 +344,7 @@ Raṅgasvāmi Prasannakṛṣṇasvāmī-sannidhige Mai śrī-Kṛṣṇarāja-s
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-राम प्रसन्नक्ड़्ष्णस्वामी-सन्निधिगॆ मै श्री-क्ड़्ष्णराज-सेवॆ
+श्री-राम प्रसन्नकृष्णस्वामी-सन्निधिगॆ मै श्री-कृष्णराज-सेवॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -313,6 +357,15 @@ Raṅgasvāmi Prasannakṛṣṇasvāmī-sannidhige Mai śrī-Kṛṣṇarāja-s
 - **Pramāṇa:** [`inp.epigraphy.deccan.mysore-wodeyar.pedestal-inscription-of-nanjaraja-wodeyar-ec-14`](https://indike.org/pramana/inp.epigraphy.deccan.mysore-wodeyar.pedestal-inscription-of-nanjaraja-wodeyar-ec-14) · **Language:** `kn`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+भारद्वाज-गोत्रद आश्लायन-सूत्रद रुक्-षाखाध्यायिगळाद महिशूर
+
+दळवायि-दॊडैयनवर पौत्रराद कळुलॆ-वीरराज-वडॆयरैयनवर पुत्रर् आद
+
+नञ्जराज-वडॆयरैयनवर सेवॆ ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 Bhāradvāja-gōtrada Āślāyana-sūtrada Ruk-ṣākhādhyāyigaḷāda Mahiśūra
 
@@ -327,7 +380,7 @@ Nañjarāja-vaḍeyaraiyanavara sēve ॥
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-भाष्यकारर् प्रसन्नक्ड़्ष्णस्वामी-सन्निधिगॆ म श्री-क्ड़्ष्णराज सेवॆ
+श्री-भाष्यकारर् प्रसन्नकृष्णस्वामी-सन्निधिगॆ म श्री-कृष्णराज सेवॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -341,7 +394,7 @@ Nañjarāja-vaḍeyaraiyanavara sēve ॥
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-लक्ष्मण प्रसन्नक्ड़्ष्णस्वामी-सन्निधिगॆ मै श्री-क्ड़्ष्णराज-सेवॆ
+लक्ष्मण प्रसन्नकृष्णस्वामी-सन्निधिगॆ मै श्री-कृष्णराज-सेवॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -355,7 +408,7 @@ Lakṣmaṇa Prasannakṛṣṇasvāmī-sannidhige Mai śrī-Kṛṣṇarāja-s�
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-विष्वक्सेन प्रसन्नक्ड़्ष्णस्वामी-सन्निधिगॆ मै श्री-क्ड़्ष्णराज-सेवॆ
+विष्वक्सेन प्रसन्नकृष्णस्वामी-सन्निधिगॆ मै श्री-कृष्णराज-सेवॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -369,7 +422,7 @@ Viṣvaksēna Prasannakṛṣṇasvāmī-sannidhige Mai śrī-Kṛṣṇarāja-s
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-क्ड़्ष्ण नाथमुनि श्री-क्ड़्ष्ण काञ्चीपुर्नरु श्री-क्ड़्ष्ण कूर्रेचरु
+श्री-कृष्ण नाथमुनि श्री-कृष्ण काञ्चीपुर्नरु श्री-कृष्ण कूर्रेचरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -383,7 +436,7 @@ Viṣvaksēna Prasannakṛṣṇasvāmī-sannidhige Mai śrī-Kṛṣṇarāja-s
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-क्ड़्ष्ण यामुनचार्यरु श्री-क्ड़्ष्ण लोकचारु
+श्री-कृष्ण यामुनचार्यरु श्री-कृष्ण लोकचारु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -397,7 +450,7 @@ Viṣvaksēna Prasannakṛṣṇasvāmī-sannidhige Mai śrī-Kṛṣṇarāja-s
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-लक्षुमिरमण-देवस्तानक्कॆ श्री-क्ड़्ष्णराज-वडयरवर सेवार्था
+श्री-लक्षुमिरमण-देवस्तानक्कॆ श्री-कृष्णराज-वडयरवर सेवार्था
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

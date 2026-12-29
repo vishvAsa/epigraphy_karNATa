@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 अष्टोपवासदर क्रियागुणचन्द्र-भटारर सधर्म्मगळु तॊम्भत्तेळ
 
-वरिसा त....वय्दुन ब्रि.....निसिधिय कल्लन् इड़्सिद
+वरिसा त....वय्दुन ब्रि.....निसिधिय कल्लन् इऋसिद
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

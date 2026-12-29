@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(थॆ तॊप् पॊर्तिऒन् इस् ऎफ़्फ़चॆद्) चाळुक्याभरण श्रीम . . . मल्ल-देवं प्ड़्थ्वी-राज्यं गॆय्युत्तम् इरॆ
+(The top portion is effaced) चाळुक्याभरण श्रीम . . . मल्ल-देवं पृथ्वी-राज्यं गॆय्युत्तम् इरॆ
 
-सक-वरुष ९१४ य नन्दन-संवत्सरद . . हयॊळॆ श्रीमद्-आहव (रॆस्त् ऎफ़्फ़चॆद्).
+सक-वरुष ९१४ य नन्दन-संवत्सरद . . हयॊळॆ श्रीमद्-आहव (rest effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -934,7 +934,7 @@ This gift, a cave, of the lay devotee Mammā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-—रञो वसिठीपुत सामि-सिरि-छडसातस सवछ्हरे १० ३ (?) हे प ३ दिव
+—रञो वसिठीपुत सामि-सिरि-चडसातस सवछरे १० ३ (?) हे प ३ दिव
 
 दसमे (?).
 </details>
@@ -1696,9 +1696,9 @@ bena ca […]ni siriyāva ca yakho ca
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-—रञो वसथि[पुतस छतरपन-सतकनिस सवछ्हर तर १० ३ हेमतपख
+—रञो वसथि[पुतस चतरपन-सतकनिस सवछर तर १० ३ हेमतपख
 
-पछमे दिवसे १०.
+पचमे दिवसे १०.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

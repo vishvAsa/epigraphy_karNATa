@@ -8,95 +8,95 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-svasti śrī [||*]bayyamma mahārāja ā ḷu virasetti magan raṇabakki
+स्वस्ति श्री ॥बय्यम्म महाराज आ ळु विरसॆत्ति मगन् रणबक्कि
 
-śrīkaḍunuganbalahāni-
+श्रीकडुनुगन्बलहानि-
 
-ṭṭurn kali-
+ट्टुर्न् कलि-
 
-vaḍesirggaṁ
+वडॆसिर्ग्गं
 
-raṇabhakke
+रणभक्कॆ
 
-raṇavijjā-
+रणविज्जा-
 
-dharan raṇa-
+धरन् रण-
 
-bhāran raṇuddra-
+भारन् रणुद्द्र-
 
-brutāvan
+ब्रुतावन्
 
-śrīkaṁ(ṁ)kke lōkaḥ-
+श्रीकं(ं)क्कॆ लोकः-
 
-tramen tēja-
+त्रमॆन् तेज-
 
-sāgaran trai-
+सागरन् त्रै-
 
-lōkya-
+लोक्य-
 
-bhratan vā-
+भ्रतन् वा-
 
-rāharūpan
+राहरूपन्
 
-oḍipoḍisi
+ऒडिपॊडिसि
 
-aramane pu-
+अरमनॆ पु-
 
-guvuro a-
+गुवुरॊ अ-
 
-bbeāḷvan
+ब्बॆआळ्वन्
 
-kolajara mugasūrige-
+कॊलजर मुगसूरिगॆ-
 
-yoḷbun svamigha-
+यॊळ्बुन् स्वमिघ-
 
-takara
+तकर
 
-benna vor̆pi-
+बॆन्न वॊर्̆पि-
 
-ṟon kali-
+ऱॊन् कलि-
 
-yugakannarppa
+युगकन्नर्प्प
 
-yalōkadejjuṟana
+यलोकदॆज्जुऱन
 
-nela-
+नॆल-
 
-ke[baṁ]dappo
+कॆ[बं]दप्पॊ
 
-bīrapara-
+बीरपर-
 
-mēśvaraṁ
+मेश्वरं
 
-ki[nu]dēva-
+कि[नु]देव-
 
-napadava-
+नपदव-
 
-jjabrama-
+ज्जब्रम-
 
-ra mahārājana
+र महाराजन
 
-baladakke
+बलदक्कॆ
 
-eṟige-
+ऎऱिगॆ-
 
-napaṭṭa-
+नपट्ट-
 
-varddhanan ti-
+वर्द्धनन् ति-
 
-ruvaḷikā-
+रुवळिका-
 
-ḷagado-
+ळगदॊ-
 
-ḷpaḍedu
+ळ्पडॆदु
 
-tānaṟi-
+तानऱि-
 
 दु बिट्टन् [||*] At the top of the stone.
 
-tānarume meccu vrantanna su-
+तानरुमॆ मॆच्चु व्रन्तन्न सु-
 
-ṭṭade ppoṭammeṟu bojjura
+ट्टदॆ प्पॊटम्मॆऱु बॊज्जुर
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

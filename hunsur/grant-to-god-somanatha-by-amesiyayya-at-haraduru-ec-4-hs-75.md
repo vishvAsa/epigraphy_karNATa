@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 अय्यगळु अ.. म्मगळ्गॆ पुण्य आगबेक् ऎन्दु बिट्ट आरम्भद मट-साम्य बेडिगॆ साह नन्दा-दीवि[गॆ]गॆ
 
-बिट्ट मट १ ई-धर्म्मकॆ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+बिट्ट मट १ ई-धर्म्मकॆ (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

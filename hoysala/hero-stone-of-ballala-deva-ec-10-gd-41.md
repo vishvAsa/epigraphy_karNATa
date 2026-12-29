@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 लूर महाजनङ्गळु नकर-नाना-देशीय मुन्दॆ मक्कळु-मक्कळु तर-.....
 
-आ-चन्द्रार्क-स्थायियागि कॊट्ट भूमियन् अळ्दवङ्गॆ (उसुअल् फ़िनल् फ्रसॆस्)
+आ-चन्द्रार्क-स्थायियागि कॊट्ट भूमियन् अळ्दवङ्गॆ (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

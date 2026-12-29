@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 रिऎस्) अयिदु-वरहन भूमियनु स-हिरण्योदक-धारा-पूर्व्वकव् आगि धारॆयन् ऎर्रदु कॊट्टॆवु यिन्त्
 
-अप्पुदक्कॆ साक्षिगळु चन्द्रादित्यरु (उसुअल् फ़िनल् वॆर्सॆ अन्द् फ्रसॆस्).
+अप्पुदक्कॆ साक्षिगळु चन्द्रादित्यरु (usual final verse and phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 मान्यक्कॆ आवॊनान् ऒब्बनु हणविगॆ भत्तकॆ अळ्पि तकॊण्डवरु वारणासियलि कपिलॆय कॊन्द पापकॆ
 
-होहरु (फ़ुर्थॆर् इम्प्रॆचतॊर्य् फ्रसॆस्).
+होहरु (further imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

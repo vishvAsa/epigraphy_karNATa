@@ -24,7 +24,7 @@ Daḷavāyi Basava-rājaiyyanavara patniyāda Mīnākṣammanavara sēve
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्र्î-प्लव-सम्वत्सैअद क्âइतिक
+स्री-प्लव-सम्वत्सैअद काइतिक
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -37,6 +37,15 @@ srî-Plava-samvatsaiada Kâitika
 - **Pramāṇa:** [`inp.epigraphy.deccan.chiknayakanhalli.hero-stone-at-byalakere-ec-16-chiknayakanhalli-61`](https://indike.org/pramana/inp.epigraphy.deccan.chiknayakanhalli.hero-stone-at-byalakere-ec-16-chiknayakanhalli-61) · **Language:** `kn`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+पॊरॆयनायक बॆद कॆदरि बन्दु निरुवगल
+
+मुत्तिदलि आलियव पॊर्च्यनायका रु गलियनु कलिसुवलि ऎक .
+
+. . , गविलॆय नाकसुर प्तना ॥ बरद सेनबोव मल्लन्न
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 Poreyanāyaka Beda kedari bandu Niruvagala
 
@@ -65,7 +74,7 @@ Yaiyyanāyakara Dalavāyi Basavi-nāyakanige kota hola rsa na ka sāri hola.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-शॉभक्रुतु स || श्र्âवन सुद्द २ यल्लु
+शोभक्रुतु स || श्रावन सुद्द २ यल्लु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -79,7 +88,7 @@ Yaiyyanāyakara Dalavāyi Basavi-nāyakanige kota hola rsa na ka sāri hola.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ब्ûदिह्âल हुछन्न मलप
+बूदिहाल हुछन्न मलप
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

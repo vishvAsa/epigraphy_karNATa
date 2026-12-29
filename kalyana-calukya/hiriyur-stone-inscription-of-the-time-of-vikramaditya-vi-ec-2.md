@@ -38,7 +38,7 @@ unicode_script = "devanagari"
 
 देवं कुडे पडेदु . . . . . . भागि सिङ्ग-गवुडन सन्-मतडिम् यिह-लोकक्के ख्यातियं
 
-पर-लोकक्के सुखमन् आर्ज्जिसिदं मङ्गऌअं अहा श्री श्री ॥ (उसुअल् फ़िनल् वेर्से)
+पर-लोकक्के सुखमन् आर्ज्जिसिदं मङ्गऌअं अहा श्री श्री ॥ (usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

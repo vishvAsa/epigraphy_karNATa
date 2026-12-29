@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 गॊल्लहळ्ळ् चामनहळ्ळ् भूमियन्नु सहा श्रीमन्त महाराजॆश्री पूर्णयनवरु ...अग्रहार ......
 
-व्ड़्त्ति १२
+वृत्ति १२
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

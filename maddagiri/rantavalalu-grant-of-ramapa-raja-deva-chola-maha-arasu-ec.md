@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 वनु वॊडॆयरिगॆ यिक्कि आ-कालुवॆयनु ऎरडु-फलवनु गॆयिसिकॊण्डु सुखदलु देवरिगॆ नयिवेद्यवनु
 
-समर्पिसि वॊडॆयरिगॆ यिक्कुदु यॆन्दु कॊट्ट धर्म्म-शासन (उसुअल् इम्प्रॆचतिऒन् फ्रसॆस्.)
+समर्पिसि वॊडॆयरिगॆ यिक्कुदु यॆन्दु कॊट्ट धर्म्म-शासन (usual imprecation phrases.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

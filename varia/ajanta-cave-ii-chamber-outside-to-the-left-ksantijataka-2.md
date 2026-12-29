@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+गात्रच्छेदेप्य् अक्षतक्षान्तिधीरं चित्तं तस्य प्रेक्षमाणस्य साधोः ।
+
+नात्रच्छेदित्य् अक्षतक्षान्तिचिरं चित्[त्]अ तस्य प्रेक्ष . . . . . . .
+
+नासीद् दुःखं प्रितियोगान् नृपं तु भ्राष्टं धर्माद् वीक्ष्य सन्तापम् आप । ५६ ॥
+
+. . . . . . प्रितिसम्न्यान मह ताम् नस . . . . नात्र नादेवध् द्र
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 gātracchedepy akṣatakṣāntidhīraṁ cittaṁ tasya prekṣamāṇasya sādhoḥ ।
 
 nātracchedity akṣatakṣānticiraṁ cit[t]a tasya prekṣa . . . . . . .

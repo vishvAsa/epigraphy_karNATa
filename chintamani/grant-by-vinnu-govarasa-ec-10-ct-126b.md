@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 स्वस्ति श्रीमन्-विण्णु-गोवरसर्..दुग्गमारर् सेनॆ मग...नाल्वदिन्वर् कस-
 
-प्र...पॊन्तॊऱॆ बिट्टदु (उसुअल् फ़िनल् फ्रसॆस्) कम्बि-ऊरन् वरॆदन्
+प्र...पॊन्तॊऱॆ बिट्टदु (usual final phrases) कम्बि-ऊरन् वरॆदन्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

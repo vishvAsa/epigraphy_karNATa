@@ -80,7 +80,7 @@ Maccharipa-biruda-rūvāri-giri-vajra-daṇḍa rūvāri Mālliyaṇana puttaḷ
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सॊत्ति šरीमतु पैस्सणनर् इद्द वदर देप रूवरि दिभन् अभय...बिरन्
+सॊत्ति श्रीमतु पैस्सणनर् इद्द वदर देप रूवरि दिभन् अभय...बिरन्
 
 इदं चैद |
 </details>
@@ -98,7 +98,7 @@ idaṁ caida |
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति šरीमतु नाल्वतु बाडद चळोजन अळ्य रूवारि..बिरुदर....गॊन्दळ
+स्वस्ति श्रीमतु नाल्वतु बाडद चळोजन अळ्य रूवारि..बिरुदर....गॊन्दळ
 
 बडिद ||
 </details>
@@ -144,7 +144,7 @@ Macaripa-biruda-rūvāri-giri-vajra-daṇḍa rūvāri Mayiṇa
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-र्ûव्âरि कॆञ्छ-मल्लियण्णन हस्त-कुशलतिकॆ
+रूवारि कॆञ्छ-मल्लियण्णन हस्त-कुशलतिकॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -158,7 +158,7 @@ Rûvâri Keñcha-Malliyaṇṇana hasta-kuśalatike
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-र्ûव्âरि यल्लण्णन पुत्र मसद
+रूवारि यल्लण्णन पुत्र मसद
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -186,7 +186,7 @@ Lase
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ऱौडकुण्डि स्îसॆवलगॆ छिकण बरदनु
+ऱौडकुण्डि सीसॆवलगॆ छिकण बरदनु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -246,7 +246,7 @@ nivadā sēve.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मधुस्ûदन-म्ûर्ति.
+मधुसूदन-मूर्ति.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -260,7 +260,7 @@ Madhusûdana-mûrti.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-व्âसुद्êव-मुर्ति.
+वासुदेव-मुर्ति.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -294,7 +294,7 @@ jimuca.
 
 शुभम् अस्तु ॥
 
-नमस् तुन्ग-शिरश्-छुम्बि-छन्द्र-छ्âमर-छ्â.
+नमस् तुन्ग-शिरश्-चुम्बि-चन्द्र-चामर-चा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

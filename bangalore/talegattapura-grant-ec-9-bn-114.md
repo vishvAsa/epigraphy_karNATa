@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 चतुस्-सीमॆ समस्तवू मुत्तिन कामय्यन्-ऒळगाद समस्त-माहेश्वररिगॆ बिट्ट धरम्
 
-आ-चन्द्रारक्क (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+आ-चन्द्रारक्क (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

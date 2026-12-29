@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री नॊळम्ब प्ड़्थुवी-राज्य गॆयु.......
+स्वस्ति श्री नॊळम्ब पृथुवी-राज्य गॆयु.......
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

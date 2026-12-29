@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-हंकुद(ओर् *दे*)यिक-राठवालक-वछ्हियान[ं]-कट्टहाराम
+हंकुद(ओर् *दे*)यिक-राठवालक-वछियान[ं]-कट्टहाराम
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

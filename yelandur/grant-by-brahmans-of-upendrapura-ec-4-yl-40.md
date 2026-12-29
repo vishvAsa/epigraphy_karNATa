@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 नमलप्प केसरि-सॆट्टिय मग नागण्ण होलिय-सहणिय मग हरप्प इन्त् ई-ऐवरिगॆयू कॊट्ट शिला-
 
-शासनद क्रम (९ लिनॆस् फ़ॊल्लॊwइन्ग् चॊन्तैन् बॊउन्दरिऎस्; ऒन् थॆ बच्क्—इल्लॆगिब्लॆ)
+शासनद क्रम (9 lines following contain boundaries; on the back—illegible)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

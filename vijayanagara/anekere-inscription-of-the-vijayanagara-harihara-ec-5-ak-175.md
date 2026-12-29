@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति शक-वर्स्ह ८२९ विभव-संवत्सरं प्रवर्त्तिसॆ सुग्ग-ग्âवुण्डन
+स्वस्ति शक-वर्स्ह ८२९ विभव-संवत्सरं प्रवर्त्तिसॆ सुग्ग-गावुण्डन
 
-मग बसवन .. दॆ मन्दॆङ्गर म्âरुग तलॆ-गडिदं
+मग बसवन .. दॆ मन्दॆङ्गर मारुग तलॆ-गडिदं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

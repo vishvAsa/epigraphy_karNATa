@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-०१. भारुखछ्हकानम् लन्कुदियानम् भतुणम् ०२. अससमस पुताण ०३. बुढमितस बुढरखितस छ बिगभम् देयढंअम्
+०१. भारुखछकानम् लन्कुदियानम् भतुणम् ०२. अससमस पुताण ०३. बुढमितस बुढरखितस च बिगभम् देयढंअम्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

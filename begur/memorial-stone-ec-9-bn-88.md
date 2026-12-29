@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-न्âगत्तरन मगळ् तॊण्डब्बॆयु कत्तव्य-वॅळॆगॊण्डु सत्तम् ||
+नागत्तरन मगळ् तॊण्डब्बॆयु कत्तव्य-वेळॆगॊण्डु सत्तम् ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

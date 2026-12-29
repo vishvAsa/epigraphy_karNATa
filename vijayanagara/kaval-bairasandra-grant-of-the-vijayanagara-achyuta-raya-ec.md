@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 राय-महारायरु स्तिर-सिंहासनदलु मेचरसयनवरु सिवनसमुद्रद सीमॆय अनुपॆ ....
 
-गळनु बिट्ट धर्म-शासन (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+गळनु बिट्ट धर्म-शासन (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

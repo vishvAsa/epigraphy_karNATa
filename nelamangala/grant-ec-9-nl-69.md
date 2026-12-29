@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 सरह .... दर चन्द-खाननवरिगॆ अप्पणॆ कॊडलागि अप्पणे-प्रकार हॊल क १ गॆदॆय कूडा
 
-ख १¼ विद बण्डार भूमि कॊट . आ-कॊट-भूमि ‘ २ यी-प्रकार कॊटदु (इम्प्रॆचतॊर्य् फ्रसॆस्)
+ख १¼ विद बण्डार भूमि कॊट . आ-कॊट-भूमि ‘ २ यी-प्रकार कॊटदु (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

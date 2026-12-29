@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 पञ्चाळ-वित्तियॊळ आरु सत्तडु तौडि-मान्य आ-ना . . ळुव देवर मक्कळ्गॆ सलुवौदु मक्कळ् इल्लद्-
 
-इद्दडॆ अण्ण-तम्मङ्गॆ अवरॆ आदि (रॆस्त् ऎफ़्फ़चॆद्)
+इद्दडॆ अण्ण-तम्मङ्गॆ अवरॆ आदि (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

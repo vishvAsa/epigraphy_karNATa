@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 विजय-संवत्सर आसड-ब १४ लू मलिकार्जुन-देवरिगॆ बारसियनु नञ्जय-देवरु अङ्ग-रङ्ग-वै . .
 
-. . . . . . धर्म्म . . . . कॊटदु . . . . . . देवरु विरद . . . . . . . . (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+. . . . . . धर्म्म . . . . कॊटदु . . . . . . देवरु विरद . . . . . . . . (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री शिङ्गप्पॆरुमाळुक्कु . कुदियाण्डाळ् मूण्ड़ु पॊन्नाल् विट्ट तिरुनन्द-
+स्वस्ति श्री शिङ्गप्पॆरुमाळुक्कु . कुदियाण्डाळ् मूण्ऱु पॊन्नाल् विट्ट तिरुनन्द-
 
-विळक्कु ऒण्ड़ु.
+विळक्कु ऒण्ऱु.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

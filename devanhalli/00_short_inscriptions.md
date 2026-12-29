@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्î स् अक-वरिस्ह ८९६ वरिस्ह (रॆस्त् इल्लॆगिब्लॆ)
+स्वस्ति श्री शक-वरिस्ह ८९६ वरिस्ह (rest illegible)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -29,7 +29,7 @@ svasti śrî S'aka-varisha 896 varisha (rest illegible)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कन्नणन् शॆय्वित्त क्âल्
+कन्नणन् शॆय्वित्त काल्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -48,7 +48,7 @@ Kannaṇan śeyvitta kâl
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-व्âमणन् छ्छॆय्वित्त क्âल्
+वामणन् च्चॆय्वित्त काल्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

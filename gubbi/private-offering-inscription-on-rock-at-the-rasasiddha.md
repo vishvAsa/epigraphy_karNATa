@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-गारे गण्णब्बनवर मग क्ड़्ष्णय्यनवर मग रङ्(ग)गैय माडिड भक्ति
+गारे गण्णब्बनवर मग कृष्णय्यनवर मग रङ्(ग)गैय माडिड भक्ति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

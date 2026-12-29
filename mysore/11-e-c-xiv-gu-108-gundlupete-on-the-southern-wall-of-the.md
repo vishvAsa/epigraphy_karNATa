@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-१ प्रसिद्धरासि संकीर्त्तियतिपो म . . मति २ नीलकंठार्य्यतश्रेष्ठ चंद्रमौळिकृपोद्भव ३ तत्कृपोद्भव आचार्य्य विद्यारासिदिगंबर त्रन्स्लितेरतिओन् १ प्रसिद्धरासि संकीर्त्ति-यतिपो म . . मति २ नीलकंठारय्यत-श्रेस्ह्ठ छंद्रमौऌइ-कृइपोधव ३ तत्-कृइपोद्भव-आछार्य्य विद्यारासि-दिगम्बर
+1 प्रसिद्धरासि संकीर्त्तियतिपो म . . मति 2 नीलकंठार्य्यतश्रेष्ठ चंद्रमौळिकृपोद्भव 3 तत्कृपोद्भव आचार्य्य विद्यारासिदिगंबर TRANSLITERATION 1 Prasiddharāsi saṁkīrtti-yatipō ma . . mati 2 Nīlakaṁṭhārayyata-śrēshṭha Chaṁdramauḷi-kṛipōdhava 3 tat-kṛipōdbhava-āchāryya Vidyārāsi-Digambara
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

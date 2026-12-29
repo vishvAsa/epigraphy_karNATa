@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 सुङ्कद सर्व्व-साम्य ... ग ½ अक्षारदल्लु अय्दु-हणवनू आ-चन्द्रार्क्क-स्थायि आगि सङ्खर-
 
-देव-नन्दा-दीविगॆ धारॆयन् ऎऱदु कॊट्टर् आगि आर्-ऒब्बरु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस् अन्द् वॆर्सॆ)
+देव-नन्दा-दीविगॆ धारॆयन् ऎऱदु कॊट्टर् आगि आर्-ऒब्बरु (usual imprecatory phrases and verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

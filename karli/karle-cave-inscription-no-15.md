@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भदसमस भिखुस देयधम मिथ्ûन (१) वे (२).
+भदसमस भिखुस देयधम मिथून (१) वे (२).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

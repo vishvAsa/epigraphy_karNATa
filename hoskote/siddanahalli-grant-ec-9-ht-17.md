@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 कट्टिसिकॊण्डु ख २ गद्दॆयनु आ-चन्द्रार्क्क-स्तायिगळागि अनुभविसल् उळ्ळवरु यॆन्दु कॊट्ट मान्य
 
-(उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्) ...................
+(usual imprecatory phrases) ...................
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 ...... वॊळगागि ...... ळं अद .. रिगॆ .... .. धारा-पूर्ब्बकवागि आ-चन्द्रार्क-स्थायियागि .. ..
 
-(उसुअल् फ़िनल् फ्रसॆस्) मङ्गळ महा श्री
+(usual final phrases) मङ्गळ महा श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

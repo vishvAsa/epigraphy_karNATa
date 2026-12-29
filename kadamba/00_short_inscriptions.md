@@ -18,7 +18,7 @@ S 1
 
 वानवासकं स्थापयित्वा कुपणचमो...
 
-"1: Kadabâņam Mayūrašammaņā viņimmiam
+"1: Kadabâņam Mayūraश्ammaņā viņimmiam
 </details>
 
 ## Konṇūr Rock Inscription of Dāmōdara

@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 मुम्मडि-..... नायकर मग तिम्म-राय..............वॊडॆय राम-
 
-गवुड........(उसुअल् फ़िनल् फ्रसॆस्)
+गवुड........(usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -1746,7 +1746,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-राछņअन हेमॆ.....
+राछणन हेमॆ.....
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3146,7 +3146,7 @@ rājyaṁgeyuttamireśakavarṣa1135neyaśrīmukhada
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-हरिहरपुरद म्âधवदॅवर . . . .
+हरिहरपुरद माधवदेवर . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3192,7 +3192,7 @@ sakavaruṣa . . . . . . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îवतु-सम्म्यॆ-सवछरदलु ग्âडि कन्तु मस्ति-गुडि कम्.
+श्रीवतु-सम्म्यॆ-सवछरदलु गाडि कन्तु मस्ति-गुडि कम्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3328,7 +3328,7 @@ konda bidiyaṇaṁgenaṭṭakalududanadēvate
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-वॆङ्कटप.
+श्री-वॆङ्कटप.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3370,7 +3370,7 @@ Nagarasagauṇḍa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-तिम्मणि हॆब्âर सॅवॆ.
+तिम्मणि हॆबार सेवॆ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3512,7 +3512,7 @@ Beṭada Timmarāyaṇige Tilanāgaya caḷavaivāru sāve ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-यण्णॆहॊळॆ रङ्गस्व्âमि छिक-छिगहळि || कुळुवडि || यण्णॆगन सॅवॆ.
+यण्णॆहॊळॆ रङ्गस्वामि चिक-चिगहळि || कुळुवडि || यण्णॆगन सेवॆ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

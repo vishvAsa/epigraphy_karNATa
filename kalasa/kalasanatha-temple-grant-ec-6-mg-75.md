@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(फ़्रॊन्त्) स्वस्ति श्रीमन्-महा-काळल-देवियरु प्ड़्थ्वी-राज्यं गयुवल्लि तावू कळकोड हरवरिय
+(Front) स्वस्ति श्रीमन्-महा-काळल-देवियरु पृथ्वी-राज्यं गयुवल्लि तावू कळकोड हरवरिय
 
-हलसिनहाडिय हाळ्य मेलॆ अक्किय मान १ (रॆस्त् चॊन्तैन्स् दॆतैल्स् ऒफ़् गिफ़्त्)
+हलसिनहाडिय हाळ्य मेलॆ अक्किय मान १ (rest contains details of gift)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

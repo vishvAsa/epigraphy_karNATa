@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 यकरिगॆ धर्म्मव् आगबेक् ऎन्दु मुळुवायलि शेनरामर मक्कळु रामप-
 
-बयिरॆयगळु . . . . यनू क्ड़्ष्णार्पणव् आगि कॊटॆवु
+बयिरॆयगळु . . . . यनू कृष्णार्पणव् आगि कॊटॆवु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

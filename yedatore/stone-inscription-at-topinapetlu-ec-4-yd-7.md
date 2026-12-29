@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+सुङ्क बोगाऋकॆ यॆल्लऊ मान्य । रुधिरोद्गारि-संवत्सरद चयित्र-शुद्ध १ लू कटक-नाय्कर मग
+
+यरम-नाय्करु सकुनिपुरद पण्डित्-आराध्यरु कट्टियमल्ल-ऒडॆयर मक्कळु . . . . मल्लय्य-
+
+ऒडॆयरिगॆ चिक्कपॆट्लु-ग्रामवनु धर्म्मक्कॆ कॊट्टॆव् आगि ई-ग्राम आवन् ऒब्ब तप्पिदरॆ वारणासियलि
+
+गोव कॊण्ड पापक्कॆ होहनु ।
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Suṅka bōgāṛke yellaū mānya । Rudhirōdgāri-saṃvatsarada Cayitra-śuddha 1 lū Kaṭaka-Nāykara maga
 
 Yarama-Nāykaru Sakunipurada Paṇḍit-ārādhyaru Kaṭṭiyamalla-Oḍeyara makkaḷu . . . . Mallayya-

@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 हेमळम्बि-संवचरद श्रावण-ब १० यलु वॆङ्कटाद्रि-नायकरु देवे-गौ-
 
-डगॆ हाकिदु दण्ड-गॊडॆगॆ (इम्प्रॆचतॊर्य् फ्रसॆस्).
+डगॆ हाकिदु दण्ड-गॊडॆगॆ (imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

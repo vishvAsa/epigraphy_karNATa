@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 शु १५ लू श्रीमतु कामाक्षि-देव-रायन वंशद ......... वंशद तिप्पण-नायकर मग कॆम्-
 
-ब-नायकरु .............. रवरु करिमा-वडॆयरिगॆ कॊट्ट पुर (इम्प्रॆचतॊर्य् फ्रसॆस्)
+ब-नायकरु .............. रवरु करिमा-वडॆयरिगॆ कॊट्ट पुर (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

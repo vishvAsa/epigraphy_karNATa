@@ -8,6 +8,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+धातु-संवत्सरद माघ-ब ५ लु हॊदिगॆरॆ-सीमॆ नाडिगा बङ्कीपुरद मल्लप । तिम्मपन मग
+
+रङ्गपन उम्बळ् लक्षुमसागर-ग्राम
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Dhātu-saṁvatsarada Māgha-ba 5 lu Hodigere-sīme nāḍigā Baṅkīpurada Mallapa । Timmapana maga
 
 Raṅgapana umbaḷ Lakṣumasāgara-grāma

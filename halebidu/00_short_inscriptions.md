@@ -29,7 +29,7 @@ Dêmôja made the frame of the eastern door.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-य्î-कल्ल बडगलु प..लु मल्लिन्âथः
+यी-कल्ल बडगलु प..लु मल्लिनाथः
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

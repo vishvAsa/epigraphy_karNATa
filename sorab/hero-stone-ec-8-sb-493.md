@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 हुयललि मत्तियकॊप्पद नाग .. उडन बॊम्मि-गौडनु यिडुकण्णनु मत्तियकॊप्पव मुत्ति
 
-तुड़ु कॊल्लि कादि मडिदं ||
+तुऱु कॊल्लि कादि मडिदं ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

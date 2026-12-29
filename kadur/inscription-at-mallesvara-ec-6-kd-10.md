@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+(East side) स्वस्ति श्रीमद्-अग्रहार-विष्णुवर्धन-ब्रह्मपुरद श्री-मल्लिकार्ज्जुन-देवर्-अङ्ग-भो-
+
+गक्कॆ तोटद पन्नायव पॆर्ग्गडॆ-हॊळलमय्यन बॆसदिं पॆर्ग्गडॆ-विट्टपय्य बिट्टन् ई-धर्म्म कॆडि-
+
+सिदव वारणासि-कुरुक्षेत्रदलु माडिद दोष श्री श्री
+
+(north side) स्वस्ति श्री-सिवार-गामुण्डर मग पॊन्नय्यन दण्डिगॆ नॆट्टिद कम्भ ।
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 (East side) Svasti śrīmad-agrahāra-Viṣṇuvardhana-Brahmapurada śrī-Mallikārjjuna-dēvar-aṅga-bhō-
 
 gakke tōṭada pannāyava Perggaḍe-Hoḷalamayyana besadiṃ Perggaḍe-Viṭṭapayya biṭṭan ī-dharmma keḍi-

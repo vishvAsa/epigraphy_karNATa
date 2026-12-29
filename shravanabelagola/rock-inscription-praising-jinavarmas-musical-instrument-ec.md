@@ -12,9 +12,9 @@ unicode_script = "devanagari"
 
 ध्वनि किवि-वुगॆ दुर्ज्जनन्गॆ भयमुं सुजनङ्ग्
 
-अनुर्âगमुं उदḯसुगुं
+अनुरागमुं उदḯसुगुं
 
-घन-न्âददिन् ऎन्तु हंसॆगं नविलिङ्गं
+घन-नाददिन् ऎन्तु हंसॆगं नविलिङ्गं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

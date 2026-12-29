@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) विवेकुंडैयुम्̄न्न दशरथुनि (२) रामुम्̄डु वनवास यात्र (३) वीन्ंनविछ्छि वछ्छिन ठावु ||
+(१) विवेकुंडैयुम्̄न्न दशरथुनि (२) रामुम्̄डु वनवास यात्र (३) वीन्ंनविच्चि वच्चिन ठावु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

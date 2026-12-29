@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 श्रीमत्तु करियप्पन अक्कन भर्त चत्र.......... तम्म मातापिट्रिगळ्गॆ पुण्यव् आग़लिय् ऎन्दु
 
-(नॊ मॊरॆ wरितिन्ग्).
+(no more writing).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

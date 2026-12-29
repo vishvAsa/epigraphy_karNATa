@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 बळ-वीर-गङ्ग-विष्णुवर्द्धन-हॊय्सळ-देवर विजय-राज्यम् उत्तरोत्तराभि-
 
-व्ड़्द्धि-प्रवर्द्धमानं आ-चन्द्रार्क्क
+वृद्धि-प्रवर्द्धमानं आ-चन्द्रार्क्क
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

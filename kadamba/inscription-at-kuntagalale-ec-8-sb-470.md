@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 विनोददिं राज्यं गॆय्यॆ | आतन पिरिय-पडवळ्ति कीर्त्तिय्-अब्बॆ हैय्वॆय केतॆय ..... लॆयनम्
 
-(रॆस्त् ऎफ़्फ़चॆद्).
+(rest effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

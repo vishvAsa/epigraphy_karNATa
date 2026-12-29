@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-शुभम् अस्तु ..................वै-ब ७ लिङ्ग-र्âजय .. .. .. ........... स् इवगङ्गॆय स्थ्âनिक
+शुभम् अस्तु ..................वै-ब ७ लिङ्ग-राजय .. .. .. ........... शिवगङ्गॆय स्थानिक
 
-(रॆस्त् गॊनॆ).
+(rest gone).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

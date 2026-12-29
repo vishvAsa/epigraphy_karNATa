@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 ऎण्णॆगॆ क(क)रिकहळ्ळ्य कट्टिन कॆळगण गर्द्दॆय गुत्तगॆ इद्द बिन्नवम्
 
-बिट्ट चन्द्रार्क्क-तारं-बरं (उसुअल् फ़िनल् फ्रसॆस्)
+बिट्ट चन्द्रार्क्क-तारं-बरं (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

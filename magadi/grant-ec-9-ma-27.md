@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 कल्ले-देवर सोलूर-सीमॆगॆ सलुव देवनकॆऱे-कूळ्गट्टे-कॊडगि-गद्दॆ-हॊल भङ्गार यिप्पत्तम् आ-
 
-देव ........ (इम्प्रॆचतॊर्य् फ्रसॆस्).
+देव ........ (imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

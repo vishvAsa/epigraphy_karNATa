@@ -10,6 +10,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्रीमतु अङ्घिर-सम्[व]श्चरद आश्रड-सुध-त्रयोदसॆ-गुरुवारदन्दु । मूल-सङ्गद
+
+शुभचन्द्र-देवर गुड अवलिय मसण-गौडन मग गॊरव-गौडन तम्म काळ-गौड
+
+समाधियिं मुडिपि स्वर्ग्ग-प्राप्तन् आद ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti śrīmatu Aṅghira-sam[va]ścarada Āśraḍa-sudha-trayōdase-Guruvāradandu । Mūla-saṅgada
 
 Śubhacandra-Dēvara guḍa Avaliya Masaṇa-Gauḍana maga Gorava-Gauḍana tamma Kāḷa-Gauḍa

@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+शुभम् अस्तु॥ स्वस्ति श्री विजयाभ्युदय-शालिवाहन-शक सा १६२४ नॆय चित्रभानु-संवत्सरद
+
+चयित्र- शु ३.......................नायकर भरमण्ण-नायग..तम्म मा..
+
+पितृगळ्गॆ......वागबेक् ऎन्दु कॊट (rest illegible).
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 śubham astu॥ svasti śrī vijayābhyudaya-Śālivāhana-śaka sā 1624 neya Citrabhānu-saṃvatsarada
 
 Cayitra- śu 3.......................Nāyakara Bharamaṇṇa-Nāyaga..tamma mā..

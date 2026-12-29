@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(उप्पॆर् पॊर्तिऒन् गॊनॆ) सॊसॆवुर ऎट्टिगळ लॉकजितनिगॆ निस्हिधिय कल्ल नखर-सम्ûह नट्टरु
+(Upper portion gone) सॊसॆवुर ऎट्टिगळ लोकजितनिगॆ निस्हिधिय कल्ल नखर-समूह नट्टरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

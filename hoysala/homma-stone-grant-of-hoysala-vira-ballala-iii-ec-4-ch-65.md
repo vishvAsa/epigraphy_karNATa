@@ -44,7 +44,7 @@ unicode_script = "devanagari"
 
 यलु आ-चन्द्रार्क्क-तारं-बरं सलुवन्त् आगि बिट्ट दत्ति हदिनाल्कु-नाड्-ऒप्प श्री-सोमनाथ (उसुअल्
 
-फ़िनल् वॆर्सॆ)
+final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

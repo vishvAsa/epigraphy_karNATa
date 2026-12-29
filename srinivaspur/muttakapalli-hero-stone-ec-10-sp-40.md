@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 काळॆगदुळ् गारवर् आळ् अवधीररा मगन् चातगुद्दियारुम् पुलिकुरुकियरा
 
-दुग्गमारन् मा..अनिवरुम् आन्त् इड़्दु सत्तर्
+दुग्गमारन् मा..अनिवरुम् आन्त् इऋदु सत्तर्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

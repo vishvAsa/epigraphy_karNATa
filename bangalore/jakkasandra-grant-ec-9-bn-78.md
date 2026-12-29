@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 नागनाथ-देवरिगॆ भाग ऎरडु चॆन्न-केशव-देवरिगॆ ऒन्दु भाग...... शासन (उसुअल् इम्प्रॆ-
 
-चतॊर्य् फ्रसॆस्)
+catory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

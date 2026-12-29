@@ -38,7 +38,7 @@ Samsārabhita.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल् १९)—स(श)क-वर्स्ह ९९८नॆय नल-सम्वत्सरद श्र्âहॆयॊलु
+(ल् १९)—स(श)क-वर्स्ह ९९८नॆय नल-सम्वत्सरद श्राहॆयॊलु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

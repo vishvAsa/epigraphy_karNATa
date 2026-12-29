@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-नारायण. (बेलोw थे इमगेस् ओफ़् थे सोउथेर्न् wअल्ल्.)
+श्री-नारायण. (Below the images of the southern wall.)
 
 श्री-माधव
 
@@ -22,11 +22,11 @@ unicode_script = "devanagari"
 
 श्री-ह्रिषीकेश
 
-श्री-पद्मनाभ (बेलोw थे इमगेस् ओफ़् थे wएस्तेर्न् wअल्ल्.)
+श्री-पद्मनाभ (Below the images of the western wall.)
 
 श्री-दामोदर
 
-श्री-सङ्कर्षण. (बेलोw थे इमगेस् ओफ़् थे नोर्थेर्न् wअल्ल्.)
+श्री-सङ्कर्षण. (Below the images of the northern wall.)
 
 श्री-वासुदेव
 
@@ -40,7 +40,7 @@ unicode_script = "devanagari"
 
 श्री-अच्युत
 
-श्री-उपेन्द्रेअ (तो थे लेफ़्त् ओफ़् थे दोओर् ओफ़् थे एअस्तेर्न् wअल्ल्.)
+श्री-उपेन्द्रेअ (To the left of the door of the eastern wall.)
 
 श्री-हरि.
 </details>

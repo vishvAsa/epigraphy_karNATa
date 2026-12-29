@@ -30,7 +30,7 @@ unicode_script = "devanagari"
 
 वॊक्कलु बन्द वॊन्दु-वरुष सर्वमान्य मुन्दॆ वॊक्कल वॊडम्बडिकॆयलु बिट्टुकॊट्ट प्रमाणव्
 
-अल्लदॆ अनुभव माडिदरॆ नावु प्रजॆगलु परिहरिसिकॊडुवॆवु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+अल्लदॆ अनुभव माडिदरॆ नावु प्रजॆगलु परिहरिसिकॊडुवॆवु (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

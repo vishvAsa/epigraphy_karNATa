@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 नायकरु आनन्द-संवत्सरद वैशाख-शु १५ शुक्र-सोम-ग्रहण-पुण्य-कालदल्लि चिक-कोगि-
 
-लूरनु आ-चिक. . . . . (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆ) यी-देवर . . . . . . तिपण
+लूरनु आ-चिक. . . . . (usual final phrases and verse) यी-देवर . . . . . . तिपण
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

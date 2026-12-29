@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्री-त्रि-भुवन-मल्ल तळकाडु-गॊण्ड भुज-बल वीर-गङ्ग विष्णुवर्धन श्री-वीर-बल्लाल-
+
+देवरु प्रिथ्वि-राज्यं गॆयुत्तम् इरॆ । सक-वरुष १११४ परिधावि. . . . वत्सरद भाद्रपद-मासदलु
+
+हॊयसल-नाडु गावभुगर चिकयनारण मगं बडबगौण्डु-नाड कडिलवागिल भूमिकार्
+
+कानॆय्य-नायकनु तॊल-गौड-गण्ड सिगार-गङ्गामिय-नायकनु कडिलवागिल देवनलु कुरुव
+
+मायिग वीर-स्वर्गस्तन् आदनु । ई-कल्ल कैयोज-गाम् . . . . . . .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svasti śrī-tri-bhuvana-malla Taḷakāḍu-goṇḍa bhuja-bala Vīra-Gaṅga Viṣṇuvardhana śrī-Vīra-Ballāla-
 
 Dēvaru prithvi-rājyaṁ geyuttam ire । Saka-varuṣa 1114 Paridhāvi. . . . vatsarada Bhādrapada-māsadalu

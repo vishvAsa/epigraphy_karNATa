@@ -10,6 +10,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+यी-अय्वत्तु-गेणु गडिबव सलिसदॆ कित्तवन्गॆ कुम्भीनी-नरक सन्तान-क्षयव् अक्कुं ।
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Yī-ayvattu-gēṇu gaḍibava salisade kittavange Kumbhīnī-naraka santāna-kṣayav akkuṃ ।
 </details>
 
@@ -43,11 +48,11 @@ The service (gift of pillars) of Liṅgapaya, Tipaya, and Kapayanipati, sons of 
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ऎअस्त्) सदासिव मूर्ति |
+(East) सदासिव मूर्ति |
 
-(सॊउथ्) चन्द्रसेकर मूर्ति ||
+(South) चन्द्रसेकर मूर्ति ||
 
-(नॊर्थ्) उमामहेश्वर-मूर्ति
+(North) उमामहेश्वर-मूर्ति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -65,7 +70,7 @@ The service (gift of pillars) of Liṅgapaya, Tipaya, and Kapayanipati, sons of 
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ळ्दुत . . . . . . . ट्टरिमॅरॆयनळि . . रण्âसियुं कविलॆयुम् अरभिळम् ळिदं
+ळ्दुत . . . . . . . ट्टरिमेरॆयनळि . . रणासियुं कविलॆयुम् अरभिळम् ळिदं
 
 मन्गळम्.
 </details>
@@ -83,7 +88,7 @@ mangaḷam.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-कसव्âडॆय छिकण्णन मग बयम्णन कम्ब.
+श्री-कसवाडॆय छिकण्णन मग बयम्णन कम्ब.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -96,6 +101,15 @@ mangaḷam.
 - **Pramāṇa:** [`inp.epigraphy.deccan.nagamangala.door-frame-inscription-in-the-srikanthesvara-temple-at-2`](https://indike.org/pramana/inp.epigraphy.deccan.nagamangala.door-frame-inscription-in-the-srikanthesvara-temple-at-2) · **Language:** `kn`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+नञ्जनगूडु श्रीकण्ठेश्वर-स्वामि-देवस्थानद नवरङ्गद बागिलिगॆ समु-
+
+खद तॊट्टि सम्॥दिन्द हित्ताळॆ चौकट्टु गुब्बी-कद सहित माडिसि कॊट्ट निलुविन
+
+सेवार्थ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 Nañjanagūḍu Śrīkaṇṭhēśvara-svāmi-dēvasthānada navaraṅgada bāgilige samu-
 
@@ -124,7 +138,7 @@ Changaiyya Agastye-Lingaiyya Agastye-liṃ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्îमत्-गङ्गि-गवुण्डन मग रजय्य तुऱुवन् इक्किसि सत्तं
+स्वस्ति श्रीमत्-गङ्गि-गवुण्डन मग रजय्य तुऱुवन् इक्किसि सत्तं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -166,7 +180,7 @@ Virōdhi-saccada Kārtika-sudda Pāḍyadalu (the inscription stops here).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नल-संवसर शिवनहळिय प्ûवद नि . . बयिरॆ-गौड्â
+नल-संवसर शिवनहळिय पूवद नि . . बयिरॆ-गौडा
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -180,7 +194,7 @@ Nala-saṁvasara Śivanahaḷiya pûvada ni . . Bayire-gauḍâ
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . कुदुरॆ-न्âकन कण.
+. . . कुदुरॆ-नाकन कण.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -194,7 +208,7 @@ Nala-saṁvasara Śivanahaḷiya pûvada ni . . Bayire-gauḍâ
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ब्îरय्य हलय्य.
+बीरय्य हलय्य.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -208,7 +222,7 @@ Bîrayya Halayya.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-रविय . न्दि-वर्म्म्â . . वरसिं हरिद . म् . . . कॉछवं .
+रविय . न्दि-वर्म्मा . . वरसिं हरिद . म् . . . कोछवं .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -250,7 +264,7 @@ Nandaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-म्âणिक्यव्âछकरु
+माणिक्यवाछकरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -264,7 +278,7 @@ Mâṇikyavâchakaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स् इवज्ञ्âनसम्मन्धरु
+शिवज्ञानसम्मन्धरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -278,7 +292,7 @@ S'ivajñânasammandharu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-त्रिसहस्रभ्ûसुररु
+त्रिसहस्रभूसुररु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -292,7 +306,7 @@ Trisahasrabhûsuraru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-न्îलकण्ठरु
+नीलकण्ठरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -306,7 +320,7 @@ Nîlakaṇṭharu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मह्âधनरु
+महाधनरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -320,7 +334,7 @@ Mahâdhanaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-म्âररु
+माररु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -334,7 +348,7 @@ Mâraru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सत्य्âर्थरु
+सत्यार्थरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -362,7 +376,7 @@ Varamindaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अमरन्îति
+अमरनीति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -376,7 +390,7 @@ Amaranîti
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-द्âरुकरु
+दारुकरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -404,7 +418,7 @@ Yēṇādhinātharu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कळ्âन्âथरु
+कळानाथरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -432,7 +446,7 @@ Kaṇṇappanavaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-म्âनकञ्जरु
+मानकञ्जरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -446,7 +460,7 @@ Mânakañjaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स् अङ्कुलद्âयरु
+शङ्कुलदायरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -460,7 +474,7 @@ S'aṅkuladâyaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-गॉन्âथरु
+गोनाथरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -474,7 +488,7 @@ Gônâtharu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-म्ûर्त्तिन्âथरु
+मूर्त्तिनाथरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -516,7 +530,7 @@ Rudrapaśupati
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छण्डिश्वरर्û
+छण्डिश्वररू
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -544,7 +558,7 @@ Kulapaṅksharu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-विछ्âरवन्तरु
+विछारवन्तरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -558,7 +572,7 @@ Vichâravantaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-विद्य्âश्ûररु
+विद्याशूररु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -572,7 +586,7 @@ Vidyâśûraru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अभ्ûतिछररु
+अभूतिछररु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -600,7 +614,7 @@ Atibhaktaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अविक्âरि
+अविकारि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -614,7 +628,7 @@ Avikâri
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छरभ्ûपति
+छरभूपति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -670,7 +684,7 @@ Dharmakêtanaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-गणन्âथरु
+गणनाथरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -698,7 +712,7 @@ Gaṇôllabharu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कलिक्âमररु
+कलिकामररु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -712,7 +726,7 @@ Kalikâmararu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कलिन्îति
+कलिनीति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -726,7 +740,7 @@ Kalinîti
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-म्âनधनरु
+मानधनरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -768,7 +782,7 @@ Navanandi
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-निरुधश्âर्द्ûलरु
+निरुधशार्दूलरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -782,7 +796,7 @@ Nirudhaśârdûlaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-न्îलनग्नरु
+नीलनग्नरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -796,7 +810,7 @@ Nîlanagnaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पर्âन्तकरु
+परान्तकरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -810,7 +824,7 @@ Parântakaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पञ्छप्âदरु
+पञ्छपादरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -824,7 +838,7 @@ Pañchapâdaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-प्रत्âपश्ûररु
+प्रतापशूररु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -838,7 +852,7 @@ Pratâpaśûraru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-प्ûतवति
+पूतवति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -852,7 +866,7 @@ Pûtavati
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सत्यद्âसरु
+सत्यदासरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -866,7 +880,7 @@ Satyadâsaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स् अक्तिन्âथरु
+शक्तिनाथरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -880,7 +894,7 @@ S'aktinâtharu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्र्îम्ûलरु
+स्रीमूलरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -894,7 +908,7 @@ Srîmûlaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्ऽâख्यन्âथरु
+शाख्यनाथरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -908,7 +922,7 @@ S'âkhyanâtharu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अभिर्âमरु
+अभिरामरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -922,7 +936,7 @@ Abhirâmaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-धन्âधरु
+धनाधरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -950,7 +964,7 @@ Gītākāraru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-क्îर्तिकथ्âम्ड़ितरु
+कीर्तिकथामृतरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -964,7 +978,7 @@ Kîrtikathâmṛitaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-क्îर्त्तिसखरु
+कीर्त्तिसखरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -978,7 +992,7 @@ Kîrttisakharu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-लॉहित्âक्स्हरु
+लोहिताक्स्हरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -992,7 +1006,7 @@ Lôhitâksharu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-†म्ûर्खभक्तरु
+†मूर्खभक्तरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1020,7 +1034,7 @@ Nirvachanaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सुकुम्âररु
+सुकुमाररु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1034,7 +1048,7 @@ Sukumâraru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्âहसप्रियररु
+साहसप्रियररु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1076,7 +1090,7 @@ S'ambhuchittaru
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्ऽûरव्य्âघ्ररु
+शूरव्याघ्ररु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

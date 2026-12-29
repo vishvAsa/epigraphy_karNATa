@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 नडॆयुत्तम् इरॆ यिदक्कॆ विशेष..चियन् ऎऱगॊट्टन् ई-...जय चन्द्रादित्यर्
 
-उळ्दन्नॆग (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆ) इदं बरॆदं कलि-देमय्य
+उळ्दन्नॆग (usual final phrases and verse) इदं बरॆदं कलि-देमय्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

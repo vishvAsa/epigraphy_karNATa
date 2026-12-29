@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-लिने १. सिद्धं नमो भगवतो परिनिद्धनस सम्बुधस वनीयनीय छ . . लिने २. २ . . ण छम्दयसि . . य छे.
+लिने १. सिद्धं नमो भगवतो परिनिद्धनस सम्बुधस वनीयनीय च . . लिने २. २ . . ण चम्दयसि . . य चे.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

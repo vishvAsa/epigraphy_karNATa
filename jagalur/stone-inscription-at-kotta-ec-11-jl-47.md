@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 सर्वमान्यवागि बिट्टु ........ माडिकॊण्डु ...... दूव अवसर ........ सुखदलि यिहरु
 
-(उसुअल् फ़िनल् फ्रसॆस्).
+(usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

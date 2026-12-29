@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 बहुधान्य-संवत्सरद वयिशाख-शु ५ लु सोमराज-वॊडॆयरु हालुकुरकिय कालुवळ् मायि-
 
-गॊण्डिहळ्ळ्यन् मुत्तिनकन्तॆ-वॊडॆयरिगॆ पालिसिदरु (उसुअल् फ़िनल् फ्रसॆस्).
+गॊण्डिहळ्ळ्यन् मुत्तिनकन्तॆ-वॊडॆयरिगॆ पालिसिदरु (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

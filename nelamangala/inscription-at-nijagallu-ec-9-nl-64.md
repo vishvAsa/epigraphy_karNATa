@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 सरद अ^श्वीज-सुद्ध ५ लु श्रीमनु-महाराजाधिराज राज-परन् एश्वर श्री-वीर-प्रताप भुज-बऌअ
 
-(रेस्त् एफ़्फ़चेद्)
+(rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

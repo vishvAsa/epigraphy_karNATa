@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 ख १ कॊ ५ स्तानिकन ग्रासकं ख १ कॊ ५ .......... .. भीमय्यङ्गं गदॆ कॊ ५ कॆयि कॊ १०
 
-नन्दादीविगॆगॆ . . . . . . . . . (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆ)
+नन्दादीविगॆगॆ . . . . . . . . . (usual final phrases and verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

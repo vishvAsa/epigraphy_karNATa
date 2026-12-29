@@ -50,7 +50,7 @@ unicode_script = "devanagari"
 
 मञ्चय्यनु देवर मुन्तण कै-गाण १ कं नाल्कु हणवने तेऱेयने कोण्डु मेल्-आदुदं देवर
 
-नन्दादिविगे-येण्णेगे सलिसि धर्म्ममं प्रतिपाऌसुवरु ॥ (उसुअल् फ़िनल् फ्रसेस् अन्द् वेर्से)
+नन्दादिविगे-येण्णेगे सलिसि धर्म्ममं प्रतिपाऌसुवरु ॥ (usual final phrases and verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

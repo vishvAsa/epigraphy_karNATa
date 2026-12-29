@@ -42,7 +42,7 @@ unicode_script = "devanagari"
 
 स्नान-देवतार्चनॆयं माडिकॊण्डु अतिथि-अभ्यागत-सन्तर्प्पण माडिकॊण्डु सुखदल्ल् इहुद् ऎन्दु
 
-बरसिकॊट्ट ग्राम-शासन-दान-पत्रा || (उसुअल् फ़िनल् वॆर्सॆस्).
+बरसिकॊट्ट ग्राम-शासन-दान-पत्रा || (usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

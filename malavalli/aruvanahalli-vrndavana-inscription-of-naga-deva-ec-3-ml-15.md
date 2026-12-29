@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्री । शुक्ल-संवत्सरद श्रावण-ब ८ गुरुवारदलु मायि-देवन मग बदिकोल भट्ट नाग-देव-
+
+नु माडिसिद तॊळसिय वृन्दावनकॆ सर्व्वरू अनुकूलरु यी-वृन्दावनद पल भट्टर बाबप्पन अरसि
+
+नारण-देविगॆ अर्द्द ह आ-नाग-देवन तायि रत्न-नाय्किगॆ अर्द्द
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śrī । Śukla-saṃvatsarada Śrāvaṇa-ba 8 Guruvāradalu Māyi-Dēvana maga Badikōla Bhaṭṭa Nāga-Dēva-
 
 nu māḍisida toḷasiya vṛndāvanake sarvvarū anukūlaru yī-vṛndāvanada pala Bhaṭṭara Bābappana arasi

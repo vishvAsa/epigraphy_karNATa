@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-šरीमन्-महा-प्रधानराद तिप्परसय्यनवरु नम्मगॆ सलुव जकरसन
+श्रीमन्-महा-प्रधानराद तिप्परसय्यनवरु नम्मगॆ सलुव जकरसन
 
-कस्बद ग्रामवनु स्वयम्भुनाथ-देवर अम्रुतपडिगॆ (स्तॊप्स् हॆरॆ)
+कस्बद ग्रामवनु स्वयम्भुनाथ-देवर अम्रुतपडिगॆ (stops here)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

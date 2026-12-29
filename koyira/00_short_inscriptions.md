@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î अनिगण्
+श्री अनिगण्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 . . . . . . . . . . . . . . . . . . . . . . .
 
-मार मानह . . . . मूरुव्ûर तुरुव . . . . .
+मार मानह . . . . मूरुवूर तुरुव . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

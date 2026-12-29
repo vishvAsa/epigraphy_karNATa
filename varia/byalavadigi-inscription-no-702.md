@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 . . रगॆ [१००] वरह
 
-wऒर्न् ऒउत्
+Worn out
 
 . . . . . . . मा-
 

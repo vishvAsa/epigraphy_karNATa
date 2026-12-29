@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्रीम . . . . सर्व्वम् नॆ . . . . . . र सायया मनॆय मण्डुद्या . . . . नित्य-पूजा . . ण
+
+आसीत् संयमिना प्रिथ्व्यां होमेनान्यन् महा तपः ।
+
+तत् शंसिना शिला-स्तम्भो जिनचन्द्रेण निर्मितः ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śrīma . . . . sarvvam ne . . . . . . ra sāyayā maneya maṇḍudyā . . . . nitya-pūjā . . ṇa
 
 āsīt saṁyaminā prithvyāṁ hōmēnānyan mahā tapaḥ ।

@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 हरति करि-वॊडॆर मग वीरण्ण-वॊदेरिगॆ निरूपव कॊट्टु हाकिसिद सासन सिध-भिक्षावति तम्म
 
-क्ड़्पॆय पालिसिद दान-प्रतिष्टॆगॆ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्.) . . . . . . . . . . . . . . . . . .
+कृपॆय पालिसिद दान-प्रतिष्टॆगॆ (usual imprecatory phrases.) . . . . . . . . . . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

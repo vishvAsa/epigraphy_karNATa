@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 श्रीमन्-महा-देवाधिदेव कुणिगिल-कोटे श्री-सोमेश्वर-देवरिगॆ मायण्णगळु माडिद धर्म्म
 
-यी-शासनदिं पडुवण नारिवाळ .. हूविन तोटक्कॆ (उसुअल् फ़िनल् फ्रसॆस्).
+यी-शासनदिं पडुवण नारिवाळ .. हूविन तोटक्कॆ (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

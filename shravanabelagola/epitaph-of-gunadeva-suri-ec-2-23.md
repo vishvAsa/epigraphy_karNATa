@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 . . द्वादश-तपोऽनुष्ठा . . . . . . . . . . . .
 
-सम्यग् आराधनम् क्ड़्त्वा स्वर्ग्गालय . . . . . . .
+सम्यग् आराधनम् कृत्वा स्वर्ग्गालय . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

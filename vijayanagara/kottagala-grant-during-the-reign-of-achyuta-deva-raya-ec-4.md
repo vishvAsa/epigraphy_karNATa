@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 आगि नीवु निम्म पुत्र-पौत्र-पारम्परॆ-सन्ततिय् आगि आ-चन्द्रार्क्क-स्थायिगळ् आगि सुखदलि अनुभविसि-
 
-कॊण्डु बहिरि ऎन्दु निम्मगॆ शिला-शासन || (उसुअल् फ़िनल् वॆर्सॆस्)
+कॊण्डु बहिरि ऎन्दु निम्मगॆ शिला-शासन || (usual final verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

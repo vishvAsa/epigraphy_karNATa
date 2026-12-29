@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 श्री-चॆल्लपिळ्ळॆ-सन्निधियल्लि स-हिरण्योदक-दान-धारा-पूर्वकवागि चलुकुळ्-ग्रामवनु धारॆयन्
 
-ऎरदु कॊट्टर् आगि ई-ग्रामकॆ (रॆस्त् ऎफ़्फ़चॆद्)
+ऎरदु कॊट्टर् आगि ई-ग्रामकॆ (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

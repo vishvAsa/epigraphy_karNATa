@@ -96,7 +96,7 @@ unicode_script = "devanagari"
 
 १ बेद्दले को १० होन्नुडिके-देविगे हिर्य्यकेरेयलु गद्दे स . . . . . केरेय केऌअगण बेद्दले को
 
-१० (उसुअल् फ़िनल् फ्रसेस्)
+10 (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

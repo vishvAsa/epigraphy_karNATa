@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 ओदन-नैवेद्यक्कॆ शलवागि-कॊटदु . . . . यी-सेवॆयु आ-चन्द्रार्क-स्थायिय्-आगि नडदु बरसुवदु ||
 
-(उसुअल् फ़िनल् वॆर्सॆस्)
+(usual final verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

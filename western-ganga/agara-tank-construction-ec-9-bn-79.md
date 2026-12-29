@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 लियूर्-ऒडॆय इरुगमय्यन मगम् शिरियमय्यन् ऎरडु कॆरॆयम् तूम्बन् इक्कि मूडण-कॆऱॆयम्
 
-कट्टिसि मूऱु-कॆरॆय बित्तुवट्टवम् पडॆदम् (इम्प्रॆचतॊर्य् फ्रसॆस्).
+कट्टिसि मूऱु-कॆरॆय बित्तुवट्टवम् पडॆदम् (imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

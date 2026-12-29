@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 हलरम् कॊन्दु तुरुवम् मगुळ्चि सुर-लोक-प्राप्तन् आद || अन्तवर्-अण्ण माचि-सॆट्टिवु आतन तङ्गॆ
 
-सिरियय्वॆयवरु निरिइसिद वीरगलु || (उसुअल् फ़िनल् वॆर्सॆ).
+सिरियय्वॆयवरु निरिइसिद वीरगलु || (usual final verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

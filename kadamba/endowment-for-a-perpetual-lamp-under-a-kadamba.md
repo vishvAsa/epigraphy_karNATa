@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 .... महाजनङ्गळ .... कॊट्ट लॊक्किग .... पॊन्न बड्डि .... ...आ-चन्द्रार्क्क .... नडयिसु (उसुअल्
 
-फ़िनल् फ्रसॆस्).
+final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

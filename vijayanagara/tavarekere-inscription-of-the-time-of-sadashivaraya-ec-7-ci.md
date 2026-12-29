@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 कर्तराद राम-राज्-ऒळॆयरु नायिन्दर कॊण् . . . टरु देशद नायिन्दरिगॆ कुळ-तॆरिगॆ सुङ्क . . . . . .
 
-सर्व्व-स्वाम्यवागि कॊट्टरु | (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+सर्व्व-स्वाम्यवागि कॊट्टरु | (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

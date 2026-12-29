@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्î वळिगळ् âम्बुर
+स्वस्ति श्री वळिगळ् आम्बुर
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -247,6 +247,17 @@ vīraṁpoḍeyaruho
 - **Pramāṇa:** [`inp.epigraphy.deccan.kolar.grant-of-land-ec-10-kl-136`](https://indike.org/pramana/inp.epigraphy.deccan.kolar.grant-of-land-ec-10-kl-136) · **Language:** `kn`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+प्रमादीच-नाम-संवत्सरद माग-शु १० लु स्रीमतु दा ॥ सूरनारणप्पन-
+
+वरु दिम्बद द्यावण्णनिगॆ कॊट्ट सुरुगु-मान्यद वा.. प्रकार हॊल
+
+४ गद्दॆ ४ यी-प्रकार पुत्र-पौत्र-पारम्पर्यवागि अनुभविसिकॊण्डु यिरुवदु
+
+यन्दु बरसि-कॊट्ट शासन
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 Pramādīca-nāma-saṁvatsarada Māga-śu 10 lu srīmatu Dā ॥ Sūranāraṇappana-
 

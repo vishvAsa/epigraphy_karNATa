@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-शिड़ुकञ्जि-प्पाडगत्तु राम-पिरान् मगन् अल्लाळर् शॆय्वित्त तूण्
+शिऱुकञ्जि-प्पाडगत्तु राम-पिरान् मगन् अल्लाळर् शॆय्वित्त तूण्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

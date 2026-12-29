@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-शुभक्ड़्त्-संवत्सरद माघ शु १३ लू श्रीमन् महामण्डलेश्वर श्री वीर
+शुभकृत्-संवत्सरद माघ शु १३ लू श्रीमन् महामण्डलेश्वर श्री वीर
 
 नन्जरायनु हुलियूर निर्मल-देवॊडॆयर कुमाररु आराध्यवॊडॆयरिगॆ कॊट्ट
 
-ग्ढ़ं.
+गृहं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

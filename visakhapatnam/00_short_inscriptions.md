@@ -38,7 +38,7 @@ Chirapā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-केछि गहस दोने छ्हतमाल भगवत.
+केचि गहस दोने छतमाल भगवत.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

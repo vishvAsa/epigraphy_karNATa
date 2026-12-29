@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 ऒरॆगालल् पदिर्क्कण्डुगं नीर्-म्मण्णु इदण् आवन् अळ्दन् अळ्दवं कॆऱॆयुव् आऱवॆयुं वारणासियुं
 
-कविलॆयन् अळ्द ब्रह्मतिकारं | (उसुअल् फ़िनल् वॆर्सॆ)
+कविलॆयन् अळ्द ब्रह्मतिकारं | (usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

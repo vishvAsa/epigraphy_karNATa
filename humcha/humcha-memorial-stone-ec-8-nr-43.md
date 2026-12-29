@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्रीमत्-परम-गम्भीर-स्याद्-वादामोघ-लाञ्छनम् ।
+
+जीयात् त्रैलोक्य-नाथस्य शासनं जिन-शासनं ॥
+
+स्वस्ति श्रीमतु सक-वर्ष १२१८ नॆय दुर्म्मुखि-संवत्सरद पुश्य-सु-बिदिगेलु श्री-गुणसेन-
+
+सिद्धान्त-देवर प्रिय-गुड्ड य᳙द-गवुड समाधि-विधियिं मुडिपि सुर-लोक-प्राप्तन् आद
+
+मङ्गळ महा श्री
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 śrīmat-parama-gambhīra-syād-vādāmōgha-lāñchanam ।
 
 jīyāt trailōkya-nāthasya śāsanaṁ Jina-śāsanaṁ ॥

@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-शुभम् अस्तु स्वस्ति श्री विजयाभ्युदय-šअक-वरुष १३६४ दुन्दुभि-सं-
+शुभम् अस्तु स्वस्ति श्री विजयाभ्युदय-शक-वरुष १३६४ दुन्दुभि-सं-
 
 वत्सरद मार्गशिर-शु १० लु श्रीमतु कुरुडिमलॆय स्तानिकरु सिधप्प-
 
@@ -46,7 +46,7 @@ unicode_script = "devanagari"
 
 षष्टि-वर्ष-सहस्राणि विष्ठायां जायते क्रिमिः ||
 
-(उसुअल् फ़िनल् फ्रसॆस्)
+(usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

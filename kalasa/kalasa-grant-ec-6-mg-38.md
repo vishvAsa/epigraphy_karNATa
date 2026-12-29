@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 संवत्सरद भाद्रपद-शुद्ध १५ सुक्रवा .... ........ सर्व्व-नमस्यव् आगि धारॆयन् ऎरदु
 
-कॊट्ट (२० लिनॆस् गॊनॆ; रॆस्त् चॊन्तैन्स् दॆतैल्स् ऒफ़् गिफ़्त् अन्द् उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆस्)
+कॊट्ट (20 lines gone; rest contains details of gift and usual final phrases and verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

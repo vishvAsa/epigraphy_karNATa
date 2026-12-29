@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 कॊडगिय हॊल आ-हॊलन आ-चन्द्र-काल सुखदलू भोगिसुवुदु ई-भूमिगॆ तप्पिदरॆ (उसुअल् इम्प्रॆचतॊर्य्
 
-फ्रसॆस्)
+phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

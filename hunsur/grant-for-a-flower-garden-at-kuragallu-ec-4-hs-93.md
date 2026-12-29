@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 २८४ गॆ कॊट बॆदलु देवरकॆरॆय कॆळगॆ गदॆ कॊ १० यिष्टु कॊटॆव् आगि यी-धर्मवनु आरु अळुपिदवरु
 
-(उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+(usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

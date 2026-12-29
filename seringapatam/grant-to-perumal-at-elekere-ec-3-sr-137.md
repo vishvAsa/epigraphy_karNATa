@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्री-हॊसहळ्ळ्य बॆट्टहळ्ळ्य हट्टिबिरॆय चतुस्-सीमा-सहितवागि श्री-यादव-नारायण-चतुर्वेदि-
+
+मङ्गलद व .. द कारिकुडित्तिलॆ रु .. त्ता .... विण्ण .... कुडॆ पॆरुमाळ्ङ्गॆ तिरुविडियर्त्थम् आगि
+
+नडॆवदु सम ...... मङ्गलम् अहा श्रीः ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svasti śrī-Hosahaḷḷya Beṭṭahaḷḷya Haṭṭibireya catus-sīmā-sahitavāgi śrī-Yādava-Nārāyaṇa-caturvēdi-
 
 maṅgalada va .. da Kārikuḍittile ru .. ttā .... viṇṇa .... kuḍe Perumāḷṅge tiruviḍiyarttham āgi

@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 रिगॆ तिम्मप्प्-अरसर रन्त्मोजि-राउतर सुङ्कदलि बिट्टन्था मा खं २ ऎलॆवरॆयनु (उसुअल् इम्प्रॆचतॊर्य्
 
-फ्रसॆस् ; रॆस्त् इल्लॆगिब्लॆ)
+phrases ; rest illegible)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

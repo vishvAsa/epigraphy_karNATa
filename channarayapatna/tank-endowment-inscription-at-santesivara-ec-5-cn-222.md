@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 यिक्कुवन्तागि बिट्ट दत्ति कॆऱॆय कॆळगॆ . . तिय हळुगिन गद्दॆ सलगॆ ऒन्दु
 
-कॊळग हत्तु कॆऱॆय्-ऒळगण सादॆय गद्दॆ (उसुअल् फ़िनल् फ्रसॆस्).
+कॊळग हत्तु कॆऱॆय्-ऒळगण सादॆय गद्दॆ (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

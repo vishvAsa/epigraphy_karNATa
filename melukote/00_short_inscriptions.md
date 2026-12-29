@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अम्ड़ितम्मन्नवर सॅवॆ-मण्टप
+अमृतम्मन्नवर सेवॆ-मण्टप
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -24,7 +24,7 @@ Amṛitammannavara sêve-maṇṭapa
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्ऽर्î-विठल-न्âथगळ धर्म
+श्री-विठल-नाथगळ धर्म
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -52,7 +52,7 @@ S'rî-Viṭhala-nâthagaḷa dharma
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मण्ड्यम् प्âर्थस्âरथि कुटुम्ब . . . . .
+मण्ड्यम् पार्थसारथि कुटुम्ब . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -108,7 +108,7 @@ Arasi Ammaṇavaru Yaḷavandūra Dēvājammanavara sēve maṇṭapa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-क्ड़ि | सम् |
+कृ | सम् |
 
 (The 2nd female figure at the same place.)
 

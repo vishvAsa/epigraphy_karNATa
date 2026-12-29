@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 शुभम् अस्तु तीर्थ-गङ्गाधर स्वस्ति श्री विजय . . . शालिवाहन-शकङ्गळु १६४२ नॆ . . . प्लव-
 
-संवत्सरद वैशाख-ब १५ लु शिव-गवि-ऒडॆय . . . (रॆस्त् ब्रॊकॆन् ऒफ़्फ़्)
+संवत्सरद वैशाख-ब १५ लु शिव-गवि-ऒडॆय . . . (rest broken off)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्रीमद्-देवर-देव-वन्दित-जिनाङ्घ्रि-द्वन्द्व-सन्धारित- ।
+
+प्रेमम् बॆत्त समस्त-भव्य-जनरिंदं शोभितम् सद्-गुणो- ।
+
+द्दामम् पॊस्तुक-गच्छ-देशि-गणदॊळ् विभ्राजितं सत्-कला- ।
+
+रामम् भट्टाकलङ्क-मुनिपम् त्रैलोक्य-सम्पूजितं ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śrīmad-dēvara-dēva-vandita-Jināṅghri-dvandva-sandhārita- ।
 
 prēmam betta samasta-bhavya-janariṃdaṃ śōbhitam sad-guṇō- ।

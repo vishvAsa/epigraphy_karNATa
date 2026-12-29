@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ग्रंथ मत्तु तमिळु अक्षरगळु) १ वृषभसेन २ गणधरन् ३ भरतेश्वर ४ चक्रवर्त्ति ५ गौतमगणध ६ रन् स्रेणिकमहा ७ मण्डलेश्वरन् (कन्नड अक्षरगळल्लि) ८ कळसदल्लिरुव पदुमैय्य ९ न धर्म्म त्रन्स्लितॆरतिऒन् १ व्ड़िस्हभसेन २ गणधरन् ३ भरतेश्वर ४ छक्रवर्त्ति ५ गौतम-गणध ६ रन् श्रेणिक-महा ७ मण्डलेश्वरन् (इन् कन्नद छरच्तॆर्स्) ८ कळसदल्लिरुव पदुमैय्य- ९ न धर्म्म
+(ग्रंथ मत्तु तमिळु अक्षरगळु) 1 वृषभसेन 2 गणधरन् 3 भरतेश्वर 4 चक्रवर्त्ति 5 गौतमगणध 6 रन् स्रेणिकमहा 7 मण्डलेश्वरन् (कन्नड अक्षरगळल्लि) 8 कळसदल्लिरुव पदुमैय्य 9 न धर्म्म TRANSLITERATION 1 Vṛishabhasēna 2 gaṇadharan 3 Bharatēśvara 4 chakravartti 5 Gautama-gaṇadha 6 ran Śrēṇika-mahā 7 maṇḍalēśvaran (in Kannada characters) 8 Kaḷasadalliruva Padumaiyya- 9 na dharmma
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

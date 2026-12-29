@@ -24,7 +24,7 @@ Durgādāsaiyyavāri sēva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . ळत्âर्â . . व्रतप . . स्ह.
+. . ळतारा . . व्रतप . . स्ह.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -52,7 +52,7 @@ Kokerammana dēvastānake Kōnēraiyana sēve ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-गिरिभट्टर मक्कळु नरसिम्हश्âस्त्रिगळ धर्म.
+गिरिभट्टर मक्कळु नरसिम्हशास्त्रिगळ धर्म.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -154,7 +154,7 @@ Maciseṭṭiya maga Paṭṭaṇaśvāmi Maratamma Candranātaśvāmigaḷa pak
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वॆन्कटप-सॅव्â मॊ . .
+वॆन्कटप-सेवा मॊ . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -182,7 +182,7 @@ Rangappa-nāyanaiyyavāri haḍapaṃ Kiccayya sēva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-लक्स्ह्मप्पन्âयनिव्âरु.
+लक्स्ह्मप्पनायनिवारु.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -210,7 +210,7 @@ mako . . ṇḍapa rati . . yya sêva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्îर्âम.
+श्रीराम.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -224,11 +224,11 @@ mako . . ṇḍapa rati . . yya sêva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-लक्स्ह्म्îस्वर गॊ᳙विन्दै.
+लक्स्ह्मीस्वर गॊ᳙विन्दै.
 
 (ऒन् अनॊथॆर्).
 
-लक्स्ह्म्îस्वर छन्नपय.
+लक्स्ह्मीस्वर छन्नपय.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

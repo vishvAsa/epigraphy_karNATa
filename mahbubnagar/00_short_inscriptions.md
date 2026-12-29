@@ -66,7 +66,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्रीमन्-मणिकाछ(छा)र्य-रेवणैय[ह्*] सपत्नीकः ल्ल्
+श्रीमन्-मणिकाच(चा)र्य-रेवणैय[ह्*] सपत्नीकः ल्ल्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

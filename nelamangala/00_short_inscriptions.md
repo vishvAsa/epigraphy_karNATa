@@ -32,6 +32,11 @@ sadā , . . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+निजगल्लु-ता ॥ त्यामगॊन्ड्ल-यलॆकट्टिनल्लि .. बण्डॆ-कलिनिन्दा यी-कल्लिगॆ कृष्णराज-गज ५२८० कॊ
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Nijagallu-tā ॥ Tyāmagonḍla-yalekaṭṭinalli .. baṇḍe-kalinindā yī-kallige Kṛṣṇarāja-gaja 5280 ko
 </details>
 

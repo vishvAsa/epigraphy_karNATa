@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 wइथ्. थे त्रन्स्च्रिप्तिओन् इस्:—[१] वंशिग-बिट्टु-
 
-[२]कृइतं; इ.ए., ‘मदे ब्य् वंशिग-बिट्टु.’
+[२]कृतं; इ.ए., ‘मदे ब्य् वंशिग-बिट्टु.’
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

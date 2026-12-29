@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 तिरकन बोळ-नायक हॊसण .. रणदॊळ बिदन् आगि बिटु कॊट .. रकन वळगॆ बिटदु कुळ ..
 
-मर्त्तव् . इदक्कॆ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+marttav . idakke (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

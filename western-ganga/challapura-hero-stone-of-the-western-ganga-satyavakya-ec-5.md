@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 म्म-नाड बवरदॊळु कॆल्लङ्गॆरॆय तुरुङ्गळॊळॆ.....सत्त... .कर.......
 
-.......पॆर्म्मडि-गावुण्डु तॊलनूड़ॊ.....ण्डन मग (रॆस्त् इल्लॆगिब्लॆ)
+.......पॆर्म्मडि-गावुण्डु तॊलनूऱॊ.....ण्डन मग (rest illegible)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

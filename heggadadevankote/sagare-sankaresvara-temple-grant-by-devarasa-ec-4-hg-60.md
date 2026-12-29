@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 कॊट्ट सासन तॊण्डौ दण्डिगॆ मदुवॆयादौ हतिय हॊलद सुङ्क इष्टनू सङ्खर-देवरिङ्गॆ गरवुद
 
-बियक्कॆ कॊट्ट धर्म (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+बियक्कॆ कॊट्ट धर्म (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

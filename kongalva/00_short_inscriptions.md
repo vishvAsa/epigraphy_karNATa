@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-इर्âमन् इट्ट ग ३ . . . कॊन्ग्âळ्वर् पडि.
+इरामन् इट्ट ग ३ . . . कॊन्गाळ्वर् पडि.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

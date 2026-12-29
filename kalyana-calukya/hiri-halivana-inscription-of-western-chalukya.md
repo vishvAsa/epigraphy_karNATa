@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+नमस् तुङ्ग &च्. ॥
+
+स्वस्ति समस्त-भुवनाश्रयं श्री-प्रिथ्वी-वल्लभं महाराजाधिराज परमेश्वर परम-भट्टार-
+
+कं सत्याश्रय-कुळ-तिळकं चाळुक्याभरणं श्रीमत्-त्रिभुवनमल्ल-देवर राज्य ..... प्र-
+
+वर्द्धमान .... सलुत्त् इरॆ .. अधिगत-पञ्च-महा ... श्रीमत्-त्रिभुवनमल्ल ..... सङ्कथा ..
+
+........... महा-प्रधानं (6 lines effaced : then follow usual final phrases and verse) श्री.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 namas tuṅga &c. ॥
 
 svasti samasta-bhuvanāśrayaṁ śrī-prithvī-vallabhaṁ mahārājādhirāja paramēśvara parama-bhaṭṭāra-

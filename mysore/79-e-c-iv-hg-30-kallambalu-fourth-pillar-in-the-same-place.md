@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-१ स्वस्ति श्री ईश्वर सं २ वत्सरत्तिल् मकरमासत् ३ तिल् कॊल्‌गणत्तिल् ४ मुडक्कुलैयान् कुच्च ५ गामुण्णर् मगन् शिऱि ६ य पेर्ग्गडिदेवन् शॆ ७ य्वित्त तिरुत्‌तूण् त्रन्स्लितॆरतिऒन् १ स्वस्ति श्री ईश्वर सं २ वत्सरत्तिल् मकर मासत् ३ तिल् कॊल्गणत्तिल् ४ मुडक्कुलैयाऩ् कुछ्छ ५ गामुण्डर् मगन् शिऱि ६ य पेर्गडिदेवन् शॆ ७ य्वित्त तिरुत्-तूण्
+1 स्वस्ति श्री ईश्वर सं 2 वत्सरत्तिल् मकरमासत् 3 तिल् कॊल्‌गणत्तिल् 4 मुडक्कुलैयान् कुच्च 5 गामुण्णर् मगन् शिऱि 6 य पेर्ग्गडिदेवन् शॆ 7 य्वित्त तिरुत्‌तूण् TRANSLITERATION 1 svasti śrī Īśvara saṁ 2 vatsarattil Makara māsat 3 til Kolgaṇattil 4 Muḍakkulaiyāṉ Kuchcha 5 gāmuṇḍar magan Śiṟi 6 ya Pērgaḍidēvan śe 7 yvitta tirut-tūṇ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

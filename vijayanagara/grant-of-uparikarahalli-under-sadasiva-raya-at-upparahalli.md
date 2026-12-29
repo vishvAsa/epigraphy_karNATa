@@ -30,7 +30,7 @@ unicode_script = "devanagari"
 
 आगि धारॆन् ऎऱदु आ-चन्द्रार्क-स्थायि आगि . . . . . . . . . हागॆ अम्बलिगॆरॆय ऊर तिरुवॆङ्गळनाथ-
 
-देवरिगॆ वॆङ्गळापुरद ग्रामवनु समर्पिस्तॆउ || (उसुअल् फ़िनल् वॆर्सॆ).
+देवरिगॆ वॆङ्गळापुरद ग्रामवनु समर्पिस्तॆउ || (usual final verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 म श्री-मुकुन्दन- .. हऌय वीरभद्र-देवर मक्कऌउ .... वीरभद्र-देवरु प्रीतिय् आगि ......
 
-...एऱदु कोट्टेवागि (फ़िनल् इम्प्रिचतोर्य् फ्रसेस् & उसुअल् फ़िनल् वेर्सेस्).
+...एऱदु कोट्टेवागि (final impricatory phrases & usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

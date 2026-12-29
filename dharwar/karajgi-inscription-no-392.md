@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[फ़िर्स्त् पनेल्] ⟨१⟩ • • चन • • माचेयनायकनु • • ⟨२⟩ • • • • • • • • • • हावरि • [सेचोन्द् पनेल्] ⟨३⟩ • • लु [·आंतु] त्त माचेय[नाये*]कन बीरगल्लु श्री ⟨४⟩ श्री श्री
+[First Panel] ⟨१⟩ • • चन • • माचेयनायकनु • • ⟨२⟩ • • • • • • • • • • हावरि • [Second Panel] ⟨३⟩ • • लु [·आंतु] त्त माचेय[नाये*]कन बीरगल्लु श्री ⟨४⟩ श्री श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

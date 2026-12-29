@@ -67,6 +67,11 @@ The gift of Budhagutâ (Buddhaguptâ), inhabitant of Sidakaḍa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+उतरो पिगहपुतो काणीठो [॥]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Utaro Pigahaputo kâṇîṭho [॥]
 </details>
 
@@ -95,7 +100,7 @@ Sama[ṇadā]ṣa[to hita] . a . . Budhaṣa sarirāni mahiyānukammā . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-समणो छघ[ञ]पुतो उतरो âर्âमुतर . . [॥]
+समणो छघ[ञ]पुतो उतरो आरामुतर . . [॥]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

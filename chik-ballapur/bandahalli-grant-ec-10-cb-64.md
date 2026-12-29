@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 शकाब्द-वर्ष १२४८ * ने शुक्ल-वत्सर सर . . . . श्रीमतु-केशव-रावय . . . .
 
-नागण्ण-मनॆय रुकदेवङ्गॆ . . स ल् माडिदु (इम्प्रॆचतॊर्य् फ्रसॆस्)
+नागण्ण-मनॆय रुकदेवङ्गॆ . . स ल् माडिदु (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

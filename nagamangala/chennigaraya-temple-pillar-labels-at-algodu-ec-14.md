@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-नरयन य.
+श्री-नरयन य.
 
 बॆलॊw थॆ नॊर्थ्-ऎअस्तॆर्न् पिल्लर् ऒफ़् थॆ समॆ मुखमन्टप.
 
-रन्गर्âथ.
+रन्गराथ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

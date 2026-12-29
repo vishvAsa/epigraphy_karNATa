@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 सीमॆय्-ऒळगण कग्गॆरॆय लिङ्गण्ण-गौडरिगॆ ऎलपण्णगळ कॊमार ऎलप-नायकरु कॊट्ट सतिगॆय
 
-कॊडगि (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+कॊडगि (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

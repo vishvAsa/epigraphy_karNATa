@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 बयिरण्णनु देवर नन्दा-दीविगॆगॆ कॊट्ट मग...... ऒनिकॆ तु .. ऒन्दनु मुन्दॆ धरॆ-चन्द्र
 
-उळन्न (उसुअल् फ़िनल् फ्रसॆस्)
+उळन्न (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

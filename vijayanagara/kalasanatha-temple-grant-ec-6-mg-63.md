@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 साविर-ग्रामद मूवर प्रभुगळ मुन्द् इट्टु कन्या-धर्म्मकॆ बिट्ट-भूमिय विवर (रॆस्त् चॊन्तैन्स्
 
-दॆतैल्स् ऒफ़् गिफ़्त्)
+details of gift)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 लॆ-मॊरडिनल्लि देवरिगॆ आ ६ कम्म कॆलॆमक्कॆ .. अन कालम् कर्च्चि धारा-पुर्व्वकम् माडि कॊट्ट-
 
-रु || (उसुअल् फ़िनल् फ्रसॆस्).
+ru || (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

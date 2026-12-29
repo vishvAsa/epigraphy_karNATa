@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री दिलीपय्य प्ड़्थिवी-राज्यं गॆय्यॆ अयप्प-देव दडिग वडॆ.......
+स्वस्ति श्री दिलीपय्य पृथिवी-राज्यं गॆय्यॆ अयप्प-देव दडिग वडॆ.......
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

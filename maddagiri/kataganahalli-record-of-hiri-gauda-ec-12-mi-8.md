@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 प्रति-नाम कल्याणपुरद सीमॆयलि निधि-निक्षेप-जल-पाषाण-मुन्ताद सकलवन्नु पादकॆ
 
-नमस्कार माडि वॊपिसिदनु (उसुअल् फ़िनल् फ्रसॆस्)
+नमस्कार माडि वॊपिसिदनु (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

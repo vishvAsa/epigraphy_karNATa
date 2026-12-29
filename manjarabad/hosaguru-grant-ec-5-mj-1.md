@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 स्वस्ति श्री मङ्गल-दुद्दन राज्यदॊळ . त्त-माळ-गवुण्डन् वळ-जकवङ्गॆ
 
-कॊट्ट मण्णु हदिनै-कॊळ बॆदॆ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+कॊट्ट मण्णु हदिनै-कॊळ बॆदॆ (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

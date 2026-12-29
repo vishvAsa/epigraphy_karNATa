@@ -8,6 +8,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्री जयाभ्युदय-शालिवाहन-शक १५२२ नॆय विकारि-सं ॥ आशाड-बहुळ १० गुरुवारदलु
+
+वीरर उळॆ-नायकनु कुप्पगड्डॆ ... रल्लि कादि मडिदनू वीरगल्लु
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti śrī jayābhyudaya-S’ālivāhana-śaka 1522 neya Vikāri-saṃ ॥ Āśāḍa-bahuḷa 10 Guruvāradalu
 
 vīrara Uḷe-Nāyakanu Kuppagaḍḍe ... ralli kādi maḍidanū vīragallu

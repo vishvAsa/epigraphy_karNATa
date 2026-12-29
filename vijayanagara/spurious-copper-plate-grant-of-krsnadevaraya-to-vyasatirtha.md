@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(इ ब्) श्री-गणाधिपत्ये नमः । (४९ लिनेस् फ़ोल्लोwइन्ग् अरे थे समे अस् इन् नो. ८४ अबोवे.)
+(I b) श्री-गणाधिपत्ये नमः । (49 lines following are the same as in No. 84 above.)
 
 भाषेगे-तप्पुव-रायर-गण्डस् तोष-कृद्-अर्थिषु यो रण-चण्डः ।
 

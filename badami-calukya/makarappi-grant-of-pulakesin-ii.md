@@ -66,7 +66,7 @@ unicode_script = "devanagari"
 
 र्म्मार्त्थ-यशस्-कराणि निर्माल्य-वान्त-प्रतिमानि तानि को नाम सा
 
-धुḫ पुनर् आददीत{ः}. इति.
+धुः पुनर् आददीत{ः}. इति.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

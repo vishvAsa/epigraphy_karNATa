@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 मडि-केम्पसागरद-कॆरॆगॆ बावल दास-बोयिगॆ कॊट्ट भूमि (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् गिफ़्त् अन्द् उसुअल्
 
-इम्प्रॆचतॊर्य् फ्रसॆस्)
+imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

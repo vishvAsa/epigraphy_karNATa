@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 दिं अनुभविसिकॊण्डु बरलुल्लवरु यन्दु बरसिकॊट्ट-धर्म्म-परवानु यी-कूड्लूरु ग्रामद पट्-
 
-टण (इम्प्रॆचतॊर्य् फ्रसॆस्)
+टण (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

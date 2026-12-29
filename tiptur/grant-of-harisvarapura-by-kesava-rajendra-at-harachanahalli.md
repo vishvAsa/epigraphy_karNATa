@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 श्रीमन्-महा-मण्डलेश्वर औभळ-राजन कुमार केशव-राजेन्द्रनु कवि-लिङ्गरसरिगॆ कॊट्ट
 
-सर्व्वमान्यद अग्रहार हरीश्वरपुर (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्.)
+सर्व्वमान्यद अग्रहार हरीश्वरपुर (usual imprecatory phrases.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

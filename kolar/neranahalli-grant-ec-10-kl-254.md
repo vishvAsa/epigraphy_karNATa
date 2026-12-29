@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 वत्सरद . . . . महोदय-पुण्य-कालदलु श्रीमत्-राज-श्री-जयिता-बायम्मनवरु
 
-कैलास-वासि (रॆस्त् ऎफ़्फ़चॆद्)
+कैलास-वासि (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

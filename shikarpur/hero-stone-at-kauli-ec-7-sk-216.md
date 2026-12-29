@@ -8,6 +8,27 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+नमस् तुङ्ग-&च्. ||
+
+स्वस्ति समधिगत-पञ्च-महा-सब्द …. . जीदुवळ्गॆय्-ऎप्पतुम सुख.. … युत्तम्
+
+इरॆ ताणगुन्दूर ह ….. सूऱॆगॊळल् ऎन्दु बन्दळ्कॆय ……-सिगि-सॆट्टिय मग राम-सॆट्टि …
+
+सिय काय्दु पलरं तळ्त् इऱिदु कॊन्द ….. त् ऎन्दॊडॆ
+
+.. चलचलदॆ मलॆग् अũचदॆ
+
+कललॆय प . . रणदॊळ् अद्भुतव् आगलु !
+
+ललनॆयर् उय्दरु रामन ।
+
+. . . . . . . . दलविय् . . . . वनन . . ॥
+
+जितेन लभ्यते &च्. ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 namas tuṅga-&c. ||
 
 svasti samadhigata-pañca-mahā-sabda …. . Jīduvaḷgey-eppatuma sukha.. … yuttam

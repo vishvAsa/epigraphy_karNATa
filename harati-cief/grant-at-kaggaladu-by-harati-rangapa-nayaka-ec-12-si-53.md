@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 कगलोडिन ...... मकळ्गॆ भूमि-चन्द्र-उळ ........ कॊट्ट काणाचि कगलोडवु... ... ... (उसुअल्
 
-इम्प्रॆचतॊर्य् फ्रसॆस्)
+imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

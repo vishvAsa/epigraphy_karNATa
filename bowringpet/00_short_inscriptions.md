@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्îमत् पॊङ्कुन्दद न्âयक दॆरॆयप (स्तॊप्स् हॆरॆ)
+स्वस्ति श्रीमत् पॊङ्कुन्दद नायक दॆरॆयप (stops here)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -29,7 +29,7 @@ Be it well. Pokunda Nâyaka Ereyapa....
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-इळैयूर् किळवन् वीड़-रामु-प्पिळ्ळै इट्ट पणम् १५
+इळैयूर् किळवन् वीऱ-रामु-प्पिळ्ळै इट्ट पणम् १५
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

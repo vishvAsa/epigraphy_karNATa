@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 ब्रह्म-दायद ग्रामगळु हॊरवाऱु . . . . . . . . . पिरियूरु-पुरगळु मॊदलाद ग्रामगळ्म् . . . . हळ्ळ्गॆ
 
-. . . . . . . . . . . . (उसुअल् फ़िनल् वॆर्सॆ)
+. . . . . . . . . . . . (usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

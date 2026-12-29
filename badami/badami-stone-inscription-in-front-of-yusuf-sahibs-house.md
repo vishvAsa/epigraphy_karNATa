@@ -8,23 +8,23 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-1-2 Damaged.
+१-२ दमगेद्.
 
-. . tkryāviṣkṛtaṃ viṣṇorvvārāhaṃ [kṣo]bhitā . . . dakṣiṇonnatadaṃṣṭrā
+. . त्क्र्याविष्कृतं विष्णोर्व्वाराहं [क्षो]भिता . . . दक्षिणोन्नतदंष्ट्रा
 
 . . भवन . . . . . . . . . . 5—10 Worn out
 
 . . . . . . तारावृत 12—15 Damaged and Worn out
 
-. . . . . . . hārabraṃ[hma] . . . kvara . . . . . . . . . . .
+. . . . . . . हारब्रं[ह्म] . . . क्वर . . . . . . . . . . .
 
-Damaged
+दमगेद्
 
-. . . . . . . ratnaguṇabharita . . . . .
+. . . . . . . रत्नगुणभरित . . . . .
 
-. . . . ṇīta . maraṇamanāpurada sīmèyòḻagaiyyadòḍāvari .
+. . . . णीत . मरणमनापुरद सीमे᳙यो᳙ळगैय्यदो᳙डावरि .
 
-. . . vīrakālamunilva . . . . . bagègòṃḍalli . . .
+. . . वीरकालमुनिल्व . . . . . बगे᳙गों᳙डल्लि . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

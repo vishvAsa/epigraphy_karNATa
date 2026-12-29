@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पॆरुवॆम्बिल् कुमरन् म्âदप्पन् निऱुत्तिन कम्बम्.
+पॆरुवॆम्बिल् कुमरन् मादप्पन् निऱुत्तिन कम्बम्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

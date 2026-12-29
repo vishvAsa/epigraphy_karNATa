@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति šरि आनॆऊर क्ऱितगूरसर मगं प्रसुरसर माडिसिद तूम्बु ||
+स्वस्ति श्रि आनॆऊर क्ऱितगूरसर मगं प्रसुरसर माडिसिद तूम्बु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

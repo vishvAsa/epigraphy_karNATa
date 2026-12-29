@@ -58,7 +58,7 @@ gadavanāḍiyanāyka magamaginā . ka
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-šर्î कण्णकुळि-अरसर दळ . . . . .
+श्री कण्णकुळि-अरसर दळ . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

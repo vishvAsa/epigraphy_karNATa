@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 पारम्परॆयागि आ-चन्द्रार्क-स्थायिगलागि अडॆ-वणव् इल्लदॆ सुखदल्लि इहदु यॆन्दु कॊट्ट शासन ||
 
-(उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्) यॆन्दु कॊट्ट शिला-शासन श्री श्री
+(usual imprecatory phrases) यॆन्दु कॊट्ट शिला-शासन श्री श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

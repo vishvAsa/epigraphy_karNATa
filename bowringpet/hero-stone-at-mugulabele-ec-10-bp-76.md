@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 मारॆयन् पगॆऱॆ लोकॆ ऎव्वाक ऎऱित् इत्तॊम् सर्व-परिहारम् इतक् अळ्वॊ पञ्च-
 
-महा-पातकन् अक्कु प्ड़्थ्वी-म . .
+महा-पातकन् अक्कु पृथ्वी-म . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

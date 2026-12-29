@@ -8,6 +8,21 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+शुभम् अस्तु । स्वस्ति श्री-जयाभ्युदय-शक-वरुष १४४१ प्रमाधि-संवत्सरद चैत्र-शु- १० ल्लू
+
+श्रीमन्-महा-राजाधिराज राज-परमेश्वर श्री-वीर-प्रताप श्री-वीर-कृष्ण-राय-महारायर निरूप-
+
+दिम् श्री-महा-प्रधान साळुव-गोविन्द-राजगळू उमतूर-सीमॆय मूगू(र)-स्तळद माधवपुर-
+
+वनू उम्मतूर देव-राय-अरसर मक्कळु नञ्जय-अरसरिगॆ विरूपाक्ष-विठल-देवर सन्निधि-
+
+यलु सहिरण्योदक सह सर्व्व-मान्य अग्रहारव् आगि धारॆय् ऎऱदु आ-ग्रामकॆ सलुव स्वाम्य सुङ्क
+
+सहव् ऎन्दु बिडिसि कॊट्टु निलिसिद शिला-शासन ॥ इदक्कॆ ग्रन्थ ॥ (here are 5 stanzas containing phala-stuti.)
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śubham astu । svasti śrī-jayābhyudaya-Śaka-varuṣa 1441 Pramādhi-saṁvatsarada Caitra-śu- 10 llū
 
 śrīman-mahā-rājādhirāja rāja-paramēśvara śrī-vīra-pratāpa śrī-Vīra-Kṛṣṇa-Rāya-mahārāyara nirūpa-

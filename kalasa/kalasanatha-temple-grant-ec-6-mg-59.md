@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 दॆतैल्स् ऒफ़् गिफ़्त्, नमॆस् ऒफ़् wइत्नॆस्सॆस् अन्द् उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्) ई-धर्म्मवनु तातिय अळ्य
 
-अनन्तप नडसुवनु (उसुअल् फ़िनल् वॆर्सॆ)
+अनन्तप नडसुवनु (usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

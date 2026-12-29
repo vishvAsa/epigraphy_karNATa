@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 रायरिगॆ पुण्यव् आगबेकु ऎन्दु | बाणवाडिय वीरभद्र-देवरिगॆ बाणवाडिय-स्तलद रामापुरद-
 
-ग्रामवन्नु मङ्गळारति-नैवेद्यकॆ पालिसिदरु | (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+ग्रामवन्नु मङ्गळारति-नैवेद्यकॆ पालिसिदरु | (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

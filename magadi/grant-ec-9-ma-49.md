@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 अनुवु मदुवॆ-दॆरॆ-मुन्तागि सर्वमान्य अय्वितु-हॊन्निन्द मेल . . न्द् उतारलिसक्कॆ (इम्प्रॆचतॊर्य्
 
-फ्रसॆस्)
+phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

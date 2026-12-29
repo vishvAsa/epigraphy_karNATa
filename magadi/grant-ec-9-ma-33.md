@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 मरुळदेवर-कट्टॆ चिक्कवडेर-कट्टेनु अदकॆ सलुव भूमिय भक्ति-माडिदॆउ (उसुअल् इम्प्रॆचतॊर्य्
 
-फ्रसॆस्).
+phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

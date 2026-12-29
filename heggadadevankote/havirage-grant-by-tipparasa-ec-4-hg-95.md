@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 नळ-संवत्सरद माग-सु १ लू नरसन्न-नायकरिगॆ धर्म्मव् आगलि ऎन्दु तिप्परसरु मट-
 
-कॆरिय रामय्य-देवरिगॆ सर्वमान्यव् आगि बिट्ट हयिरगॆ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+कॆरिय रामय्य-देवरिगॆ सर्वमान्यव् आगि बिट्ट हयिरगॆ (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

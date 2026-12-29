@@ -10,6 +10,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+अङ्गीरश-सं । राजेश्री । मुरिगा-गुरु-सिद्ध-स्वामियवर गद्दिगॆ-मठक्कॆ कॆळदि-बसप्प-नाय-
+
+कर भक्ति.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Aṅgīraśa-saṁ । rājēśrī । Murigā-guru-Siddha-svāmiyavara gaddige-maṭhakke Keḷadi-Basappa-Nāya-
 
 kara bhakti.
@@ -26,7 +33,7 @@ kara bhakti.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-यिकॅरि-कलप-न्âयकरु सरं.
+यिकेरि-कलप-नायकरु सरं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -40,7 +47,7 @@ Yikêri-Kalapa-nâyakaru saraṁ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-यिकॅरि-विरुप-न्âयकरु . . . यि लिन्गणन मग बसवण.
+यिकेरि-विरुप-नायकरु . . . यि लिन्गणन मग बसवण.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

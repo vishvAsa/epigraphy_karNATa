@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 अष्ट-भोग-तेजोपार्जनेयन्नु सूर्य्य-चन्द्रादिगऌ इह्य परियन्तर सुकदिन्द अनुभविसिकोण्डु
 
-सुकदिन्द यिह्यदु यन्दु बरसिकोट दान-पत्रा सहि (उसुअल् फ़िनल् वेर्से).
+सुकदिन्द यिह्यदु यन्दु बरसिकोट दान-पत्रा सहि (usual final verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्रीमच्-चाळुक्य-विक्रम-वर्षद ह १४ नॆय सुकुल-संवत्सरद कार्त्तिक-सुद्ध-पञ्चमि-
+
+आदिवारदन्दु हॊसवूर जम्बूर-गडिय काळगव् ऎम्बुदं ईसवूरद माळ-दळरं केळ्दु बन्दु
+
+पॊसवूर सासिर्व्वरल्लि बॆसनं बेडिकॊण्डु पेरोट्टिङ्गॆ वरिदु पलरं कॊन्दु सुर-लोक-प्राप्तन्-आद ॥
+
+आतगॆ हॊसवूर-साविर्व्वरुं कारुण्य-गॆय्दु चन्द्रार्क्क-तारम्-बर नडॆवन्तागॆ गळय मत्तरु
+
+गर्द्दॆयुं ऎरडु-मत्तरु बॆर्द्दलॆयु मनॆयुमं कॊट्टरु । नतोजन मग कडोजन मडिद कलु
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 śrīmac-Cāḷukya-Vikrama-varṣada ha 14 neya Sukula-saṃvatsarada Kārttika-suddha-pañcami-
 
 Ādivāradandu Hosavūra Jambūra-gaḍiya kāḷagav embudaṃ Īsavūrada Māḷa-daḷaraṃ kēḷdu bandu

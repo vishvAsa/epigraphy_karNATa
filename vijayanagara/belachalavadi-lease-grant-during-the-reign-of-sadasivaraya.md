@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+शुभम् अस्तु । स्वस्ति श्री जयाभ्युदय-शालिवाहन-शक-वरुष १४७३ सन्दु वर्तमानव् आद सौम्य-
+
+संवत्सरद वैशाख-शु ५ लु . . . . . . सदाशिव-राय-महारायरु . . . . . वॊडॆयर कार्य्यक्कॆ कर्त्तर्-
+
+आद गोविन्द-राज-देवरु सं . . . . . तस पुं . . . . रुं कॊड . . हॊन्न हलगॆ-वॊडॆयरिगॆ कॊट्ट
+
+शिला-शासन . . . . . . गुत्तिगॆय क्रमव् ऎन्तॆन्दरॆ नम्म दिलानखान . . ह . . . . यर आमर . . . . . .
+
+विजयापुरद . . . . . . . (rest illegible)
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śubham astu । svasti śrī jayābhyudaya-Śālivāhana-śaka-varuṣa 1473 sandu vartamānav āda Saumya-
 
 saṃvatsarada Vaiśākha-śu 5 lu . . . . . . Sadāśiva-Rāya-mahārāyaru . . . . . voḍeyara kāryyakke karttar-

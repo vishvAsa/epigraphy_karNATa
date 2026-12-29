@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्रीमतु बहुधान्य-संवत्सरद माघ-बहुळ-पञ्चमि-बृहवारद्-
+
+अन्दु देसवाणिय बम्म-देव-हॆग्गदॆय हळ्य भैरव-देवरिगॆ काट-बोवन
+
+मारन मग मादिगनु आळागि कॆलस माडिकॊण्डु सुर-लोक-प्राप्तन् आद ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti śrīmatu Bahudhānya-saṁvatsarada Māgha-bahuḷa-pañcami-Bṛhavārad-
 
 andu Dēsavāṇiya Bamma-dēva-heggadeya haḷya Bhairava-dēvarige Kāṭa-bōvana

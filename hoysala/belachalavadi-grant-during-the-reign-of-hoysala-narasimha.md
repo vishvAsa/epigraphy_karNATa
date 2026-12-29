@@ -8,6 +8,21 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्रीमन्-महा-मण्डलेश्वर श्री-नारसिंह-देवरु दोरसमुद्रद नॆलवीडिनलु प्रिथ्वी-राज्यं
+
+गॆय्युत्तम् इरॆ खर-संवत्सरद श्रावण-सुद्ध १ आदिवारद् अन्दु कुमारण-बीडिन शीतलवारिय
+
+श्री-रामनाथ-देवर्ग्गॆ पूजा-निवेद्यक्कॆ श्रीमन्-महा-प्रधान सर्व्वाधिकारि हॆर्गडॆ-कल्लयन
+
+सन्निधानदलु पदि-नाड यीर्-ऎप्पत्तुं बॆळतुलवाडिय धारा-पूर्व्वकं माडि कॊट्टरु आ-भूमियॊळगॆ
+
+अल्लिय मूल-स्थान-देवरिगॆ बिट्ट मण्णु बेलिय् ऒन्दु अल्लिय मूलिगरिगॆ बिट्ट मण्णु बेलि १ यी-धर्म्म-
+
+वन् अळ्दवङ्ग् अप्पुं नरक ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svasti śrīman-mahā-maṇḍalēśvara śrī-Nārasiṃha-Dēvaru Dōrasamudrada nelavīḍinalu prithvī-rājyaṃ
 
 geyyuttam ire Khara-saṃvatsarada Śrāvaṇa-suddha 1 Ādivārad andu Kumāraṇa-bīḍina S'ītalavāriya

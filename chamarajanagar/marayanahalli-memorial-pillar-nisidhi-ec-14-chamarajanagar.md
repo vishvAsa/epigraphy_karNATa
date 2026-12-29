@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 . . . . . . . . . र् स्सन्यसनं गॆय्दु मुडिपिदर् अवर शिषित्तियर् अप्प
 
-मादेविकन्तियर् न्निसिधिगॆय कम्भमन् निड़्सिद मङ्गळं
+मादेविकन्तियर् न्निसिधिगॆय कम्भमन् निऋसिद मङ्गळं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

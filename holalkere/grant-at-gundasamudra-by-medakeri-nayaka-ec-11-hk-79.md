@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 श्रीमतु सार्वरि-संवछरदलु बागूर चरन्ति रामगिरि-देवरिगॆ कामगॆत्ति-कस्तूरि-मॆदकॆरि-
 
-नायकरु गुण्डसमुद्रद पुरवर्ग्ग कॊटदु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+नायकरु गुण्डसमुद्रद पुरवर्ग्ग कॊटदु (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 कॊटॆव् आद-कारण यी-मान्यगळनू निन्न पुत्र-पौत्र-पारम्परियागि आ-चन्द्रार्कौ ...... क् ...
 
-आगि अनुभविसि बहुदु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+आगि अनुभविसि बहुदु (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

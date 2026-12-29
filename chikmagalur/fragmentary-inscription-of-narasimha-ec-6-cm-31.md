@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 ........... नागण्णनु गुळदबॆ ............ कॊळग गदॆ खण्डुगद बॆदॆ मक-गवुडन
 
-बिट्ट ...... ण्णनु गळद ......... (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् ग्रन्त् अन्द् फ़िनल् वॆर्सॆस्)........
+बिट्ट ...... ण्णनु गळद ......... (here follow details of grant and final verses)........
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

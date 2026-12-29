@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 कनु तेमगॊण्ड्ल .. कुरुव .. त्तगारु कटिबिट्टु चॆलुव-वॆङ्कटेश्वरगॆ वैभोगक्कॆ आळु
 
-वॊन्दकॆ गटि ७१ (इम्प्रॆचतॊर्य् फ्रसॆस्)
+वॊन्दकॆ गटि ७१ (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

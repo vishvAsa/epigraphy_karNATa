@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 श्वर श्री-वीर-चिक्क-वॊडॆयरु कटिसिद-कॆरॆगॆ यिकिदु व ग १०० भत्त-ख ५० ......... पुरद
 
-कम्माड़-रामोजन मक्कळु नागोज हॊय्द-शासन
+कम्माऱ-रामोजन मक्कळु नागोज हॊय्द-शासन
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

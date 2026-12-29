@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्îमत् गॊग्गिय मनॆ-यगति . . . . . . . . .
+स्वस्ति श्रीमत् गॊग्गिय मनॆ-यगति . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

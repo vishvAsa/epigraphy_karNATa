@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+॥ पुट्टरङ्गेश्वर ॥
+
+(ऒन् थॆ ब्रस्स् दॊऒर्-फ़्रमॆ ऒफ़् थॆ समॆ ष्रिनॆ.)
+
+चामराजनगरदल्लि चिक्कबुद्धीयवर मातु-श्रीयवर हॆसरिनिन्द प्रतिष्-
+
+ठितराद पुट्टरङ्गेश्वर-देवस्थानक्कॆ अम्बाविलासद गुरिकार मल्लप्पन-
+
+वरिन्द हित्ताळॆ-चौकत्तु गुब्बी-कद-सहित माडिसि वप्पिशिद निलुविन सेवार्थ ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 ॥ Puṭṭaraṅgēśvara ॥
 
 (On the brass door-frame of the same ṣrine.)

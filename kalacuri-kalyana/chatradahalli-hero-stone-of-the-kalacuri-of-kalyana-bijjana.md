@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 यॆक्कलरस सुट्टु पोपल्लि ऎऱॆयम-गावुण्डन मग मण्डियम-गावुण्ड यिऱिदु सुर-लोक-
 
-प्राप्तन् आद | (उसुअल् फ़िनल् वॆर्सॆ).
+प्राप्तन् आद | (usual final verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

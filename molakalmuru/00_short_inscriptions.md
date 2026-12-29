@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मसिलि-स्ऽऎटि अण मलि-स्ऽऎटियर निसिद्बि
+मसिलि-शॆटि अण मलि-शॆटियर निसिद्बि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

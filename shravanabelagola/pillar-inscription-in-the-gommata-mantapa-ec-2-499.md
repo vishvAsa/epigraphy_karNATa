@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+सुभम् अस्तु। विक्रम-नाम-संव . . . . . . . . . . . . . . . . राज्य . . . .
+
+. . . . . . . . . . . . . . . . . .
+
+(North face).
+
+सक . . . . . न नमि . . . . . . र . . . . डि छलु . . . . . . लु . . .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 subham astu। Vikrama-nâma-saṁva . . . . . . . . . . . . . . . . râjya . . . .
 
 . . . . . . . . . . . . . . . . . .

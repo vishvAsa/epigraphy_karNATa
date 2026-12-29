@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 गॊडगिय् आगि कल नटु कॊटु भूमि-चन्दार्क्कर् उळन्न-बरं बाळ्वन्त् आगि
 
-कॊट्ट कॊडगिय शिला-शासन मङ्गळ महा श्री (उसुअल् फ़िनल् वॆर्सॆ)
+कॊट्ट कॊडगिय शिला-शासन मङ्गळ महा श्री (usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

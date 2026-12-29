@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 गुर्च्चि सुर-लोक-प्राप्तन् आद | अन्तु चौड-गौडन कूडॆ बिर्द्दडॆ ऎडगॆरॆयॊळगॆ .... प्रति-
 
-पालिसुवरु इदन्न् अळ्दङ्गॆ पञ्च- .... (फ़िनल् वॆर्सॆ अस् इन् नॊ. १ अबॊवॆ) ........
+पालिसुवरु इदन्न् अळ्दङ्गॆ पञ्च- .... (final verse as in No. 1 above) ........
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

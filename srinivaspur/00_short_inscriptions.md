@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति šरी देवण्डि-šईयनॆन पोगाद-वॆडत्तऱ्कु विट्ट दानम्
+स्वस्ति श्री देवण्डि-शीयनॆन पोगाद-वॆडत्तऱ्कु विट्ट दानम्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

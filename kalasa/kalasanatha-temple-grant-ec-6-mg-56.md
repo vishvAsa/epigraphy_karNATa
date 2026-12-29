@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 रिगं | चिरकळद . . . . . . . . . त गोत्रद . . . . . हॆब्बार्वन मग केशव-देवनु आ-चन्द्रार्कव्
 
-आगि माडिद धर्म्म (रॆस्त् चॊन्तैन्स् दॆतैल्स् ऒफ़् गिफ़्त् अन्द् उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆ)
+आगि माडिद धर्म्म (rest contains details of gift and usual final phrases and verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

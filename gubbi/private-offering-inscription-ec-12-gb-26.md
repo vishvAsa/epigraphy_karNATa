@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पुदगळि-गौडन मग उछॆ-गौडन मग नञ्जॆ-गौड म्âडिद भक्ति
+पुदगळि-गौडन मग उछॆ-गौडन मग नञ्जॆ-गौड माडिद भक्ति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

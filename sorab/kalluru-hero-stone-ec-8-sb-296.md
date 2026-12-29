@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 वल्लि केति-गौडन मग गॊण्टॆय केतयनम् कॊ .. पन्दॊळ् कुदुरॆय कणतॆ तळ्त् इऱिदु मॆऱॆदु सुर-
 
-लोक-प्राप्तन् आद (उसुअल् फ़िनल् वॆर्सॆ).
+लोक-प्राप्तन् आद (usual final verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

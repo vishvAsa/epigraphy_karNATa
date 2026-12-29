@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+दुन्दुभि-संवत्सरद कार्त्तिक-सुद्ध-त्रयोदशि-बुधवार-वितीपातद् अन्दु
+
+चाकि-सॆट्टिय मग चाडि-सॆट्टि चॆन्न-केशव-देवर पूजॆगॆ महाजनङ्गळ
+
+वसदलु मालॆगारगॆ कॊट्ट गद्याण वॊन्दु १ ॥ सुङ्कदवरु बिट्टु ...
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Dundubhi-saṁvatsarada Kārttika-suddha-trayōdaśi-Budhavāra-vitīpātad andu
 
 Cāki-Seṭṭiya maga Cāḍi-Seṭṭi Cenna-Kēśava-dēvara pūjege mahājanaṅgaḷa

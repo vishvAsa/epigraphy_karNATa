@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 .... तन्न हळॆगॆऱॆय.. . सहित मत्तरु ........... .. णवॆय ... तॆऱुवनु नॆल-चन्द्रन्
 
-उळ्ळनक सलिसिसुवरु ... (उसुअल् फ़िनल् फ्रसॆस्)
+उळ्ळनक सलिसिसुवरु ... (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

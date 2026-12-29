@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति šर्î छन्दय्यम् . . . . . . . . . . . . .
+स्वस्ति श्री छन्दय्यम् . . . . . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -29,7 +29,7 @@ Be it well. Chandayya (? fell wounded).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति šरी चोळ-महाराजन्-अय्य अय्यण . . . .
+स्वस्ति श्री चोळ-महाराजन्-अय्य अय्यण . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -162,7 +162,7 @@ dalu penugoṁḍeya 1
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î नरशिम्ग-र्âयर धर्म ||
+श्री नरशिम्ग-रायर धर्म ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

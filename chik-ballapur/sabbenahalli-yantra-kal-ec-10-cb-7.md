@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 किम्पुरुषर कटु ॐ नमो महङ्काळ्यर कटुवॆ बयिरुवन कटु
 
-दुर्गिय कटुवॆ पटदरसिय कटु ॐ नमो भगवते ॐ नमš šइवाय
+दुर्गिय कटुवॆ पटदरसिय कटु ॐ नमो भगवते ॐ नमश् शिवाय
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

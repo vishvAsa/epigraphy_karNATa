@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+परवसदॊळ् ऎनगॆ बॆरदु । दॊरकॊण्डुदु दण्डुम् इदनॆ किडिपुदु बेगॆयिं ।
+
+परिवन्दुद् इल्लि मान्डॊडॆ । परिभव-पतम् ऎन्दु बगॆदु पूण्ड् इन्तह पॊळल् ॥
+
+अऱिव् ऒन्द् इल्लदॆयुम् आय-धनम् किडॆ पोळ्दु . . . . ल्तु मत्त् अळ्पिदर् ऎल्लरु . . . . ऱ दॊरयमन् आहव . . . .
+
+.. पुङ्गळद सॊक्कन्न
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Paravasadoḷ enage beradu । dorakoṇḍudu daṇḍum idane kiḍipudu bēgeyiṁ ।
 
 parivandud illi mānḍoḍe । paribhava-patam endu bagedu pūṇḍ intaha poḷal ॥

@@ -24,6 +24,13 @@ Plavanga-sam || Chayitra su | śrī svāmi Durgammaku saṭu Bāskaraiya śēva
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+हिवलम्बि नाम स॥ वयिशाक शु ३ लु निगल्लु पाशिस्वनाथस्वामि-बस्तिगॆ राय-
+
+दुर्गद यगअपनु वपिशिद गन्तॆ स १¾
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Hivalambi nāma sa॥ Vayiśāka śu 3 lu Nigallu Pāśisvanāthasvāmi-bastige Rāya-
 
 durgada Yagaapanu vapiśida gante sa 1¾

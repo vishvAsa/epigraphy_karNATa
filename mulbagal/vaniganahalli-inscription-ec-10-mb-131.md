@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 आगि आ-चन्द्रार्क-स्थायिय् आगि मङ्गरसन मक्कळु-मक्कळुगळ्गॆ तपदॆ
 
-सलुवुदु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+saluvudu (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

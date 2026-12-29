@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 भक्षिसुवातं सन्ता- | न-क्षयम् आयु-क्षयम् कुल-क्षयम् अक्कुम् ||
 
-(उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+(usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

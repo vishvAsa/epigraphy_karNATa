@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 (North side)
 
-श्रीमत्-केशवन् ऎंबिनं क्रमव ताम् नि.....ळ्दं ध्ड़्वं ||
+श्रीमत्-केशवन् ऎंबिनं क्रमव ताम् नि.....ळ्दं धृवं ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

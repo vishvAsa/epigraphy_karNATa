@@ -8,6 +8,29 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्री गुरुभ्योनमह् प्रजाप्त सम्वच्छरद पुस्य सुध ५ सो दन्दु स्वɛ
+
+समस्त प्रशस्ति सहित श्री विरप्रताप चक्रवअर्त्थि नरसिन्गदेवर कोम
+
+बल्लालदेवरु सुखम् राज्यम् गेयियुत्तम् इर्दल्लि-स्वस्ति समस्त-प्रशस्ति-सहित
+
+नन्दिनाथ वीरभद्रदेवरु . . . नरस . . .
+
+. तम्म को न-गौदुगल मग . . वोगेय-
+
+य्दन सोम र ग . ॥
+
+कगे रे सयिगलन् इक्कि हरहदलि, नाग सेनबोव
+
+. . . पदिइनयन मग . . मल्लयन
+
+गल् नदसि नवमञ्गे दु स्तन् आगि वम्
+
+मादि मयि
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 śrī gurubhyōnamah Prajāpta samvaccharada Pusya sudha 5 So dandu svaɛ
 
 samasta praśasti sahita śrī virapratāpa cakravaartthi Narasingadēvara koma

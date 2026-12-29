@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 यीश्वर-संवत्सरद श्रावण-ब .. . ल्लु श्रीमत्-हिरियण-गौडरु मारदॆहळ्ळ्यलि .. गॊलमय..
 
-......... .. .. हॊलद कट्टु-कॊडगॆ (उसुअल् फ़िनल् फ्रसॆस्).
+......... .. .. हॊलद कट्टु-कॊडगॆ (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

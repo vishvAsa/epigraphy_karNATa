@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(लॆफ़्त् सिदॆ) स्वस्ति श्रीमनु महा-प्रधानं हिरियरस-दण्णायकरु नागर-नवि-
+(left side) स्वस्ति श्रीमनु महा-प्रधानं हिरियरस-दण्णायकरु नागर-नवि-
 
 लॆय नागेश्वर-देवर निवेद्यक्कॆ बिट्ट भूमि हिरिय-कॆरॆय कॆळगॆ गद्दॆ
 
@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 भूमिय दत्ति || हिरिय-कॆरॆय कॆळगॆ गद्दॆ सलगॆ ऒन्दु || मूड-गोडिय कॆयि
 
-(उसुअल् फ़िनल् वॆर्सॆ) श्री
+(usual final verse) श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

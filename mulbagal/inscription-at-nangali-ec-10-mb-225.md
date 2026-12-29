@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 नङ्गलिय कयिलासम्-उडॆयार सोमॆय-देवर मडवळद कॆरॆ सुङ्क-सुवर्ना-
 
-दाय (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+दाय (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

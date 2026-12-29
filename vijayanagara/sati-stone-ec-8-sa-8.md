@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+नमस् तुङ्ग-&च्. ॥
+
+सक-वरुस १३३२ विरोधि-संवत्सरद फाल्गुण-सुद्ध-७ आ^अ देव-रायरु राज्यवन् आळुव-
+
+कालदलि बिऱूर बॊम्म-गौडन मगनु मादप्पनु स्वर्ग्गस्तन् आदनु आतन मदवळ्गॆ मसण्-
+
+अक्कनु सहगमनव् आडळु मङ्गळ महा श्री
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 namas tuṅga-&c. ॥
 
 Saka-varusa 1332 Virōdhi-saṁvatsarada Phālguṇa-suddha-7 Ā^A Dēva-Rāyaru rājyavan āḷuva-

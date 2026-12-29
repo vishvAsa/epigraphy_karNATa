@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 दळवायि . . . मठ कॆरॆ तोट . . . . . माडिसि श्रीनतु सज्जन-शुद्ध-शिवाचार-सम्पन्नर् आद
 
-द्यावा-प्ड़्थ्वी-महा . . . . . .
+द्यावा-पृथ्वी-महा . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -238,7 +238,7 @@ Malamāvuka . . yā Retiyā thabho
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . यस छेत्[इ]य मधा वेत्[इ]क छ[प] . . . .
+. . . . यस चेत्[इ]य मधा वेत्[इ]क च[प] . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

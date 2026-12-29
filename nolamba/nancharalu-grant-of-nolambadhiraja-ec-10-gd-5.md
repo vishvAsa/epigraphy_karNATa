@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति šरी नॊळम्बाधिराज प्ड़्थुवी-राज्य...गॆयॆ..तुमण्णॊळगण मण्णिदु
+स्वस्ति श्री नॊळम्बाधिराज पृथुवी-राज्य...गॆयॆ..तुमण्णॊळगण मण्णिदु
 
 ब्रमदाय राजमन पदिर्क्कॊळग् आळ् दॆसॆगॆ गुण्डल-ऊर् आळ्युम् ऒक्कलु सलिपॊ
 
-(उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+(usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

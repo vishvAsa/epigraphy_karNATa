@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्रीमन्-महा-मण्डलेश्वर त्रिभुवन-मल्ल पॊय्सळ-देव तळकाडल् बिट्टि-देव राज्यं
+
+गय्यल् उदॆयादित्य्-अरसर मगळ् एचल-देवि काल-गॆय्यल् कोडहळ्ळ्य मादॆय बास विजयितमङ्गलदळ्
+
+वॆळॆवळ्यल् ऎळ्दारहद . . . ऒन्दु हणविन मण्ण काद । तप्पिदडॆ कविलॆयं कॊन्द ब्रह्माति
+
+ममुआचीरि माळ्द कल आरम्ब माडिसिद ब . . . . कमा . . . .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svasti śrīman-mahā-maṇḍalēśvara Tribhuvana-malla Poysaḷa-Dēva Taḷakāḍal Biṭṭi-Dēva rājyaṃ
 
 gayyal Udeyādity-arasara magaḷ Ēcala-Dēvi kāla-geyyal Kōḍahaḷḷya Mādeya Bāsa Vijayitamaṅgaladaḷ

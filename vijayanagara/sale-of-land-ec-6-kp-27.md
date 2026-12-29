@@ -56,7 +56,7 @@ of witnesses and usual final verse)
 
 ऒक्कलन् इक्कि आगु-माडिकॊन्डु प्रति-वर्षवु ना माडिद छत्रद धर्मवनु नडिसि बहिर् ऎन्दु
 
-नम स्व-रुचियिन्द ऒडम्बट्टु कॊट्ट ओलॆ यिन्त् अप्पुदक्कॆ साक्षिगळु (रॆस्त् चॊन्तैन्स् नमॆस् ऒफ़् wइत्नॆस्सॆस्)
+नम स्व-रुचियिन्द ऒडम्बट्टु कॊट्ट ओलॆ यिन्त् अप्पुदक्कॆ साक्षिगळु (rest contains names of witnesses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

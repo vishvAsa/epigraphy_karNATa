@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-तिरुमण्टप-श्âमिवर् धन्मं तिल्लैन्âयकन्.
+तिरुमण्टप-शामिवर् धन्मं तिल्लैनायकन्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

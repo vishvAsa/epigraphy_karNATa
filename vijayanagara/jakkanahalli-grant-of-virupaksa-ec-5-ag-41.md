@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 महाजनगळ . . . प हळ्यनु स्वयं भागक . . . . . . . . . अरॆ-हॊन्नु आ-ग्राम-
 
-दवरु . . . . . . . . . . . . . . . (उसुअल् फ़िनल् वॆर्सॆस्).
+davaru . . . . . . . . . . . . . . . (usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

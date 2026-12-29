@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 स[ब]स पेरमडि-भड[स]
 
-पडितस छ्हाय्[आ]-थं[भो] ॥
+पडितस छाय्[आ]-थं[भो] ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

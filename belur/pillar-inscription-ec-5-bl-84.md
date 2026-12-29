@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 कार्य्यक्कॆ कॊट्ट गद्याणव् आऱु अन्तु गद्याण ११ यी-धर्म्मव नडसलु सकळ-
 
-भक्तर् ऒडॆयरु (अनॊथॆर् सिदॆ ऎफ़्फ़चॆद्)
+भक्तर् ऒडॆयरु (another side effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

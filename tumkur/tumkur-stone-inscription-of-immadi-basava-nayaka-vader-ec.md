@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 त्सर-ज्येष्ठ-बहुळ १३ ल्लु .. रॆयाद इम्मडि-बसव-नायक-वडेरु .... गलिगॆ कॊट्ट मदुवॆ ..
 
-.... शासनद विवर ...... वरहा १० ................ (इम्प्रॆचतॊर्य् फ्रसॆस्).
+.... शासनद विवर ...... वरहा १० ................ (imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

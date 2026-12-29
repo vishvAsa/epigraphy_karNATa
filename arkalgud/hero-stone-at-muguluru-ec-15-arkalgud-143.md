@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 स . . . ऱु ललु . . . . . गट्टकॆरिय हुणिसॆय उर . . . .
 
-गद्दॆ भ्ûमिय . . . .
+गद्दॆ भूमिय . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

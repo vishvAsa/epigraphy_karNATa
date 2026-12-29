@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 कॆय ग्रामगळ्गॆ आर्-ऒब्बरु मदुवॆय माडिदरु सुङ्कव् इल्ल ऎन्दु नाड
 
-गवुण्डपगळ मुन्दिट्टु हाकिस्त धर्म-शासन (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+गवुण्डपगळ मुन्दिट्टु हाकिस्त धर्म-शासन (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

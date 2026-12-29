@@ -30,7 +30,7 @@ unicode_script = "devanagari"
 
 कटुकॊडगियन्नु नीवु पुत्र-पौत्र-पारम्परॆयागि अनुभविसिकॊन्डु यी-धर्म कॆऱॆय कटुवदकॆ
 
-कॊट कटु-कॊडगॆगॆ आरु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+कॊट कटु-कॊडगॆगॆ आरु (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

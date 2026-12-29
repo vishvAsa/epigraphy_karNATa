@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 मद्-राजेन्द्र-प्रितुवी-कॊङ्गाळ्व-देवरु निवेद्यक्क् ऎल्लक्कॆ हिरिय-कॆरॆय कडॆ-
 
-य . . . . . . ळ्य-भूमिय बिट्टरु (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆस्).
+य . . . . . . ळ्य-भूमिय बिट्टरु (usual final phrases and verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

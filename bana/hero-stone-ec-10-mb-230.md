@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . šरी माभलि-बाणरस प्ड़्थु . . . . माक्कु . . . . राक्कोसि आळ्वन्दु तॊऱुगॊळ्ळो
+. . . . श्री माभलि-बाणरस पृथु . . . . माक्कु . . . . राक्कोसि आळ्वन्दु तॊऱुगॊळ्ळो
 
-. . . र्भिवोळ् šअत्तर्
+. . . र्भिवोळ् शत्तर्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

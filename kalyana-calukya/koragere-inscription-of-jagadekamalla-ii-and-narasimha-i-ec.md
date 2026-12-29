@@ -80,7 +80,7 @@ unicode_script = "devanagari"
 
 वारदन्दु शिवसक्ति-देवर शिस्यर् अप्प केशवशक्ति-देवर कालम् कर्च्चि धारा-पूर्व्वकं माडि
 
-तायि नाल्वरुव् इद्दु बिट्ट गद्दॆ (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् गिफ़्त् अन्द् उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆ)
+तायि नाल्वरुव् इद्दु बिट्ट गद्दॆ (here follow details of gift and usual final phrases and verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

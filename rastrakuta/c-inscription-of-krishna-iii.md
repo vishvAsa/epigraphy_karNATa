@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ती श्री ||[— श्री-कन्नरदेवऱ्क्कु याण्डु पदिनेळावदु मुनैप्पादि-त्तिरुनावलूर्-त्ति[रुत्]तॊन्दि(न्दि)श्वरत्तु मा(म)हादेवर्[क्]कु स्वस्ति शुक्रान्म(न्व)य्-ओदयाचल्-आदित्य श[क्]तिनाथ सिंह-द्ध्वज शिखि-मकर-ल(ला)ञ्छन मलैयकुल्-ओ-
+
+त्भ(द्भ)व मलैयकुल-शू(चू)लामनी श्रीमत्(न्)-नरसिम्हव[र्*]म्मा मिलाद्-उदैय नात्तान् शित्तवदवन्-आगिय नरसिम्हव[न्]मन् वैत्त नॊन्दा-विलक्क्=ऒन्ऱिनुक्कु वैत्त पॊन् पदिन् कळञ्जु [।१*] इ-प्पॊन् पदिन् कळञ्जु[न्]=गॊन्दु वॆन्-
+
+नैनल्लूर्-नात्तु-च्चॆवलै सभैयोमुम् ऊरोमुम् आत्तु नूऱ्ऱु नाळि नॆय् [क्]ऒदु वन्दु मादेवियालेय् शन्त्रादित्यवल् अत्तुवोम्=आनोम् शॆवलै सभै ऊरोम् [।१*] ईल-विलक्कु ऒन्ऱु ||— इदु पन्-माह्[ए]श्वर[र्*]
+
+इरक्षै ||[—
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svastī śrī ||[— Śrī-Kannaradēvaṟkku yāṇḍu padinēḷāvadu Munaippādi-Ttirunāvalūr-Tti[rut]tondi(ndi)śvarattu Mā(ma)hādēvar[k]ku svasti Śukrānma(nva)y-ōdayācal-āditya Śa[k]tinātha siṁha-ddhvaja śikhi-makara-la(lā)ñchana Malaiyakul-ō-
 
 tbha(dbha)va Malaiyakula-śū(cū)lāmanī śrīmat(n)-Narasimhava[r*]mmā Milād-udaiya nāttān Śittavadavan-āgiya Narasimhava[n]man vaitta nondā-vilakk=onṟinukku vaitta pon padin kaḷañju [।1*] i-ppon padin kaḷañju[n]=gondu Ven-

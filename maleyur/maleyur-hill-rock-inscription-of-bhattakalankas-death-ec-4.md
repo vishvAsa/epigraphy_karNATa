@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्रीमच्-छाके शरागुइ-व्यसन-हिमगु-सङ्ख्यामितॆ श्रीमुखाब्दे
+
+पौषे मासे त्रयोदश्य्-अवनिज-दिवसे धातृ-भे चाप-लग्ने ।
+
+श्रीमद्-देशी-गणाग्र्यः कनकगिरि-वरे सिद्ध-सिंहासनेशः
+
+प्रापद् भट्टाकलङ्कस् सु-मरण-विधिनास्मिन् गिरौ नाक-लोकम् ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śrīmac-chākē śarāgui-vyasana-himagu-saṅkhyāmite Śrīmukhābdē
 
 Pauṣē māsē trayōdaśy-Avanija-divasē Dhātṛ-bhē Cāpa-lagnē ।

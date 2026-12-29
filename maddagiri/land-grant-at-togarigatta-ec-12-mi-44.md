@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 कन मग हॊन्नैगॆ हॊल-गदॆया तॊगरिगटदलि सर्वमान्यवागि पुत्र-पारम्परवियागि अनु-
 
-भविसुवदु ऎन्दु कॊट हॊल गदॆ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्.)
+भविसुवदु ऎन्दु कॊट हॊल गदॆ (usual imprecatory phrases.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

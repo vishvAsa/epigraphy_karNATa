@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 बॆसदिं धीवर-बाचॆय बिट्टॆयूर सिङ्गद मञ्च-गौड (य्)उरन् इऱिद हॆण्डिर्-उडॆय् उचि तुऱु-
 
-वं कॊम्बलि हलरं कॊन्दु सुर-लोक-प्राप्तन् आद || (फ़िनल् वॆर्सॆ अस् इन् नॊ. ५९ अबॊवॆ.)
+वं कॊम्बलि हलरं कॊन्दु सुर-लोक-प्राप्तन् आद || (final verse as in No. 59 above.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

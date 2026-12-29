@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-दुग्गमररस . . . विजधरन दॅगुल
+श्री-दुग्गमररस . . . विजधरन देगुल
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

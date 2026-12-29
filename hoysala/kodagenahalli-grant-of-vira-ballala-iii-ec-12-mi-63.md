@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 ... शौर्य निर्म्मल .. .. .. .. .. .. .. .. चूडामणि ............ प्रताप-चक्रवर्त्ति .....................
 
-वीर-बल्लाळ-देव (रॆस्त् इल्लॆगिब्लॆ)
+वीर-बल्लाळ-देव (rest illegible)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

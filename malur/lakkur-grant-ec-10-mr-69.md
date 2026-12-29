@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 राज-श्री-लचिराम-जमेदारवरिगॆ कोटॆ-कॊडिगॆ कॊटदु हॊल-ख २ कण्डुग यि-
 
-जारु पुत्र-पौत्र-पारम्परियागि कॊटु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+जारु पुत्र-पौत्र-पारम्परियागि कॊटु (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+ह्रियमाणावकाशं तु दानप्रीत्या पुनः पुनः ।
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . ना
+
+न प्रसेहे मनस् तस्य चेह्हेददुःखं विगाहितुम् ॥
+
+न प्रसेहे मनस् वस्या त्रैवदुह्खा विगाहितुम्
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 hriyamāṇāvakāśaṁ tu dānaprītyā punaḥ punaḥ ।
 
 . . . . . . . . . . . . . . . . . . . . . . . . . . nā

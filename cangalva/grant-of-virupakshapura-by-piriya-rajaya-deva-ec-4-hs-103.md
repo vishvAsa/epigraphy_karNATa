@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 यी-धर्मकॆ तपिदव गुरु . . . . . . जङ्गम-द्रोहि तीर्थ-प्रसादकॆ हॊरगु देव-लोक-मर्त्य-
 
-लोककॆ हॊरगु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्, &च्)
+लोककॆ हॊरगु (usual imprecatory phrases, &c)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

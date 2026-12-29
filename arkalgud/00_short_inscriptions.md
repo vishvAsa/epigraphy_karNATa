@@ -24,6 +24,13 @@ Samvat 1159 Phālguṇa badi 4 bhāhām sakka ni ||
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+. . . मधेनु साक्षरिक-सुरद्रुमं सुकवि-बान्धवन् इष्ट-विशिष्ट-सज्जना-
+
+भरण पङ्कज-भ्रमरन् ऎम्बुदु धारिणि राम-देवनं ॥ हरिहराय
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 . . . madhēnu sākṣarika-suradrumaṁ sukavi-bāndhavan iṣṭa-viśiṣṭa-sajjanā-
 
 bharaṇa paṅkaja-bhramaran embudu dhāriṇi Rāma-dēvanaṁ ॥ Hariharāya
@@ -39,6 +46,13 @@ Praises of the above Râma-dêva.
 - **Pramāṇa:** [`inp.epigraphy.deccan.arkalgud.basavapatna-oil-mill-inscription-ec-15-arkalgud-111`](https://indike.org/pramana/inp.epigraphy.deccan.arkalgud.basavapatna-oil-mill-inscription-ec-15-arkalgud-111) · **Language:** `kn`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+श्रि-हनुमन्तेश्वर-देवरिगॆ नन्दा-दीविगॆगॆ कॊन्गभद्रनु इक्किसिद गाण।।
+
+गॊट्ट . ल . .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 śri-Hanumantēśvara-dēvarige nandā-dīvigege Kongabhadranu ikkisida gāṇa।।
 
@@ -145,7 +159,7 @@ trāhi māṃ deva . . . . . . . . . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. भ्âनु-सम्वत्सरद छैत्र-सुध बुधव्âरदन्दु
+. भानु-सम्वत्सरद छैत्र-सुध बुधवारदन्दु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -203,7 +217,7 @@ Araśikere Cikka-Rangappanavara maga Nāraṇappa sēva Rangasōmige ||0||—
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सॊलॆ व्îरकॊतप . . . वरजय . मग्गॆय उरळिनलु छिक्कणण मग
+सॊलॆ वीरकॊतप . . . वरजय . मग्गॆय उरळिनलु छिक्कणण मग
 
 मरण बिद्द.
 </details>
@@ -253,7 +267,7 @@ tuṟi
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नकर्âछ कडिव मदसनदलिर्द्द
+नकराछ कडिव मदसनदलिर्द्द
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -281,7 +295,7 @@ Nakarâcha kaḍiva madasanadalirdda
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. क्स्हि बॆळगलिळॆ कळिमर स्âक्स्हि
+. क्स्हि बॆळगलिळॆ कळिमर साक्स्हि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -337,7 +351,7 @@ Cikadēvarāyana sēve.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î र्âमय-लिन्गनरु |
+श्री रामय-लिन्गनरु |
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -379,6 +393,15 @@ Sādharaṇa-nāma-samvatsarada Kārtika śu 3 lu śrīmatu ha . . . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+. . . दग्नि-रामन लीलॆयन् आन्त् उदात्त-गुण-गौरवदॊळु रघु-वंश-रामन-
+
+वोलॆ पॊदळ्दु रञ्जित कॊङ्ग-राज्य-करणाग्रणियं विभु-मन्त्रि-रामनं ॥
+
+श्री-रामनाथ-देव शरणं ।
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 . . . dagni-Rāmana līleyan ānt udātta-guṇa-gauravadoḷu Raghu-vaṁśa-Rāmana-
 
 vōle podaḷdu rañjita Koṅga-rājya-karaṇāgraṇiyaṁ vibhu-mantri-Rāmanaṁ ॥
@@ -414,7 +437,7 @@ raktakṣa saṁvacake ākāparanada . . laya
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . . . . . ण्ड गौडन जक्क . . . . म्âडिसि डौन म्âहनमय . .
+. . . . . . . . ण्ड गौडन जक्क . . . . माडिसि डौन माहनमय . .
 
 . . मनटन . . . .
 </details>
@@ -476,7 +499,7 @@ yidharmyayāruaḷi
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-छॆन्नर्âय
+श्री-छॆन्नराय
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -46,7 +46,7 @@ unicode_script = "devanagari"
 
 बिट्ट दत्ति श्री-निट्टुर-सोमबनाथगॆ बॆट्टद . . . . . . . . . गवुडनहळ्ळ्य बिट्टनु देवर भोग
 
-. . . . . . . . . . . . . . . . . . डनहळ्ळ्य सीमॆ ईशान्य (रॆस्त् ऎफ़्फ़चॆद्)
+. . . . . . . . . . . . . . . . . . डनहळ्ळ्य सीमॆ ईशान्य (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

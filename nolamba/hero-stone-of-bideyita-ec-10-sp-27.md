@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 सत्तन् आतङ्गॆ बटाररु कॊट्टुदु इङ्गुणमेदिनॊळ् ऒकुळं कळनि सर्व्व-
 
-परिहारम् (उसुअल् फ़िनल् फ्रसॆस्)
+परिहारम् (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

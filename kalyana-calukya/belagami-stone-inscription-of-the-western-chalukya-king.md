@@ -136,7 +136,7 @@ unicode_script = "devanagari"
 
 . . . . . . . . . माडित्तं मेदिनिय् अऱियल्के . . . . . (उसुअल् फ़िनल्
 
-वेर्सेस्) . . . . . . भक्ति-समुद्भवोऽस्तु ॥ (रेस्त् गोने).
+वेर्सेस्) . . . . . . भक्ति-समुद्भवोऽस्तु ॥ (rest gone).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

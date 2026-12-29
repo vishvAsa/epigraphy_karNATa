@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 श्वरि-अम्मवारिकि तन भकुतिनिञ्चि चेयिच्चिन मण्टपं सूरि-चन्दुलु-
 
-आदिगा वुण्डेदि (इम्प्रॆचतॊर्य् फ्रसॆस्)
+आदिगा वुण्डेदि (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

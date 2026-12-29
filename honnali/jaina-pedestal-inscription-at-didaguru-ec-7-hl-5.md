@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 ऒन्दु ऎळ्ळु नवनॆ मत्तर् ऒन्दु अडकॆ-दोण्ट कम्म १५ इनितुवम् आ-चन्द्रार्क्कम् सलुवन्तागि
 
-कॊट्टड़् स्वस्ति
+कॊट्टऋ स्वस्ति
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

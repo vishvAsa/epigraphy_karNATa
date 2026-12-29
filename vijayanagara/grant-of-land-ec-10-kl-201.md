@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 यिरिगि-सॆट्टिगॆ कॊट्टॆवु यिदकॆ आरु तप्पिदरू गङ्गॆय तडियल्लि कपिलॆय कॊन्द
 
-पापदल्लि होहरु (उसुअल् फ़िनल् वॆर्सॆस्) मङ्गळ महा श्री
+पापदल्लि होहरु (usual final verses) मङ्गळ महा श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

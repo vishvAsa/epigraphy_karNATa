@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 स्वस्ति श्री समस्त-कुल .. लब्ध-भास्करादित्य ........ यान्वित कन्नर-देव-राज्योदय सान्तरम्
 
-अम्मण-देव कड़वूर नाळ कु ........ सर्ग्ग (स्तॊप्स् हॆरॆ).
+अम्मण-देव कऱवूर नाळ कु ........ सर्ग्ग (stops here).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

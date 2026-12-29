@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 सिला-शासनव् आगि नडसिकॊट्टॆवु पुत्र-पौत्र-पारम्परॆयागि सुखदलि अनुभ-
 
-विसि बहर् आगि निमगॆ गल्ल हाकिसि कॊट्ट-शासन (उसुअल् फ़िनल् फ्रसॆस्).
+विसि बहर् आगि निमगॆ गल्ल हाकिसि कॊट्ट-शासन (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

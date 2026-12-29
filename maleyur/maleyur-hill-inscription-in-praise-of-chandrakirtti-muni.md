@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+कोकिल-ललनालापन-कौशल-जनितावलेप-लोपकरी ।
+
+श्री-चन्द्रकीर्त्ति-सुमुनेर् ब्भावक-चूडामणेर् व्वाणी ॥
+
+सारतर-विभवदॊळ् सुकु- । मारतॆयॊळ् सुजन-वृत्तियॊळ् ब्रह्म-सुतं ।
+
+गो-राजं गो-राजं । गो-राजं कूचि-राज सितगर गण्डं ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Kōkila-lalanālāpana-kauśala-janitāvalēpa-lōpakarī ।
 
 śrī-Candrakīrtti-sumunēr bbhāvaka-cūḍāmaṇēr vvāṇī ॥

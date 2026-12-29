@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+बाहुबलि-पण्डित-देवरु ।
+
+नयकीर्त्ति-ब्रति-नन्दनं सकळ-विद्या-चक्रवर्त्त्य्-आह्वयं ।
+
+द्वय-भाषा-कविता-त्रिणेत्रन् उरु-होरा-शास्त्र-सर्व्वज्ञकं ।
+
+नय-युक्तं वर-मूल-सङ्घद् ऒडॆयं देशी-गणाग्रेसरं ।
+
+प्रियदं पुस्तुक-गच्छ-पूर्ण्ण-तिळकं श्री-कॊण्डकुन्दान्वयं ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Bāhubali-paṇḍita-dēvaru ।
 
 Nayakīrtti-brati-nandanaṃ sakaḷa-vidyā-cakravartty-āhvayaṃ ।

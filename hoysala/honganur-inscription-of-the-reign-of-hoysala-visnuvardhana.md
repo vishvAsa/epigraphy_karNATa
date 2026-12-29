@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री-प्रताप-चक्रवत्ति पोशळ...... देवन् प्ड़्थु ...........
+स्वस्ति श्री-प्रताप-चक्रवत्ति पोशळ...... देवन् पृथु ...........
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

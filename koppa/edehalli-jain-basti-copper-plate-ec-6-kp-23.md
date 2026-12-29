@@ -36,7 +36,7 @@ unicode_script = "devanagari"
 
 गेरुसॊप्पॆ-समन्तभद्र-देवर शिष्यरु गुणभद्र-देवरु अवर शिष्यरु वीरसेन-देवरिगॆ
 
-कॊट्ट भूमि-क्रय-पत्रद बरशि-कॊट्ट शासनद पट्टॆ (उसुअल् फ़िनल् फ्रसॆस्)
+कॊट्ट भूमि-क्रय-पत्रद बरशि-कॊट्ट शासनद पट्टॆ (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

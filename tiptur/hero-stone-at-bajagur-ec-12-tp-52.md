@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 जय .. .. ...... .. तनद .. .... गौडं तूळ्दु दाळ्य ... मल्ल बाहु ...... आहव-देव सु . ..
 
-(उसुअल् फ़िनल् फ्रसॆस्)
+(usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

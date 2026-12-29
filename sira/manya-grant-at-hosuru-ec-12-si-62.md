@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 . . . न मग . . डमण्ण-नायकर मग हनुमी-नायकरिगॆ . . . . दयपालिसि सीरे-गौडिकॆयन्न्
 
-मान्या पालिसि कॊट्टदु (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् गिफ़्त्)
+मान्या पालिसि कॊट्टदु (here follow details of gift)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

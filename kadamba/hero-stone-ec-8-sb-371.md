@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 कुप्पटूर कॆरॆय कोडियलि तिप्परस-नायकरु तागिदल्लि हॆगडॆ-माचय कादि तळ्त् इरिदु मॆरडु
 
-पलरम् कॊन्दु सुर-लोक-प्राप्तन् आद (उसुअल् फ़िनल् वॆर्सॆ) मङ्गळ महा श्री
+पलरम् कॊन्दु सुर-लोक-प्राप्तन् आद (usual final verse) मङ्गळ महा श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

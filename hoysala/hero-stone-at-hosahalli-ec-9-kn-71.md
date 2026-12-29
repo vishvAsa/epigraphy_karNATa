@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 गौण्ड मुदॆ-गौण्ड आ-काळ्-गौण्डन मक्कळु कूडि माडिसिद कल्लु सत्तु हडद भूमि मङ्गळ
 
-महा श्री यी-बिद्दवरिगॆ (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् ग्रन्त्)
+महा श्री यी-बिद्दवरिगॆ (here follow details of grant)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

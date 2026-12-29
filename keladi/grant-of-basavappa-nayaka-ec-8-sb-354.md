@@ -36,7 +36,7 @@ unicode_script = "devanagari"
 
 बारदन्तॆ यलन मुन्दिट्टु रेखे-प्रमाणु भूमिगॆ शिला-स्तापितव माडिसिकॊट्टु यी-कागदव शानभो-
 
-वन कडितक्कॆ बरसि तिरिगि कॊडुवदागि (नॊ मॊरॆ wरितिन्ग्).
+वन कडितक्कॆ बरसि तिरिगि कॊडुवदागि (No more writing).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

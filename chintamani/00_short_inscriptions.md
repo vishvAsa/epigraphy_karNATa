@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति šरी सकल..वनाšरय šरी....................
+स्वस्ति श्री सकल..वनाश्रय श्री....................
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

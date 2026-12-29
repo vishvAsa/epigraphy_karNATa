@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 धारा-पूर्वकवागि आ-चन्द्रार्क-स्थायियागि समर्पिसिदरु | सोमेश्वर (उसुअल्
 
-फ़िनल् वॆर्सॆ)
+final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

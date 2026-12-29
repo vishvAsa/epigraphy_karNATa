@@ -536,7 +536,7 @@ Mahavaraham.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-विछित्र-छन्दम्.
+विचित्र-चन्दम्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

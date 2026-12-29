@@ -126,6 +126,15 @@ mānya......
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्रीमतु प्लवङ्ग-संवच्छरद अस्वैज-बहुळ-पञ्चमि-शुक्रवारदन्दु श्री-मूल-सङ्-
+
+घद वीरसेन-देवर गुड्ड मसण-गौडन मग गॊरव-गौड पञ्च-नम(ह्)स्कार-समाधि-
+
+विधियिं स्वर्गस्थन् आद ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti śrīmatu Plavaṅga-saṃvaccharada Asvaija-bahuḷa-pañcami-Śukravāradandu śrī-Mūla-saṅ-
 
 ghada Vīrasēna-Dēvara guḍḍa Masaṇa-Gauḍana maga Gorava-Gauḍa pañca-nama(h)skāra-samādhi-
@@ -437,7 +446,7 @@ yoḷageko
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-विक्ड़्ति-संवत्सरद जेष्ट-ब ३ बु बॊम्म-गौडरु देवर पादकॆ सन्दरु ||
+विकृति-संवत्सरद जेष्ट-ब ३ बु बॊम्म-गौडरु देवर पादकॆ सन्दरु ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -482,6 +491,13 @@ kallamakadu
 - **Pramāṇa:** [`inp.epigraphy.deccan.sorab.tomb-stone-ec-8-sb-197`](https://indike.org/pramana/inp.epigraphy.deccan.sorab.tomb-stone-ec-8-sb-197) · **Language:** `kn`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+क्रोधि-संवत्सरद आस्वयिज-सु १३ सुक्रवारदलु तवनिधिय भयिरव-गौडर मदवळ्ति
+
+बॊम्मि-गौडि स्वर्ग्गस्तॆय् आदळु ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 Krōdhi-saṃvatsarada Āsvayija-su 13 Sukravāradalu Tavanidhiya Bhayirava-gauḍara madavaḷti
 

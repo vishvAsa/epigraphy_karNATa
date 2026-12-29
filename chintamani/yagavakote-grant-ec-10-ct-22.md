@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 कर नडिचेवारु.....लब यिचिनवारु यिदुकु साक्ष्यलु सन्द्य चन्द्र..
 
-....भविšइ..कॊण्ड बप्परु
+....भविशि..कॊण्ड बप्परु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

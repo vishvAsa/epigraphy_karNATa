@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 रुद्रशक्ति पिळ्ळ-जीय इन्त् इवरु मुख्यवाद समस्त-तपोधनर कालं तॊळदु धारा-पूर्व्वकं
 
-माडि बिट्ट दत्ति (फ़िनल् फ्रसॆस्)
+माडि बिट्ट दत्ति (final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

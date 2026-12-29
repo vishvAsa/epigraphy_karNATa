@@ -211,6 +211,15 @@ mānyadahola
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वभानु-स ॥ आषाढ-ब ३० लु मम्मतकि-साहेबरु मलुयगॆ हाकिकॊट
+
+मान्य यी-हॊल ऊटा माडिकॊण्डु तोट कापाडिकॊण्डु सुखदलु यिहदु सूर्य-
+
+चन्द्रादिगळु यिह-पर्यन्त्र अनुभविसिकॊण्डु यिरुवदु
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svabhānu-sa ॥ Āṣāḍha-ba 30 lu Mammataki-Sāhēbaru Maluyage hākikoṭa
 
 mānya yī-hola ūṭā māḍikoṇḍu tōṭa kāpāḍikoṇḍu sukhadalu yihadu sūrya-

@@ -8,6 +8,25 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+. प्रिथ्वीवल्लभ-महाराजाधिराज परमेस्वर परम . स
+
+विररग्ょ य विजॆया सुख-सन्कथा-विनोददिम्
+
+राज्यम् . शिइमतु यातकरि . १०५२ नॆय विजय-सम्-
+
+वत्सर सोमवार य गन्गवादिय नादॊळगन बन्गवादिय
+
+करुल दन सुपुत्र नागवुन्डन इनग निरुगुन्दनाद स्वस्ति श्रीमतु
+
+विरराजेन्द्र मरुगैनादाळ्व नायक तुरुवॆयकॆरॆय . कय्य . .
+
+सिवपादसेखर . न गुनसम्पम् . तुरु वमन सुरलोक-प्राप्तन्
+
+आद॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 . prithvīvallabha-mahārājādhirāja paramēsvara parama . sa
 
 viraragょ ya Vijeyā sukha-sankathā-vinōdadim

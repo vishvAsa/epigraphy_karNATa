@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 भोग-तॆजस्-स्वाम्यदिं आ-चन्द्रार्क-स्थायि. . . सुखदिं अनुभविसि ऎन्दु अच्युत-देव-महा . . .
 
-. . जीर्णोद्धारव माडि पालिसिदरु (उसुअल् फ़िनल् वॆर्सॆस्) श्री
+. . जीर्णोद्धारव माडि पालिसिदरु (usual final verses) श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

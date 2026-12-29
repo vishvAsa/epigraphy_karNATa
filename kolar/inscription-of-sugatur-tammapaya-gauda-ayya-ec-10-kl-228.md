@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-šउभम् अस्तु व्यय-संवत्सरद वैšâख-ब ५ सुगट्ûर तमपय-गवुड-
+शुभम् अस्तु व्यय-संवत्सरद वैशाख-ब ५ सुगटूर तमपय-गवुड-
 
 ayanavara (8 lines gone)
 </details>

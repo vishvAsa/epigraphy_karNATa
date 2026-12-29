@@ -8,6 +8,29 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+. कलिपुतॆ . बिन्ग॥ प दिद नु . . ब्दि . द
+
+विदु क म्नि यद यॊल .
+
+तुमॊ . मत्तॆ बिनितु तॆ रय . वि .
+
+न न न . नि म तॆ . ल . . दॆ
+
+गॆ न न
+
+Left side—
+
+गॊ . नि . पु इन्दि लाव . दि . . य . .
+
+दि दि रॊ ननॊल दॊलरितु . . नदगॊल
+
+व य गेन्द्र . जिनसम्पू . ग्गि सज्जन .
+
+दॆ गन्दन् अनघम्
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 . kalipute . binga॥ pa dida nu . . bdi . da
 
 vidu ka mni yada yola .

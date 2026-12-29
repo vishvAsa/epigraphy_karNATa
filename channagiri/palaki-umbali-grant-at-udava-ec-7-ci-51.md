@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 अहो राघव राजेन्द्र सप्त-कल्पानुजीवनम् |
 
-न श्ड़्णोमि न पश्यामि स्वयं-दत्तापहारिणम् ||
+न शृणोमि न पश्यामि स्वयं-दत्तापहारिणम् ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

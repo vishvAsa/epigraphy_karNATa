@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 कॆरॆय जोयिस विष्णुगळ मग न्广大अरशुम .. वङ्गॆय् चॆण्णिगन बाविन्दं वॊकण हरळ्य उण्डि-
 
-गॆयनू धारा-पूर्वकव् आगि कॊटॆवु (उसुअल् फ़िनल् फ्रसॆस्).
+गॆयनू धारा-पूर्वकव् आगि कॊटॆवु (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

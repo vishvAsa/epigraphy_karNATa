@@ -44,7 +44,7 @@ unicode_script = "devanagari"
 
 द्रद कालु .......... सहस्र-दण्ड .... मॊदलागि सर्व्वाबाधा ...........आ-चन्द्रा-
 
-र्क्क ........यागि धारा-पूर्व्वकं माडि बिट्ट (रॆस्त् चॊन्तैन्स् दॆतैल्स् ऒफ़् गिफ़्त् अन्द् उसुअल् फ़िनल् फ्रसॆस्)
+र्क्क ........यागि धारा-पूर्व्वकं माडि बिट्ट (rest contains details of gift and usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

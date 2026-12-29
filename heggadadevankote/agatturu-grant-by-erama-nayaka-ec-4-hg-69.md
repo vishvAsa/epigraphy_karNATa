@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 हित्तल हॊल कोटॆयहाल ऊर-मुन्दॆ . . . . सरिगॆ शासनव कॊट . . दडॆ अन्तु यिष्टनु धरॆ चन्द्रन्
 
-उळलि परियन्तर अनुभविस-बहदु यी-सीमॆगॆ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+उळलि परियन्तर अनुभविस-बहदु यी-सीमॆगॆ (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति šरी महाबलि बाणरसर् ग्गङ्ग्-अऱु-सासिरमुम् आळॆ (स्तॊप्स् हॆरॆ)
+स्वस्ति श्री महाबलि बाणरसर् ग्गङ्ग्-अऱु-सासिरमुम् आळॆ (stops here)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

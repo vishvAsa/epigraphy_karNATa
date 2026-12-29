@@ -204,7 +204,7 @@ saker̥tu . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-विप्यर-न्âयकनु धर्म्म . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+विप्यर-नायकनु धर्म्म . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

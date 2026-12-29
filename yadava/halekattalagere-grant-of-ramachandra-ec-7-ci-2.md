@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 कत्तलॆगॆरॆय . . . . समन्वित . . . . आ-चन्द्रार्क्क-स्थायियागि धारा-पूर्व्वकम् माडि . . . . नॆत्ति-
 
-यल्लि . . . . पुण्यं पडदु कॊण्डनु (उसुअल् फ़िनल् वॆर्सॆ).
+यल्लि . . . . पुण्यं पडदु कॊण्डनु (usual final verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

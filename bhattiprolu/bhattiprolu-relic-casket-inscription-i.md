@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+(अ.) कुरपितुनो च कुरमा[त्]उ च कुरष सिव[ष] मैउसं-ननति
+
+फालिगषमुगं च बुधसरिरानं निखेतु [॥].
+
+(ब्.) बनवपुतष कुरष षपितुकष मजुस [॥].
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 (A.) Kurapituno ca Kuramā[t]u ca Kuraṣa Siva[ṣa] maiusaṁ-nanati
 
 phāligaṣamugaṁ ca Budhasarirānaṁ nikhetu [॥].

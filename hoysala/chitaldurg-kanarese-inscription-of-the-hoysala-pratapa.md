@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल् १४).—शक-वरुस्ह १२०८ स्â(स)म्द वर्त्तम्âन-ब्य(व्य)य-सम् छयत्र-शु १०
+(ल् १४).—शक-वरुस्ह १२०८ सा(स)म्द वर्त्तमान-ब्य(व्य)य-सम् छयत्र-शु १०
 
-ब्रि(ब्ड़ि)द्=अम्दु
+ब्रि(बृ)द्=अम्दु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

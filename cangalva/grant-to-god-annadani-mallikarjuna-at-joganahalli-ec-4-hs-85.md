@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 . . . . . . . मण्डलेस्वर-कुलोतुङ्ग. . . . . . . . . यम् . . . . . . . . . हलि-ग्रामवनु . . . . . . . .
 
-(उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+(usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

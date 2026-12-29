@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 (स्)तिथियलु लिङ्गापुरवनु कुप्पटूर निरासिमठ आव-कालक्कू शून्यस्तव् आगद मरियादेलु
 
-समर्प्पिसिदॆन् आगि यी-धर्मवनु (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆ).
+समर्प्पिसिदॆन् आगि यी-धर्मवनु (usual final phrases and verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

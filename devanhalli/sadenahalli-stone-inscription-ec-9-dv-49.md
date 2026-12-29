@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्वस्ति श्री अड़.. यूर् पॆर्कडि शामुण्डयन् मगन् पळ्यण्णन् वि ...ट्टिन केशरि
+श्वस्ति श्री अऱ.. यूर् पॆर्कडि शामुण्डयन् मगन् पळ्यण्णन् वि ...ट्टिन केशरि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

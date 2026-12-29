@@ -38,7 +38,7 @@ unicode_script = "devanagari"
 
 धारॆयन् ऎऱदु आ-पञ्चाळरु माडुव धर्मक्कॆ बिटॆउ यी-मरियादॆ सुखदि बाळुवन्त् आगि कॊट्ट
 
-शासन (उसुअल् फ़िनल् फ्रसॆस्)
+शासन (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

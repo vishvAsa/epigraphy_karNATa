@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सर्वधारि-संवत्सरद चयित्र-ब ११ ल्लु šरीमतु-क्ड़्ष्णप्प-नायकर
+सर्वधारि-संवत्सरद चयित्र-ब ११ ल्लु श्रीमतु-कृष्णप्प-नायकर
 
 वॆङ्कटाद्रि-नायकरु मळलि-अप्पे-गौडगॆ बरसि-कळुहिसिद-कार्य हॊस (रॆस्त्
 
-ऎफ़्फ़चॆद्).
+effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

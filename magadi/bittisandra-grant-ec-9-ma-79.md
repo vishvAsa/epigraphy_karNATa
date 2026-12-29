@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 नामान्कितवाद श्री-वीर-चिक्क-वॊडॆयरु प्रसन्न-गङ्गाधर-देवरिगॆ अम्रुत-पडिगॆ कॊट्ट बिट्ट-
 
-समुद्र (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+samudra (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 ग्रामाधिदेव श्री-मूलस्थान-देवर गोसगॆय्-उपहारक्कॆ कुलकॆ वॊक्कुळा भत्त देव-गॊलगव् आगि
 
-कॊट्टरु मङ्गळ महा श्री श्री (उसुअल् फ़िनल् वॆर्सॆस्).
+कॊट्टरु मङ्गळ महा श्री श्री (usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

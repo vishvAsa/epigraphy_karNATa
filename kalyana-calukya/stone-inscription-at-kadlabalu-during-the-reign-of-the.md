@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 बाळ मूलस्थानद कलि-देव-स्वामिय्-अङ्ग-भोगक्कं यल्लि तळ-भण्डद पॆर्ज्जुङ्कद दसवन्द-
 
-मं बिट्टरु (उसुअल् फ़िनल् फ्रसॆस्).
+मं बिट्टरु (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

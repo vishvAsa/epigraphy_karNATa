@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-...... सक-वर्स्ह १६१५ श्र्îमुक-संवत्सरद ...... नकर .... ... दॅव-दत्त वस्तु (......
+...... सक-वर्स्ह १६१५ श्रीमुक-संवत्सरद ...... नकर .... ... देव-दत्त वस्तु (......
 
 (final verse and imprecatory phrases)
 </details>

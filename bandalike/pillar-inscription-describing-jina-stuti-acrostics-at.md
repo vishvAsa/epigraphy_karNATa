@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+यत्-संसूचित-वस्तु-वृत्ति-महिमा यं यक्षकै रक्षितं ।
+
+यद्-वारि-भ्रमणातिरम्यं अतुळं शान्ताकृते चिन्मयं ।
+
+वृत्तं विस्मय-कारि चक्रम् अरि-घाति-ध्वंस-जाता न ते ।
+
+तेने जेय-विधेय-लोक-व्रिजिनातङ्क-व्ययं तच् च ते ॥
+
+(vide separate page for this bandha).
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 yat-saṃsūcita-vastu-vṛtti-mahimā yaṃ yakṣakai rakṣitaṃ ।
 
 yad-vāri-bhramaṇātiramyaṃ atuḷaṃ śāntākṛtē cinmayaṃ ।

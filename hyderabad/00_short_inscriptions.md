@@ -38,7 +38,7 @@ l. 1. Vāllarikravari l. 2. rēchamā l. 3. paṇikēsē l. 4. vajrakōdātī
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सकल विद्याधार नाम-गणग्रन व्ड़िस्हबम् इन् लिनॆस् ३-५.
+सकल विद्याधार नाम-गणग्रन वृस्हबम् in lines 3-5.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -36,7 +36,7 @@ unicode_script = "devanagari"
 
 पौत्र-पारम्पर्यदल्लु आ-चन्द्राकवागि अनुभविसिकोण्डु सुखदल्लि यिहदु (उसुअल् फ़िनल्
 
-वेर्सेस्)
+verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

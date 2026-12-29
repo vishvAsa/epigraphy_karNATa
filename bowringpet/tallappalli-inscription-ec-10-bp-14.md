@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 वत्सरद पुष्य-शु ७ श्रीमन्-महा-मण्डलेश्वर............कठारि-सालुव
 
-........वनरा (रॆस्त् ऎफ़्फ़चॆद्)
+........वनरा (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

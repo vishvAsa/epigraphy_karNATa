@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्रीमतु आनन्द-संवत्सरद श्रावण-शुध-प-बु ९ यलु šइवने-गौड्-
+श्रीमतु आनन्द-संवत्सरद श्रावण-शुध-प-बु ९ यलु शिवने-गौड्-
 
-ऐयनवर अप्पयनिगॆ कॊट ...कॊडगि-मान्य (उसुअल् फ़िनल् फ्रसॆस्)
+ऐयनवर अप्पयनिगॆ कॊट ...कॊडगि-मान्य (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

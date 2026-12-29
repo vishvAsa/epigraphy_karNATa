@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 शार्वरि-संवत्सर जीलहॆजु-तारीखु ५ ल्लु हजरत् दरगा-काति-पीर-साहेबरु शिवनापुरद
 
-(दॆतैल्स् ऒफ़् गिफ़्त्) श्री-वेङ्कट-रावु अनुभविसिकॊण्डु इरुवदु शासन
+(details of gift) श्री-वेङ्कट-रावु अनुभविसिकॊण्डु इरुवदु शासन
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

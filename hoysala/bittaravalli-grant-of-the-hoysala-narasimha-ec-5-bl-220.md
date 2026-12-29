@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 माऱं कॊण्डन् अल्लि वंभत्तु मण्णिन क्रमद कुळ बिट्टि हॊऱगागि ए-बन्दडं
 
-ऒन्दु मण्णु हाडिय कय नोडुत् इऱुव..... (उसुअल् फ़िनल् फ्रसॆस्)
+ऒन्दु मण्णु हाडिय कय नोडुत् इऱुव..... (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

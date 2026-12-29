@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 उम्बुदू मङ्गळं सक-कालं ८९२ नॆय वरिषदन्दु प्रतिस्ठॆ इदक्कॆ नॆल्वदु पुदुआदल पक्कर्
 
-आर् अरि (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्.)
+आर् अरि (usual imprecatory phrases.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

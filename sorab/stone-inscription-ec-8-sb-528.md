@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 बरण तिम्ब ऒन्दु बरण तोटवनु देवस्ववागि धारॆयन् ऎऱदु कॊट्टॆवागि (हॆरॆ फ़ॊल्लॊw दॆतैल्स्
 
-ऒफ़् बॊउन्दरिऎस्) यिन्त् ई-चतुस्-सीमॆय ऒळगाद ... (रॆस्त् इल्लॆगिब्लॆ).
+ऒफ़् बॊउन्दरिऎस्) यिन्त् ई-चतुस्-सीमॆय ऒळगाद ... (rest illegible).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

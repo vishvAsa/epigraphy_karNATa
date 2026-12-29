@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+शाके द्रव्य-पदार्त्थ-भूत-धरणी-सङ्ख्या-मिते वत्सरे
+
+चानन्दे वर-पुष्य-मास-सित-पक्षे पञ्चमी-सत्-तिथौ ।
+
+लक्ष्मीसेन-मुनीश्वरेण पर-दुर्व्वादीभ-सिंहेन वै
+
+हेमाद्रौ वर-पार्श्वनाथ-जिनपे दीक्षा श्रिता सत्-फला ॥
+
+विजयप्पैय्य पाद बरसिदनु ।
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śākē dravya-padārttha-bhūta-dharaṇī-saṅkhyā-mitē vatsarē
 
 cĀnandē vara-Puṣya-māsa-sita-pakṣē pañcamī-sat-tithau ।

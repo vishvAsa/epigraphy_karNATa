@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . पञ्च-महा . . . . . . . . . . .
 
-दि धारा-पू . . . . . (रॆस्त् ऎफ़्फ़चॆद्)
+दि धारा-पू . . . . . (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

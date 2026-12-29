@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 सीमॆय वॊळगण गद्दॆ बॆदलु अडु मनॆ-वण कॆळ . . . . . तागि प्राकिनलु वन्नु कॊत् . . . . वगॆ . . . . . .
 
-आगुमाडि अनुभविसिकॊण्डु बरुवदु ग्रा . . . . (हॆरॆ फ़ॊल्लॊw दॆतैल्स् ऒफ़् गिफ़्त्)
+आगुमाडि अनुभविसिकॊण्डु बरुवदु ग्रा . . . . (here follow details of gift)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

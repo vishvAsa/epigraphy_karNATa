@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सुभक्ड़्तु-संवत्सरद šरावण-बहुळ ५ लु šरीमतु-राज-मान्य राज-šरी
+सुभकृतु-संवत्सरद श्रावण-बहुळ ५ लु श्रीमतु-राज-मान्य राज-श्री
 
-नारसिञ्ग-राज ... बयिरॆ कॆञ्चॆ-गौड (रॆस्त् गॊनॆ)
+नारसिञ्ग-राज ... बयिरॆ कॆञ्चॆ-गौड (rest gone)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

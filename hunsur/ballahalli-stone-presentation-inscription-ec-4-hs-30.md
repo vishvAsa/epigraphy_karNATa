@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 विश-शंहछरद अरप्-ऒडॆयर मग वि[र]-बसवण्ण पॊर्वथ्-ऒ[डॆ]यर मग .... मल्-ऒडॆयरु
 
-इबरु क्ûडि .. लॆगर कॊण्डदु यि- .. हलिगि सरि कॊठदु
+इबरु कूडि .. लॆगर कॊण्डदु यि- .. हलिगि सरि कॊठदु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

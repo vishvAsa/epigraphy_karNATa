@@ -8,6 +8,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+.... ५६ नॆय विरोधिकृतु-संवत्सरद अक्षय-त्रितीयल् वसॆयदु चट्टनहळ्ळ्य मल्ल दळाऱ-
+
+.. रा बम्म मुगुळगॆरियलु कल हिडिदु सूर्य्य-ग्रहणदलु सुर-लोक-प्राप्तन् आद ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 .... 56 neya Virōdhikṛtu-saṁvatsarada akṣaya-tritīyal vaseyadu Caṭṭanahaḷḷya Malla daḷāṟa-
 
 .. rā Bamma Muguḷageriyalu kala hiḍidu sūryya-grahaṇadalu sura-lōka-prāptan āda ॥

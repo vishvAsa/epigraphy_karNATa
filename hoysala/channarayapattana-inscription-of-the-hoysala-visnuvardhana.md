@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नमस् तुङ्ग एत्च्. ॥
+नमस् तुङ्ग etc. ॥
 
 स्वस्ति श्रीमत्-पृथ्वी-वल्लभं महाराजाधीराजं परमेश्वरं द्वारावती-
 
@@ -30,7 +30,7 @@ unicode_script = "devanagari"
 
 मत्यवागि सर्व्वजितु-संवत्सरद कार्त्तिक-शुद्ध-पौर्ण्णमि-सोमवारद्-
 
-अन्दु बीज-वोन्नागि कोट्ट ग १ (हेरे फ़ोल्लोwस् अ लिस्त् ओफ़् दोनोर्स् wइथ् थेइर् दोनतिओन्स्).
+अन्दु बीज-वोन्नागि कोट्ट ग १ (here follows a list of donors with their donations).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

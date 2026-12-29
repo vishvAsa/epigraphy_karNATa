@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 .......मादप्प-नायकरु गॊ....गौडगॆ हॊ..गद्दॆय कॊडिसिदनू (उसुअल्
 
-इम्प्रॆचतॊर्य् फ्रसॆस्)
+imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

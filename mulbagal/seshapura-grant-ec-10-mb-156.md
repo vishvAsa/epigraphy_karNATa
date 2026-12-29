@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 मुनु अनुभविञ्चुकॊनि स्थिरमुगा सुखम् उण्डवलॆयनि व्रासि यिचिन शास-
 
-नं (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+नं (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -145,7 +145,7 @@ Line 1 : . . namastu brahmaṇṇara Line 2 : . . vīṁkanāgrā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-—रञो माधरीपुतस इखाकुनं सिरिवीर-पुरिसदतस संवछ्हर २० वास-
+—रञो माधरीपुतस इखाकुनं सिरिवीर-पुरिसदतस संवछर २० वास-
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -217,7 +217,7 @@ Si[dha]ṁ [||*] kumarasa Vīra-Aṛ[ibha].......
 
 म्[ऊ]लभूतस
 
-छ्हाय-थ[भ] ॥
+छाय-थ[भ] ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -243,7 +243,7 @@ chhāya-tha[bha] [||*]
 
 रथिकस भतस पा[स] . . . . . .
 
-भडन[ं] पडित[न]ं छ्हाया-थ[भो] ॥
+भडन[ं] पडित[न]ं छाया-थ[भो] ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -267,7 +267,7 @@ bhaḍana[ṁ] paḍita[na]ṁ chhāyā-tha[bho] [||*]
 
 न[ं] म(भ)ड . . . . .
 
-छ्ह[य]-ख[भ] ॥
+छ[य]-ख[भ] ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -291,7 +291,7 @@ chha[ya]-kha[bha] [||*]
 
 [अरक-म]ह-कोडुवकस अय[भुति]स
 
-छ्हय-खभो ।
+छय-खभो ।
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

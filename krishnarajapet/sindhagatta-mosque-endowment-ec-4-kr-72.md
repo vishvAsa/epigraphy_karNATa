@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 आर्-ऒब्बरु अळुपिदरॆ . . . . . . नम्म सरियवरिगॆ . . . . तम्म तन्दॆ तायियनु वारणासियल्लि कॊन्द
 
-पापक्कॆ होहरु ग्रामद सेनबोव नागपन बरह (उसुअल् फ़िनल् वॆर्सॆस्) सुभम् अस्तु
+पापक्कॆ होहरु ग्रामद सेनबोव नागपन बरह (usual final verses) सुभम् अस्तु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

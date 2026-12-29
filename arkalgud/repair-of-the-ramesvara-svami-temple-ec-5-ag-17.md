@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्री जयाभ्युदय-शलिवाहन-शक-वरुष १६४१ नॆय विकारि-संवत्स-
+
+रद चैत्र-शु ८ मङ्गळवार अर्कलगूड-स्थळद श्यानभाग-तिम्मप्प-
+
+हॆब्बार्र तम्म सुबैयनवर मग वॆङ्कटेशैयनु रामेश्वर-स्वामिय-
+
+वर देवस्थाना . . होगिरल् आगि . . . जीर्ण्ण-उद्धारव माडिदनू ॥ यी-धर्मव आ-
+
+चन्द्रार्क-स्थायियागि माडिदनु श्री
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti śrī jayābhyudaya-Śalivāhana-śaka-varuṣa 1641 neya Vikāri-saṁvatsa-
 
 rada Caitra-śu 8 Maṅgaḷavāra Arkalagūḍa-sthaḷada śyānabhāga-Timmappa-

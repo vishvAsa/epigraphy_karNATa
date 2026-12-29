@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 सक-वरुस्ह १४५३ द कर-संवत्सरदलि बळगुन्दिय तिपयन मग
 
-कदरॆ-न्âयक कटिसिद कॆरॆ.
+कदरॆ-नायक कटिसिद कॆरॆ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

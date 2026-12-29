@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नमस् तुङ्ग ऎत्च्. ||
+नमस् तुङ्ग etc. ||
 
-. . . . . . . . . . . . . संवत्सरद आश्वयुज-बहुळ-पञ्चमी-ब्ढ़वारदन्दु तळ्-
+. . . . . . . . . . . . . संवत्सरद आश्वयुज-बहुळ-पञ्चमी-बृहवारदन्दु तळ्-
 
 . . . . वं मरळ्चि . . . होहाग . . . . . . . . यद गद्दॆय नैरुत्यदलु . . . . . .
 
@@ -34,7 +34,7 @@ unicode_script = "devanagari"
 
 निट्ट् ऎलुवं मुऱिदु पल . . . . . . . . . . . . ||
 
-(रॆस्त् इल्लॆगिब्लॆ).
+(rest illegible).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

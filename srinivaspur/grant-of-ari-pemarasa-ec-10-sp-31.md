@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 स्वस्ति श्री अरि-पॆमरश रामरडि.......अरि-पॆमरसर्क् अगिद मिसर..ळर्
 
-विळ्तर् अ..कॆ कण्डुग-कळनियुं सर्व-परिहारदु कॊट्टर् (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+विळ्तर् अ..कॆ कण्डुग-कळनियुं सर्व-परिहारदु कॊट्टर् (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

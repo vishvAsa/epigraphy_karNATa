@@ -8,13 +8,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-१. स्वस्ति । स(श)ख(क)न्ड़िप-कालातीत-
+१. स्वस्ति । स(श)ख(क)नृप-कालातीत-
 
 २. संवत्सर-शतङ्गळ् ९(०)१३
 
 ३. खर-सब्(म्)वत्सर[ं] प्रवर्त्तिसॆ तै-
 
-४. लपदेव-प्ड़िथिवी-राज्य गॆयॆ
+४. लपदेव-पृथिवी-राज्य गॆयॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

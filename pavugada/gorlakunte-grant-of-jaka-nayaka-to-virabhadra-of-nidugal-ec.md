@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 अष्ट-भोग-तेजस्-स्वाम्यवनु निडुगलु-वीरेश्वर-देवर नयिवेद्य-दीपाराधनॆ-अङ्ग-रङ्ग-
 
-वयिभोगक्कॆ कॊट | (उसुअल् फ़िनल् फ्रसॆस्) कॊट धर्म-शासन श्री
+वयिभोगक्कॆ कॊट | (usual final phrases) कॊट धर्म-शासन श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

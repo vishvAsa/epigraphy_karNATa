@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 गुम्मेश्वरद कॊळगदल्लु गद्दॆ सलगॆ नाल्कुवनू धारा-पूर्व्वकं माडि
 
-सर्व्व-बाधॆ-परिहारव् आगि कॊट्टरु (उसुअल् फ़िनल् वॆर्सॆ) मङ्गळ महा श्री श्री श्री
+सर्व्व-बाधॆ-परिहारव् आगि कॊट्टरु (usual final verse) मङ्गळ महा श्री श्री श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

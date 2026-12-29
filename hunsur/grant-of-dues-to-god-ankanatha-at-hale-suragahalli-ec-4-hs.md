@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 सेनबोव .... य काणिकॆयनु .. नयिवेद्य-नन्दा-दीविगॆय ...... बन्द-पणवनु आरु अळुपिद (उसुअल्
 
-इम्प्रॆचतॊर्य् फ्रसॆस्)
+imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

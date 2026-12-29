@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 देवर अभिषेक-मन्त्राक्षतॆ-मॊदलाद-नियुक्तवनू नडसिकॊण्डु यिहदकॆ आ-वीरुपण्ण-वॊडॆयरु
 
-कॊट्ट हदिमूऱ व्रित्ति आ-व्रित्तिमन्त-ब्राह्मरु (हॆरॆ फ़ॊल्लॊw नमॆस् ऒफ़् व्रित्तिदर्स्)
+कॊट्ट हदिमूऱ व्रित्ति आ-व्रित्तिमन्त-ब्राह्मरु (here follow names of vrittidars)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

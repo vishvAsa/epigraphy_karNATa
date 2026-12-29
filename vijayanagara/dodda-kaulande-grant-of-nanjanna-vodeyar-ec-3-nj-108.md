@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 तप्पुव-रायर-गण्ड श्री-वीर-कम्पण्ण-वॊडॆयर कुमार नञ्जण्ण-वॊडॆयरु कॊट्ट अग्रहारम्
 
-व्रित्ति सर्व्व-मान्य आ-चन्द्रार्क्क (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+व्रित्ति सर्व्व-मान्य आ-चन्द्रार्क्क (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

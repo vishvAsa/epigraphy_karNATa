@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री-दिलीपय्य प्ड़्थिवी-राज्यं गॆय्यॆ तिरुवय्यन मगं चन्द्रसेकरं
+स्वस्ति श्री-दिलीपय्य पृथिवी-राज्यं गॆय्यॆ तिरुवय्यन मगं चन्द्रसेकरं
 
-मण्डिगल्ल-कॆरॆगॆ बित्तुकट्टु बिट्टं (उसुअल् फ़िनल् फ्रसॆस्)
+मण्डिगल्ल-कॆरॆगॆ बित्तुकट्टु बिट्टं (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

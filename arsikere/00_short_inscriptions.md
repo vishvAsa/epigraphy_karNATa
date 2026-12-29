@@ -10,6 +10,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+दुन्दुभि-संवत्सरद चयित्र-सुद्ध-दसमि-सोमवारद् अन्दु जक्क-
+
+गौडर बम्म-गौडर मग मार-गौड चॆन्न-केशव-देवरिगॆ पूजॆगॆ
+
+मालॆगारगॆ कॊट्ट गद्याण वॊन्दुवं महाजनङ्गळु नडसुवरु ॥ अगुळ्य
+
+बयल गद्दॆ स १ कम्भ ४०
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Dundubhi-saṁvatsarada Cayitra-suddha-dasami-Sōmavārad andu Jakka-
 
 Gauḍara Bamma-Gauḍara maga Māra-Gauḍa Cenna-Kēśava-dēvarige pūjege
@@ -24,6 +35,13 @@ bayala gadde sa 1 kambha 40
 - **Pramāṇa:** [`inp.epigraphy.deccan.arsikere.kallahalli-hero-stone-ec-5-ak-188`](https://indike.org/pramana/inp.epigraphy.deccan.arsikere.kallahalli-hero-stone-ec-5-ak-188) · **Language:** `kn`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+स्वस्ति श्रीमतु बम्म-बोवन मग काळ्ग-बोवनु चिक्क-नुलियनूर तुऱु
+
+हरियॆ कादि सुर-लोक-प्राप्तन् आद ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 svasti śrīmatu Bamma-bōvana maga Kāḷga-bōvanu Cikka-Nuliyanūra tuṟu
 

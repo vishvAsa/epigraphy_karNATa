@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिध (१) रञो व्âसिठ्îपुतस (२) सिरि-पुऌउमयिस संवछ्हरे (३) छ्हठे ६
+सिध (१) रञो वासिठीपुतस (२) सिरि-पुऌउमयिस संवछरे (३) छठे ६
 
-गिम्हपखे (४) पछमे ५ दिवसे (५) . . . . .
+गिम्हपखे (४) पचमे ५ दिवसे (५) . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

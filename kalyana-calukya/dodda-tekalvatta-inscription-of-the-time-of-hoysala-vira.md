@@ -116,7 +116,7 @@ unicode_script = "devanagari"
 
 कर्च्चि धारा-पूर्ब्बकं माडि श्री-कलि-देवर्ग्गे अङ्ग-भोग-निवेद्यक्कं तपोधनर्-आहार-
 
-दानक्कं बिट्ट दत्ति (हेरे फ़ोल्लोw देतैल्स् ओफ़् गिफ़्त् अन्द् उसुअल् इम्प्रेचतोर्य् फ्रसेस्)
+दानक्कं बिट्ट दत्ति (here follow details of gift and usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

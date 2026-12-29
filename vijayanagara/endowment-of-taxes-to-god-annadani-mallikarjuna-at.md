@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 वनु मग्ग-सुङ्कवु . . . . . . . . . . सर्व्वमान्य | देवङ्गॆ बिट्टॆउ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस् अन्द् थॆ
 
-रॆस्त् ऒब्स्चॆनॆ)
+rest obscene)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

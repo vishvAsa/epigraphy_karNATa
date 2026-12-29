@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-⟨१⟩ • • • • • • • • • • ⟨२⟩ [म] स[ं]वच- ⟨३⟩ रदलु [सॆचॊन्द् फ़चॆ] ⟨१⟩ कॊळदिं ⟨२⟩ चॆनब- ⟨३⟩ सपगॆ ⟨४⟩ दॆस- ⟨५⟩ यि सुरपलिं- ⟨६⟩ गपनवरु कॊ- ⟨७⟩ ट मनवू
+⟨१⟩ • • • • • • • • • • ⟨२⟩ [म] स[ं]वच- ⟨३⟩ रदलु [Second face] ⟨१⟩ कॊळदिं ⟨२⟩ चॆनब- ⟨३⟩ सपगॆ ⟨४⟩ दॆस- ⟨५⟩ यि सुरपलिं- ⟨६⟩ गपनवरु कॊ- ⟨७⟩ ट मनवू
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

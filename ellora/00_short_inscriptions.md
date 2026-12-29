@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्रि न्âगदॅवन
+श्रि नागदेवन
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -47,7 +47,7 @@ unicode_script = "devanagari"
 
 वगयंणन ब-
 
-रह | शक १३१२ श्र्î
+रह | शक १३१२ श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -70,7 +70,7 @@ raha | Śaka 1312 Śrî
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-संवतु १३८५ क्âर्तिक वदि ८…………
+संवतु १३८५ कार्तिक वदि ८…………
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

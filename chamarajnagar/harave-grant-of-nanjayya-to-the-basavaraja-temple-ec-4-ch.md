@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+बसवराज-देवर कॊडगॆय भूमिगॆ नट्ट शिला-शासनक्कॆ जय श्री शुभम् अस्तु शक-वर्ष १४०९
+
+सन्द प्लवङ्ग-सं । आश्वयुज-ब २ लु नञ्जय्यन मग नञ्जय्यनु बसवराज-देवरनु प्रतिष्ठॆ-
+
+यनु माडिसि आ-देवर अमृत-पडि ...... पूवरद कॊडगॆय .......... सह १ हरवॆय ......
+
+ल १ गदॆ १ हॊल १ ई-मूऱु ..... अङ्कण केरियलु मूऱ्-अङ्कण-मनॆयनू नानु स्त्री-पुत्र ऒडम्बट्टु
+
+कॊट्टॆनु त्रि-वाचा (usual final verse)
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Basavarāja-dēvara koḍageya bhūmige naṭṭa śilā-śāsanakke jaya śrī śubham astu Śaka-varṣa 1409
 
 sanda Plavaṅga-saṁ । Āśvayuja-ba 2 lu Nañjayyana maga Nañjayyanu Basavarāja-dēvaranu pratiṣṭhe-

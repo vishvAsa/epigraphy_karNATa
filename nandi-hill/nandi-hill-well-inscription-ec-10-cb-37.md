@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-...सिडियूर तम्मय्य तन्न तम्म उबयानुमतिय बावि माडिसिद šआसन
+...सिडियूर तम्मय्य तन्न तम्म उबयानुमतिय बावि माडिसिद शासन
 
-šउभम् अस्तु šरी
+शुभम् अस्तु श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

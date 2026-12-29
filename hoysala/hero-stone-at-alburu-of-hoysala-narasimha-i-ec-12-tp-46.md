@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति स्रीमन्-महा-मण्डळेश्वर त्रिभुवनमल्ल तलकाडु-गॊण्ड भुजबळ वीर ... विष्णु-
+
+वर्द्धन-हॊय्सळ-नार .... गॆय्युत्तम् इरॆ स्व ....... वकुडॆयर् ...... गोत्र-पवित्र ....
+
+तमडि .... गळ्गॆ ....... सुद्द १ बुधवारदन्दु .... तन् आद । स्वस्ति श्रीमन् .... लळ्यलु
+
+मार-गौण्डनु जय-गौण्डनु बिट्ट-मार-गौण्डन .... . यिदव् अल्लॆन्द्-अवनु ........... कल्ल
+
+माडिसिदरु .... कळोजन सु-पुत्र बसदिय मलोज मडिद
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 svasti srīman-mahā-maṇḍaḷēśvara Tribhuvanamalla Talakāḍu-goṇḍa bhujabaḷa Vīra ... Viṣṇu-
 
 varddhana-Hoysaḷa-Nāra .... geyyuttam ire sva ....... vakuḍeyar ...... gōtra-pavitra ....

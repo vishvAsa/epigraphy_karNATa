@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 श्रीमतु मुम्मडि-हनुमप्प-नायकरु क्रोधन-संवत्सरद अस्वीज-सुद-पञ्चमीलि बटरा
 
-वॆङ्कटयगॆ मटरुगटद ग्रामव बट-अग्रारव कॊटदु (उसुअल् फ़िनल् फ्रसॆस्).
+वॆङ्कटयगॆ मटरुगटद ग्रामव बट-अग्रारव कॊटदु (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

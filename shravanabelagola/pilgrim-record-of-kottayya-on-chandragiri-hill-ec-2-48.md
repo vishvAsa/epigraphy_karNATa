@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्र्î-अभयणन्दि-पण्डितर गुड्ड कॊत्तय्य बन्द् इल्लि दॅवर बन्दिसिद |
+श्री-अभयणन्दि-पण्डितर गुड्ड कॊत्तय्य बन्द् इल्लि देवर बन्दिसिद |
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

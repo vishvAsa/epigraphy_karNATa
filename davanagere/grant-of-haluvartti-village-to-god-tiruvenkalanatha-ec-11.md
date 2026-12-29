@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 संवत्सरद भाद्रपद-ब १० लु श्री .... तिरुवॆङ्गळचा . रयनवरिगॆ || रा || काडं चिकण्ण-
 
-नायकरु .... माडिद हालवर्त्ति-ग्राम ..... (४ लिनॆस् ऎफ़्फ़चॆद्).
+नायकरु .... माडिद हालवर्त्ति-ग्राम ..... (4 lines effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

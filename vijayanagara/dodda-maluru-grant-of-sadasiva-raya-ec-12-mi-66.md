@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 उभॆय-मार्गद ...... अक्षारद .... चत्रद हणविन मरियाद् ऎयलु ......... तिरुवॆङ्गळनाथ
 
-नडऊदु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+नडऊदु (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

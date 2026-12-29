@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+शक-वरुष १२६० बहुधानिय-संवत्सरद भाद्रपद-शु १५… मनु महा-सामन्ताधिपति
+
+मञ्चय-नायकन मग गुणण्णय-नायकनु…... देवण्णन मग बयिरि-देवङ्गॆ कॊडगिय ...
+
+ट्ट परि आहार (here follow details of gift) सर्व्वमान्यवागि यलहक्क-नाडवर मुन्द्-इट्टु नल्लूर-
+
+नाडवर नम समस्त-प्रजॆ-गवुडुगळ मुन्द्-इट्टु कॊट्टॆवु ऎन्द्-ऎन्दिगॆवू चन्द्र-सूर्यर्-उदयिसु-
+
+काल सुखदलि अनुभविसूदु मङ्गळ महा श्री ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śaka-varuṣa 1260 Bahudhāniya-saṃvatsarada Bhādrapada-śu 15… manu mahā-sāmantādhipati
 
 Mañcaya-Nāyakana maga Guṇaṇṇaya-Nāyakanu…... Dēvaṇṇana maga Bayiri-dēvaṅge koḍagiya ...

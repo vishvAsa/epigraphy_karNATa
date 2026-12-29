@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 .. पेशाळ्-हनुम शिवण्ण …… गङ्गाधर-देवर नैवेद्यकॆ कॊट बिट्टिसमुद्रद-ग्राम
 
-ऒन्दु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+ondu (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

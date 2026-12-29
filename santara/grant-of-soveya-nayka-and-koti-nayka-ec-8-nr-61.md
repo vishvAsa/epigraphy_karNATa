@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 दशमी-आदिवारदन्दु कम्मटेश्वर-देवङ्गॆ देवाल्यमं पुनः-प्रतिष्टॆयं माडि पॊम्बुच्चद्-
 
-ऒळगॆ (रॆस्त् चॊन्तैन्स् दॆतैल्स् ऒफ़् गिफ़्त् अन्द् उसुअल् फ़िनल् फ्रसॆस्)
+ऒळगॆ (rest contains details of gift and usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -14,9 +14,9 @@ unicode_script = "devanagari"
 
 हथि-गाहकस महासेना-
 
-पतिस कुऌअहकानं सिरि-छंत-
+पतिस कुऌअहकानं सिरि-चंत-
 
-पुलस छ्हाय-थभो [॥]
+पुलस छाय-थभो [॥]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

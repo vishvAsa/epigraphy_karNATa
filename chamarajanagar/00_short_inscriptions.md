@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री-तॆनदक्कन मग चोळ्ग . . ड़ . . . . . . . . . कादि
+स्वस्ति श्री-तॆनदक्कन मग चोळ्ग . . ऱ . . . . . . . . . कादि
 
 . . . . .
 </details>
@@ -28,7 +28,7 @@ svasti śrī-Tenadakkana maga Cōḷga . . ṛa . . . . . . . . . kādi
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-त्âण्डवॅश्वर
+ताण्डवेश्वर
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

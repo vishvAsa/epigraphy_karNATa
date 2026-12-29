@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 बाणवारक्कॆ सलुव ग्राम सॊपिनहळ्यनु तिरुवॆङ्गळयगॆ कॊटनु सॊपिन-
 
-हळ्ळ्-ग्रामवनु बेलूर चॆन्निगरायनिगॆ समर्प्पिसिदनु (उसुअल् फ़िनल् फ्रसॆस्)
+हळ्ळ्-ग्रामवनु बेलूर चॆन्निगरायनिगॆ समर्प्पिसिदनु (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

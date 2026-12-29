@@ -518,7 +518,7 @@ Budhi gahapati putasa Chaṁda... A śrīvatsa symbol is engraved in the beginni
 
 रठिकस भतस पा[स] ......
 
-भडण[ं] पडित[न]ं छ्हाया-थ[भो] ॥
+भडण[ं] पडित[न]ं छाया-थ[भो] ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -542,7 +542,7 @@ bhaḍaṇa[ṁ] paḍita[na]ṁ chhāyā-tha[bho] [||*]
 
 न[ं] म(भ)ड ......
 
-छ्ह[य]-ख[भ] ॥
+छ[य]-ख[भ] ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -570,7 +570,7 @@ chha[ya]-kha[bha] [||*]
 
 म्[ऊ]लभुतस
 
-छ्हाय-थ[भ] ॥
+छाय-थ[भ] ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -596,7 +596,7 @@ chhāya-tha[bha] [||*]
 
 [अरक-म]ह-कोडुवकस अय[भुति]स
 
-छ्हय-खभो ।
+छय-खभो ।
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

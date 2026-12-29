@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 सौलगौलद स्तलद गावुडुगळ्गॆ अङ्केनहळ्य-ग्रामवनु उम्बळ्यागि
 
-कॊटॆवु | (इम्प्रॆचतॊर्य् फ्रसॆस्).
+कॊटॆवु | (imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

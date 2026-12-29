@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नञ्ज-र्âज-ऒडॆयरु कॊट्ट कॊडगिय अळिपिदव गङ्गॆय तडियलि कपिलॆयं कॊन्द
+नञ्ज-राज-ऒडॆयरु कॊट्ट कॊडगिय अळिपिदव गङ्गॆय तडियलि कपिलॆयं कॊन्द
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

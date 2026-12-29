@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+नमस् तुङ्ग &च्. ॥
+
+स्वस्ति श्री जयाभ्युदय-शालिवाहन-शक-वरुषङ्गळु १५७६ मन्मथ-संवत्सर-चैत्र-शु १० लु
+
+श्रीमन्-महा-नायकाचार्य्य कस्तूरि .. .. ... नायकरु । उरुवकॊन्दॆ-बॊम्मैय्यगॆ (नमॆस् ऒफ़्
+
+विल्लगॆस्) ५ ग्रामद मध्यदल्लु । कणकुपॆ-दळवायि चिन्नय पारुपत्यगाऱ तिम्मप । बॊम्मयगॆ
+
+कńकॆ-भूमि . . . . .! बॊम्मनहळ्ळ् . . . . कॊट्ट बोजगॆ आय उम्बळ्य् ऐदु . .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 namas tuṅga &c. ॥
 
 svasti śrī jayābhyudaya-Śālivāhana-śaka-varuṣaṅgaḷu 1576 Manmatha-saṃvatsara-Caitra-śu 10 lu

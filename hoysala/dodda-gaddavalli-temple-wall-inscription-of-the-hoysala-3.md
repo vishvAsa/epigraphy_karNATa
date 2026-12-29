@@ -26,7 +26,7 @@ unicode_script = "devanagari"
 
 डॆ सोमय्यनु आ-चन्द्रार्क्क-तारं-बारं सलुवन्त् आगि आ-सुङ्कवनु सर्व्व-
 
-बाधा-परिहारव् आगि धारा-पूर्व्वकं माडि कॊट्ट-शासनं (उसुअल् फ़िनल् वॆर्सॆस्)
+बाधा-परिहारव् आगि धारा-पूर्व्वकं माडि कॊट्ट-शासनं (usual final verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

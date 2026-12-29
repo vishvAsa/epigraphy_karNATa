@@ -102,7 +102,7 @@ naśakavaruṣaṁgaḷu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . मडि भ्îमन . न् šअक्करम्
+. . . मडि भीमन . न् शक्करम्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -115,6 +115,15 @@ naśakavaruṣaṁgaḷu
 - **Pramāṇa:** [`inp.epigraphy.deccan.mulbagal.grant-of-land-ec-10-mb-251`](https://indike.org/pramana/inp.epigraphy.deccan.mulbagal.grant-of-land-ec-10-mb-251) · **Language:** `te`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+श्रीमुख-नाम-संवत्सर कार्तिक-शु ५ लु ॥ रा ॥ श्यामप्पगारु धर्मसमु-
+
+द्रं सण्णप्पगार्कि यिच्चिन कोट-मान्यं मडि ख ३ अनुभविञ्चुकॊनि
+
+वुण्डेदि
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 Śrīmukha-nāma-saṁvatsara Kārtika-śu 5 lu ॥ rā ॥ Śyāmappagāru Dharmasamu-
 
@@ -147,7 +156,7 @@ vuṇḍēdi
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-तिम्मण-गौडरिगॆ न्âयकरु कॊट्ट स्तळ-म्âन्य-हॊ ख १ गद्दॆ ख १
+तिम्मण-गौडरिगॆ नायकरु कॊट्ट स्तळ-मान्य-हॊ ख १ गद्दॆ ख १
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

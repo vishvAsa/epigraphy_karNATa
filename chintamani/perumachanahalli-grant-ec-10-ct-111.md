@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+ह । खान्-साहेबरु पयिङ्गळ-सं । वैशाख-ब् २ पॆरुमाचनहळ्ळ्-कॆरॆ
+
+कटिसिदक्कॆ कृष्णपगॆ कॊट कट्टु-कॊडिगॆ-हॊल ख ½ गद्दॆ ख १ अनुभविसि-
+
+कॊण्डु बरोदु
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Ha । Khān-Sāhēbaru Payiṅgaḷa-saṁ । Vaišākha-b 2 Perumācanahaḷḷ-kere
 
 kaṭisidakke Kṛṣṇapage koṭa kaṭṭu-koḍige-hola kha ½ gadde kha 1 anubhavisi-

@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 ताये(य) सहा वे पुत्[ए]हि भयभूतिना
 
-जेबुभूतिना छ वसुमित्[आ]य छ.
+जेबुभूतिना च वसुमित्[आ]य च.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

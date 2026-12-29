@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 मठ-मान्य यिदक्कॆ प्रति-नामधेय गङ्गा ल्हरपुर वन्द स्तळि प्रभु मल्लप-वॊडेर
 
-ऒप्पित श्री-नादानि-वॊडॆयरु (उसुअल् फ़िनल् वॆर्सॆ)
+ऒप्पित श्री-नादानि-वॊडॆयरु (usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

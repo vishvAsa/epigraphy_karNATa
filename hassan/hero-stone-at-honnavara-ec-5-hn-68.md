@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 समस्त-प्रजॆगळु वॊट्टागि . . . . . . . . . . . . . . . . . . . . . मान्य सलिसुवरु मङ्गळम्
 
-अह šरी
+अह श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

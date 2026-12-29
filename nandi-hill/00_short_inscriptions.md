@@ -48,7 +48,7 @@ Timmaya. — The five Nandis — Brahmagiri, Divigiri, Nandigiri, ....
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिम्मॉजि बैछु मग बयिरु म्âडिद कद
+सिम्मोजि बैछु मग बयिरु माडिद कद
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

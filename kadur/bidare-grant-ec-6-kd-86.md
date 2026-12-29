@@ -30,7 +30,7 @@ unicode_script = "devanagari"
 
 .............. भोव ...................... ई-हनुमन्त-देव .......... गदॆ
 
-बॆदलु .............. शासन (१० लिनॆस् फ़ॊल्लॊwइन्ग् चॊन्तैन् उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्, &च्.)
+बॆदलु .............. शासन (10 lines following contain usual imprecatory phrases, &c.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

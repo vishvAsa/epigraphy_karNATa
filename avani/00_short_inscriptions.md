@@ -29,7 +29,7 @@ Mahêndra-bhaṭṭa made for Kali-yuga Rudra the smaller temple.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्थ्âनद् ûर्ग्गळ्गॆ नॊळम्ब बिट्टम्
+स्थानद् ऊर्ग्गळ्गॆ नॊळम्ब बिट्टम्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 कॆरॆ वॊडॆदु खिलवागि होगलागि नाउ निनगॆ आ-कॆरॆय कॆळगॆ कट्टु-कॊडगि-मान्यवागि मणु यिकुळ-
 
-गद्देनु कॊटॆऊ (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+गद्देनु कॊटॆऊ (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

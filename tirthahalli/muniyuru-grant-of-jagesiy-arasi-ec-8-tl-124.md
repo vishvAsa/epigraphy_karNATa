@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 वूरलु देवाल्यम् अप्प .. ऊरसलॆ इ ........गॆल .........................यपकॆय्दु .. इद सललिय् अहगु
 
-ऎन्दव (उसुअल् फ़िनल् फ्रसॆस्).
+endava (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

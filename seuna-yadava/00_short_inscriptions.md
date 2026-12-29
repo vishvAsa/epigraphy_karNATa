@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल् १६) — शक-वर्स्ह ११४० बहुध्âन्य-सम्वत्सर्ê.
+(ल् १६) — शक-वर्स्ह ११४० बहुधान्य-सम्वत्सरे.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल् १) — शक ११५७ मन्मथ-संवत्सर्ê श्र्âवण-बहुल ३० गुरौ.
+(ल् १) — शक ११५७ मन्मथ-संवत्सरे श्रावण-बहुल ३० गुरौ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

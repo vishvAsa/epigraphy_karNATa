@@ -146,7 +146,7 @@ lūratāṟikarellādē . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति ...... .......... âयिरत्तु न्ûऱ्ऱु नऱ्पत्तॊरु ...........
+स्वस्ति ...... .......... आयिरत्तु नूऱ्ऱु नऱ्पत्तॊरु ...........
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

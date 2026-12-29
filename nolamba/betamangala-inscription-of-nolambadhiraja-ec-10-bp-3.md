@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . . . . . . . . . . वान्वय-श्री-प्ड़्. . . . . . . . . . . . . ळॊम्बाधिराज. . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . वान्वय-श्री-पृ. . . . . . . . . . . . . ळॊम्बाधिराज. . . . . . . . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

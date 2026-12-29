@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-०१. आबि ०२. कातति ०३. निवत ०४. ņआनि द्wए ०५. वाहत ०६. वछेदु ०७. कस ०८. एस
+०१. आबि ०२. कातति ०३. निवत ०४. णानि द्wए ०५. वाहत ०६. वछेदु ०७. कस ०८. एस
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -126,7 +126,7 @@ Reading I (as per Burgess and Indraji) 01. seniye vasakarasa 02. māse paunaduke
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-०१. इसिमुलसामिनो भय ०२. नदबाल्̥इकाय नदकतोरिकस ०३. लछ्हिनिकय देयधम पोढि
+०१. इसिमुलसामिनो भय ०२. नदबाल्̥इकाय नदकतोरिकस ०३. लछिनिकय देयधम पोढि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -293,7 +293,7 @@ Mahammad Ali. Hijri 988.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-धेनुक्âकट
+धेनुकाकट
 
 धम्म-यवनस.
 </details>
@@ -311,9 +311,9 @@ Dhamma-Yavanasa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-धेनुक्âकट उसभद्âत-पुतस मितदे-
+धेनुकाकट उसभदात-पुतस मितदे-
 
-वणकस थभो द्âनं.
+वणकस थभो दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -329,7 +329,7 @@ vaṇakasa thabho dânaṁ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भदसमस भिखुस देयधम मिथ्ûन (१) वे (२).
+भदसमस भिखुस देयधम मिथून (१) वे (२).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -357,7 +357,7 @@ Bhadasamasa bhikhusa deyadhamaṁ (1) mithunaṁ (2).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मणय्ûत्âय (१) द्âनं वेयिक्â.
+मणयूताय (१) दानं वेयिका.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -371,7 +371,7 @@ maṇayûtâya (1) dânaṁ veyikâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कोटिय (१) भिखुनिय घुणिक-म्âतु (२) वेयिक्â द्âनं (३) [नं]दिकेन (४) कतं.
+कोटिय (१) भिखुनिय घुणिक-मातु (२) वेयिका दानं (३) [नं]दिकेन (४) कतं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -385,7 +385,7 @@ Koṭiya (1) bhikhuniya Ghuṇika-mâtu (2) veyikâ dânaṁ (3) [Naṁ]dikena (
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-धेनुक्âकट (१) गंधिकस सि[ं]हदतस (२) द्âनं घरमुघ.
+धेनुकाकट (१) गंधिकस सि[ं]हदतस (२) दानं घरमुघ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -399,9 +399,9 @@ Dhenukâkaṭa (1) gaṁdhikasa Si[ṁ]hadatasa (2) dânaṁ gharamugha.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-गहतस मह्âदेव-
+गहतस महादेव-
 
-णकस म्âतु भ्âयिल्âय (१) द्âनं.
+णकस मातु भायिलाय (१) दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -417,11 +417,11 @@ Gahatasa Mahâdeva-
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सोप्âरक भयंत्âनं धमुतरिय्âनं (१) भिण-
+सोपारक भयंतानं धमुतरियानं (१) भिण-
 
-कस स्âतिमितस
+कस सातिमितस
 
-ससरिरो थबो द्âनं.
+ससरिरो थबो दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

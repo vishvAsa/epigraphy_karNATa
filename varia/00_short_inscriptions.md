@@ -203,6 +203,13 @@ ke . . లు . . [nvē]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+[] श्री-छॆं(? वॆं)गम्म ई प्रतिमॆ-
+
+[] यं कट्टिदॊन् [॥*]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 [] Śrî-Cheṁ(? veṁ)gamma î pratime-
 
 [] yaṁ kaṭṭidon [॥*]
@@ -720,7 +727,7 @@ sarvvanamasyaṁ
 
 . [प]डॆवदु बॊट्पगय कुमॆ[र] रा
 
-४ इम्प्रॆचतॊर्य्
+4 Imprecatory
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2073,7 +2080,7 @@ agaḍiya tane 2
 
 बम्हस दनं.
 
-धमगुतेन क्âरितं.
+धमगुतेन कारितं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2201,7 +2208,7 @@ Of . . . Kha the son of Śēga?
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कण्हस अम्तेव्âसिन्â बलकेन कत(ं).
+कण्हस अम्तेवासिना बलकेन कत(ं).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2220,7 +2227,7 @@ Kaṇhasa amtevâsinâ Balakena kata(ṁ).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-करहकत्[â] समिकस द्âन थभो.
+करहकत्[आ] समिकस दान थभो.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

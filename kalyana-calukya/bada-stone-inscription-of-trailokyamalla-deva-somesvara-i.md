@@ -32,7 +32,7 @@ unicode_script = "devanagari"
 
 वन्तागॆ तिङ्गल्गॆ पॊन्न-हाग वड्डियॊळ् ऊर्ग्गॆ कळुम्-गॊत्त गद्यणं नाल्कु (उसुअल् फ़िनल् फ्रसॆस् अन्द्
 
-वॆर्सॆ)
+verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

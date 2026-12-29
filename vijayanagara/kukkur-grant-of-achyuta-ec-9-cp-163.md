@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 ग्रामोऽयं यजमानाय दत्तो विजय . . . . . . . तं ||
 
-(उसुअल् फ़िनल् वॆर्सॆस्) अलङ्कारि-दीक्षितरु
+(usual final verses) अलङ्कारि-दीक्षितरु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

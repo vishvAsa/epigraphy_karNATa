@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 अदक्कॆ प्रतियागि आलकॊ . गॆलॆय चौडिगॆ १½ तॆऱुता . . . सुङ्क ४ हाग अधिक-मास बन्दडॆ . . उभयं
 
-ग ६¼ नू देवर दीविगॆय धर्म्मक्कॆ कॊट्टॆव् आगि यिदनु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+ग ६¼ नू देवर दीविगॆय धर्म्मक्कॆ कॊट्टॆव् आगि यिदनु (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मह्âबलि ब्âणरसर करणिग वळुङ्गवम्मन कम्बं
+महाबलि बाणरसर करणिग वळुङ्गवम्मन कम्बं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

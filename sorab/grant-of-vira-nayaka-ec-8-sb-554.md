@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 सिद चिट्टूर-सीमॆ-ऒळगण हसरॆ-ग्रामद कॆरॆयिन्द मेलण-गद्दॆ माव . कट्टॆ परियन्तर
 
-कॊप्पद तोटवनु कॊट्टॆवु (उसुअल् फ़िनल् फ्रसॆस्).
+कॊप्पद तोटवनु कॊट्टॆवु (usual final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

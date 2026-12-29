@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्रीमतु-दुन्दुभि-संवचरद वैशाक ५ थॆवरॆवूरु गुम्मरन कॊडगॆ (उसुअल् फ़िनल् फ्रसॆ)
+श्रीमतु-दुन्दुभि-संवचरद वैशाक ५ थॆवरॆवूरु गुम्मरन कॊडगॆ (usual final phrase)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

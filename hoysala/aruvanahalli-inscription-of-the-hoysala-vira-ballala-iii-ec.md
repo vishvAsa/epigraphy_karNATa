@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्री-गणाधिपतये नमः । शक-वरुष १२६३ नॆय विषु-संवत्सरद श्रावण-सु १ बु समस्त-
+
+भू-चक्र-वलय-महा-राजाधिराज राज-परमेश्वरं . . . . . . . . . . यादव-कुलाम्बर-द्युमणि मलॆ-
+
+राज-राज . . . . . . . . . . .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śrī-Gaṇādhipatayē namaḥ । Śaka-varuṣa 1263 neya Viṣu-saṃvatsarada Śrāvaṇa-su 1 Bu samasta-
 
 bhū-cakra-valaya-mahā-rājādhirāja rāja-paramēśvaraṃ . . . . . . . . . . Yādava-kulāmbara-dyumaṇi male-

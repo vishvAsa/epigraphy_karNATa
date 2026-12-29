@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 नागार्जुन-स्वामि-मठ-धर्मकॆ शराबुदार-वीरय्यनु अरमनॆगॆ क्रय ग ५०० नू कॊट्टु यी-
 
-दीवरमळलि-ग्रामवनु कॊण्डु शिवार्पितवागि कॊठॆनु (इम्प्रॆचतॊर्य् फ्रसॆस्).
+दीवरमळलि-ग्रामवनु कॊण्डु शिवार्पितवागि कॊठॆनु (imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

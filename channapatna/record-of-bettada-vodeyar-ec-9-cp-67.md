@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 पूजॆ गॆयिसिदरु चन्द्र- ऊर्यनु वुळ्ळन् अक यी-तानक्कॆ माधव-दासय्यनवर् अल्ल यन्द् अन्दोरु
 
-(उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+(usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -46,7 +46,7 @@ unicode_script = "devanagari"
 
 खण्डुग २ अदक्कॆ बॆद्दलॆ देवालयद तॆङ्कल्-एरिय भु . . . . . . . . . . . . . . . . . . . मत्तल् ऎरडु
 
-देगुलद बडगलु कॆङ्गाडु मत्तल् ऎरडु (उसुअल् फ़िनल् वॆर्सॆस्).
+देगुलद बडगलु कॆङ्गाडु मत्तल् ऎरडु (usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री नन्नडि-अरस कैवर-नाड .. शुभवन्द्रिनम् चड़ुक्कनूरॊळ ... मून्ड़्न्
+स्वस्ति श्री नन्नडि-अरस कैवर-नाड .. शुभवन्द्रिनम् चऱुक्कनूरॊळ ... मूनृन्
 
-ऒन्ड़्युं कॊट्ट ईररॆय्म् निन्ड़तु (इम्प्रॆचतॊर्य् फ्रसॆस्)
+ऒनृयुं कॊट्ट ईररॆय्म् निन्ऱतु (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

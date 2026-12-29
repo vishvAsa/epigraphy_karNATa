@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्î सख-वरि . . १०१५ सुक्ल-संवत्सर अस्हड . . दु
+स्वस्ति श्री सख-वरि . . १०१५ सुक्ल-संवत्सर अस्हड . . दु
 
-पॊय्सळ-र्âज्यदन्दु तुऱगॊल . . . य . . . मग हरम. कॊन्द.
+पॊय्सळ-राज्यदन्दु तुऱगॊल . . . य . . . मग हरम. कॊन्द.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

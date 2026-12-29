@@ -40,7 +40,7 @@ unicode_script = "devanagari"
 
 निमगॆ कॊट्ट यी-पॊम्मु-मादिहल्लियाद चन्न-नञ्जरायपुरक्कॆ सलुव चतुश्-शीमॆय विवर (१४ लिनॆस्
 
-फ़ॊल्लॊwइन्ग् चॊन्तैन् दॆतैल्स् ऒफ़् बॊउन्दरिऎस्, &च्.) . . . . . . . . . .
+following contain details of boundaries, &c.) . . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

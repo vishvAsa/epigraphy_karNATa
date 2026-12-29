@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 राहुत्तगारु यी-चॆरु कट्टिञ्चिरि यी-चरुवुकु पेरु लखसमुद्रमु अनि
 
-पेरु पॆटिरि यी पेरन बिलुवनिवारु (इम्प्रॆचतॊर्य् फ्रसॆस्)
+पेरु पॆटिरि यी पेरन बिलुवनिवारु (imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

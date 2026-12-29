@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 मल्लिकार्जुनाय नमः श्रीमतु सक-वरु[ष] साविरद ननुऱ ना *१४४९ सन्द यिव-संवत्सरद
 
-. . . . . . . . . . . . गोविन्द-राजु . . . . . . . . . (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+. . . . . . . . . . . . गोविन्द-राजु . . . . . . . . . (usual imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

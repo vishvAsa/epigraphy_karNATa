@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 .... ...... बेडिकॆ यॆन्दु चिनिवानव कॊट्टु बरुत्तिद्दरु अद नावु सर्वमान्यवागि बिट्टॆवु (उसुअल्
 
-फ़िनल् फ्रसॆस्).
+final phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

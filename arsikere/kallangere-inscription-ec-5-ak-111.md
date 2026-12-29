@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+सुङ्कद हॆग्गडॆगळु तम्म् आगन्तुक-गाण-दॆऱॆयॊळगॆ केशव-देवर नन्दा-
+
+दीविग्गॆ बिट्ट गाण वॊन्दु ॥ धर्म्मेश्वर-देवरिगॆ बिट्ट गाण वॊन्दु ॥ अन्त्
+
+ऎरडु गाण ॥ यम-त्रिविक्रम-देव
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 suṅkada heggaḍegaḷu tamm āgantuka-gāṇa-deṟeyoḷage Kēšava-dēvara nandā-
 
 dīvigge biṭṭa gāṇa vondu ॥ Dharmmēšvara-dēvarige biṭṭa gāṇa vondu ॥ ant

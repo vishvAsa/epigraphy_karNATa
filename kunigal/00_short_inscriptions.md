@@ -10,6 +10,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+......................दुर्ग्गद टान्यद रा- । गिरियप्प-नायकनु । आनन्द-संवत्सरदलु तटस-
+
+मुद्रदलि कटिसिद वकरणॆ-बाविगॆ शुभम् अस्तु
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 ......................durggada ṭānyada rā- । Giriyappa-Nāyakanu । Ānanda-saṁvatsaradalu Taṭasa-
 
 mudradali kaṭisida vakaraṇe-bāvige śubham astu

@@ -22,7 +22,7 @@ unicode_script = "devanagari"
 
 पॆरुमाळ् . . . . . . . . . . . . नाल् देशि-नायक-देवर्कु इडैयूरै देव-दानम्-आक धारा-पूर्व्वं . . . . . . .
 
-(उसुअल् फ़िनल् वॆर्सॆ)
+(usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

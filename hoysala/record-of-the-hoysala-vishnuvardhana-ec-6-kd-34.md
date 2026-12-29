@@ -60,7 +60,7 @@ unicode_script = "devanagari"
 
 देवर्ग्गॆ हिरिय-कॆरॆय बयललु बिट्ट गद्दॆ सलगॆ यॆरडु अरळ्य हाळलु बॆद्दलॆ मत्तरु मूऱु
 
-(हॆरॆ फ़ॊल्लॊw उसुअल् फ़िनल् वॆर्सॆस्).
+(here follow usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

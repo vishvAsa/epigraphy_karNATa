@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 पट्टद पिरि-अग्रहारम् हिरियसोमनाथपुराद हारुवनहळ्ळ्य श्री-सोमनाथ-
 
-देवर समस्त निबन्धिकार (नॊ wरितिन्ग् फ़ुर्थॆर्.)
+देवर समस्त निबन्धिकार (No writing further.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

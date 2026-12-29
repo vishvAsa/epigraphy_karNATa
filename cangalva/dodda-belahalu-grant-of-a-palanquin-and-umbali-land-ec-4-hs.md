@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 नम्म स्व-रुचियिन्द वॊडम्बटु कॊट्ट पल्लक्किय उम्बुळ् यी-ग्राम-सीमॆगळ्गॆ (उसुअल् इम्प्रॆचतॊर्य्
 
-फ्रसॆस्)
+phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+. . . . . ऎत्तुमूर स्वस्ति श्रीमतु पृथुवी-भल्लव-सान्तरसर् पॊन्भुच्चु आळॆ नाड् ऒन्दॆ कोडामर्
+
+वॊय्गु कॆयॆ बिट्ट मू-नूर्व्वरुम् . . . . . . रुम् मुव . . . . . दित्ति . . . . . . ट्टर् . . . . . . . विळदित
+
+जनामळ पळ् कण्डुग मुवत्त-मूविसयुमन् विट्टु सर्व्व-परिहार्म् कॊटार् इदान् अळ्दो पञ्च-महा-
+
+पातक-संयुक्तन् अक्कुं ।
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 . . . . . ettumūra svasti śrīmatu Pṛthuvī-bhallava-Sāntarasar Ponbhuccu āḷe nāḍ onde Kōḍāmar
 
 voygu keye biṭṭa mū-nūrvvarum . . . . . . rum muva . . . . . ditti . . . . . . ṭṭar . . . . . . . viḷadita

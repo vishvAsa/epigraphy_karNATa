@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 भोगद कट्टळॆ वॊरवन-कट्टॆ कॆळगण हळ्ळ-गद्दॆ ३८½ गदॆ काणिकॆ दन ½ यिदर आ-नन्दा-दिप्तिय
 
-नडसण (फ़िनल् इम्प्रॆचतॊर्य् फ्रसॆस्)
+नडसण (final imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -54,7 +54,7 @@ samudradārāmayabbirakalatubu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्î बॆज्जपवर मग बडियण्ण .. मॆवन श्ûडि मडिदॊ
+स्वस्ति श्री बॆज्जपवर मग बडियण्ण .. मॆवन शूडि मडिदॊ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -250,7 +250,7 @@ traya
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-बॊम्मसमुद्रकॆ पडुव तिम्मलापुर बीरे-देवर ग्राम अम्ड़्तपडि पर्व-भोगक्कॆ कॊट
+बॊम्मसमुद्रकॆ पडुव तिम्मलापुर बीरे-देवर ग्राम अमृतपडि पर्व-भोगक्कॆ कॊट
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

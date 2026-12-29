@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 बिट्ट भूमि करडिगॆरॆ नीरुवरि-सहित हिरियकॆरॆय सलगॆ १ क १० बॆद्दलॆ सलगॆ १ ई-देव-
 
-स्थानक्कॆ बिट्ट बूमिगॆ ऒडॆय विमळशक्ति-जीयरु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+स्थानक्कॆ बिट्ट बूमिगॆ ऒडॆय विमळशक्ति-जीयरु (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

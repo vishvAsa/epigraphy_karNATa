@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-हछवळिय छन्नण्णनु अण्डिदण्डिगॆय लिङ्गण्ण-वॊडयरिगॆ न्îडिद मनॆद कटलॆ ûल
+हचवळिय चन्नण्णनु अण्डिदण्डिगॆय लिङ्गण्ण-वॊडयरिगॆ नीडिद मनॆद कटलॆ ऊल
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

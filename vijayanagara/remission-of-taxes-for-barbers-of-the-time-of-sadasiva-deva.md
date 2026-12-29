@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 अर कॊण्डजगॆ मॆच्चि कॊट्टदु देसद नायन्दरिगॆ कुळ-दॆऱॆगॆ सुङ्क येन् उण्टाददनु सर्वमान्यव्
 
-आगि बिट्टरु (उसुअल् फ़िनल् फ्रसॆस्) ग्रामद सेनबोवन बरह
+आगि बिट्टरु (usual final phrases) ग्रामद सेनबोवन बरह
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

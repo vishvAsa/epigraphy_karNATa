@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 चक्करभाविय मञ्ज-शॆट्टियर मग कोटियप्प-सॆट्टिगॆ धारा-पूर्व्भकं माडि कॊट्ट कॊडिगॆ
 
-(उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+(usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

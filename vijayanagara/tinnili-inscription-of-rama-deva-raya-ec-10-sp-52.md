@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 वत्सरद श्रावण-ब १४ लु श्रीमन् - महाराजाधिराज राज - परमेश्वर . .
 
-राम-देव-राय-महारायरु प्ड़्थिवी-राज्य गॆयुत्तम् इरलु (रॆस्त् ऎफ़्फ़चॆद्)
+राम-देव-राय-महारायरु पृथिवी-राज्य गॆयुत्तम् इरलु (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

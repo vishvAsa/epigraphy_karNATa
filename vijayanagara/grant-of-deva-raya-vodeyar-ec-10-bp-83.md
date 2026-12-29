@@ -8,6 +8,21 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+पराभव-संवत्सरद आस्वीज-सुद्द ५ लू श्रीमन्-महा-मण्डलेश्वर श्री-वीर-
+
+विजय-वॊडॆयर कुमार पाद . . . . . देव-राय-वॊडॆयरवर . . . . . . जुञ्ज-वोबॆ-
+
+य-नाय्कर कुमार चितिवॊय्य-नाय्करु पट्टण-स्वामि-नाचि-सॆट्टिय मग
+
+बुडप-सॆट्टिगॆ पट्टण-स्वामितनवनु कॊट्टु आतन मनॆगॆ (रॆस्त् चॊन्तैन्स् दॆतैल्स्
+
+ऒफ़् गिफ़्त् अन्द् उसुअल् फ़िनल् फ्रसॆस्) नाय्कर वॊप्प श्री-चॆन्न-केशवरु . . . . . . . . बरहा ॥
+
+पापोजनु माडिदनु ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Parābhava-saṁvatsarada Āsvīja-sudda 5 lū šrīman-mahā-maṇḍalēšvara šrī-vīra-
 
 Vijaya-Voḍeyara kumāra pāda . . . . . Dēva-Rāya-Voḍeyaravara . . . . . . Juñja-Vōbe-

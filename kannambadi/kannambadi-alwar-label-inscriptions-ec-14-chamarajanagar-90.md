@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(सॊउथ् वॆरन्दह्)—
+(South verandah)—
 
 नम्माळ्वारु
 
@@ -24,9 +24,9 @@ unicode_script = "devanagari"
 
 तिरुमुळ्सि
 
-तिरुपण्णाळ्वारु (wऎस्त् वॆरन्दह्) —
+तिरुपण्णाळ्वारु (West verandah) —
 
-कुलसेखर (नॊर्थ् वॆरन्दह्)—
+कुलसेखर (North verandah)—
 
 तिरुमङ्गियाळ्वारु
 

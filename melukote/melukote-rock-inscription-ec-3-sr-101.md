@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्रीमते रामानुजाय नमः श्रीमतु रौद्री-संवत्सरद फाल्गुण-शुद्ध ५ आचारि-पिळäप्प-अय्य-
+श्रीमते रामानुजाय नमः श्रीमतु रौद्री-संवत्सरद फाल्गुण-शुद्ध ५ आचारि-पिळआप्प-अय्य-
 
-गार . . . . . . . . . . . . . . . . (थॆ रॆस्त् इस् इन् थॆ wअतॆर्.)
+गार . . . . . . . . . . . . . . . . (The rest is in the water.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

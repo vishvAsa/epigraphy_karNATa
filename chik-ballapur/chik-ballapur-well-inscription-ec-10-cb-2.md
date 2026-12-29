@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 कण्णगॆ बहळवागि उडगरॆ माडि सन्तोष-माडिदरु अवर अवर मक्कळु
 
-अष्टैšवर्यर् आगि तण्णगॆय् इरुवदु
+अष्टैश्वर्यर् आगि तण्णगॆय् इरुवदु
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

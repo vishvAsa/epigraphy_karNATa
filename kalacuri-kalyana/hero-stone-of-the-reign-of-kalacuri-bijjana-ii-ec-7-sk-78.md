@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 सिर्वर बॆससिदडॆ दीवर-बिट्टॆयं पलरं कॊन्दु कुदुरॆयन् इऱिदु सुर-लोक-प्राप्तन् आद
 
-(फ़िनल् वॆर्सॆ अस् इन् नॊ. ५९ अबॊवॆ.)
+(final verse as in No. 59 above.)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

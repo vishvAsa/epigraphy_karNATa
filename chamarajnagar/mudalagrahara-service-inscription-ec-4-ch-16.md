@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-तिरु-नारायण-स्वामि-पादक्कॆ उम्मत्तूरु-तिरुवॆङ्गडय्यन कुमार राम-क्ड़्ष्णय्यनु माडिद सेवॆ
+तिरु-नारायण-स्वामि-पादक्कॆ उम्मत्तूरु-तिरुवॆङ्गडय्यन कुमार राम-कृष्णय्यनु माडिद सेवॆ
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 ग्राम ग्रामद गवुडुगळु श्री-सङ्कर-देवरा नन्दा-देविगॆगॆ बिट्ट मण्णु कं ५०० (थॆन् फ़ॊल्लॊw
 
-उसुअल् फ़िनल् वॆर्सॆस्).
+usual final verses).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

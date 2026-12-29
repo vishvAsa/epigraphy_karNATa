@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 श्रीमतु कॆम्ब-नायकर् आ-कॆरॆय कट्टिसि ऒळु हॊरव् ऎन्दु करिमा-वॊडॆयरिगॆ कॊट्ट पुरद शासन
 
-(इम्प्रॆचतॊर्य् फ्रसॆस्)
+(imprecatory phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

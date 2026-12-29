@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 मुन्दॆ धारा-पूर्व्वकं माडि कॊट्ट शासन मक्कळु मक्कळु दप्पदॆ
 
-सलुवुदु || (उसुअल् फ़िनल् वॆर्सॆस्)
+saluvudu || (usual final verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

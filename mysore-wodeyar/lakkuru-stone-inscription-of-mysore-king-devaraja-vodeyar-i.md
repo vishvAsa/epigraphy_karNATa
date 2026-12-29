@@ -58,7 +58,7 @@ unicode_script = "devanagari"
 
 मुन्ताद अष्ट-विध-तेजस्-स्वाम्यगऌअनु आगुमाडिकोण्डु पुत्र-पौत्र-पारम्परेय् आगि आ-चन्द्रार्क-
 
-स्थायिय् आगि . . . . . . . . . . (उसुअल् फ़िनल् वेर्से)
+स्थायिय् आगि . . . . . . . . . . (usual final verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

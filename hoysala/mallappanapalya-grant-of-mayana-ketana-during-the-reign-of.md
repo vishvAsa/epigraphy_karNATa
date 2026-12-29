@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 कडवद-कॆरॆय कॊडङ्गि एरिय बळ्-विडिदु २ खण्डुग गद्दॆ देवरिगॆ बिट्ट (उसुअल् इम्प्रॆचतॊर्य्
 
-फ्रसॆस्)
+phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

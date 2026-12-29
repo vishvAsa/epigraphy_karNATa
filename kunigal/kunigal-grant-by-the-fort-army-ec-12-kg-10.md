@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 पट्टु तमगुं तम्म आ-.........कॆम्पय-गौडन-अय्यनवरु धर्मव् आगबेक् ऎन्दु तिरुपतिगॆ
 
-......लु कञ्चि.... य-बेक् ऎन्दु बन्द ......हाग बिटॆवु (उसुअल् इम्प्रॆचतॊर्य् फ्रसॆस्).
+......लु कञ्चि.... य-बेक् ऎन्दु बन्द ......हाग बिटॆवु (usual imprecatory phrases).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

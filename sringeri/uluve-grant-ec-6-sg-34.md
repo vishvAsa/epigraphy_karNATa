@@ -34,7 +34,7 @@ unicode_script = "devanagari"
 
 रुचियिन्द् ओडम्बट्टु कोट्ट शिल-शासन (रेस्त् चोन्तैन्स् नमेस् ओफ़् wइत्नेस्सेस् अन् ल् उसुअल् फ़िनल् फ्रसेस् अन्द्
 
-वेर्सेस्)
+verses)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

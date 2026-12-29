@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 ब ३ आदिवार ........ पालिसिद उम्बळ्-हॊल बिदुरॆ-शीमॆगॆ सलुव मूकनायकनकोटॆ ...... नागे-
 
-नहळ्ळ् (रॆस्त् ऎफ़्फ़चॆद्).
+नहळ्ळ् (rest effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

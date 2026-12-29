@@ -66,7 +66,7 @@ unicode_script = "devanagari"
 
 प्रतिपाऌसिदवर्ग्गे वारणा ...... कविलेयं कोडुं .. कोऌअगुम ... ...... अप्प ब्राह्मणरिगे
 
-कोट्ट फल (उसुअल् फ़िनल् वेर्सेस्) नमश् शिवाय ॥
+कोट्ट फल (usual final verses) नमश् शिवाय ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

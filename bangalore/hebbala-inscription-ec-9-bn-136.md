@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 अण अयिदण आरण यी-मेरियलु नाड सानुबोव .. कॊळ नाचप्प-गौडर पद्दाण् अयिद खु ....
 
-(इम्प्रॆचतॊर्य् फ्रसॆ)
+(imprecatory phrase)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

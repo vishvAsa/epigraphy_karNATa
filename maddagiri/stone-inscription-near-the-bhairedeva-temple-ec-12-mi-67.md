@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 
 स्वर-देवर दिव्य-श्री-पाद-पद्माराधकर् आद कलुवकेतन मा ........ अयिनूरडिय ...........
 
-...... (उसुअल् फ़िनल् वॆर्सॆ).
+...... (usual final verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

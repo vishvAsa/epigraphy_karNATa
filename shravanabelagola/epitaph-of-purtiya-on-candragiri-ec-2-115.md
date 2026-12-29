@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 नॆनॆगॆन्द् ऒरु मुनियिन्दळ् तप-च्चलॆ नोन्तु ताम्
 
-तमगॆ म्ड़्त्यु-वरवान् अऱिदम् श्री-पुर्त्तिय . . . .
+तमगॆ मृत्यु-वरवान् अऱिदम् श्री-पुर्त्तिय . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

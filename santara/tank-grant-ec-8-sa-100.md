@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 कल्ल नॆटिसिदन् इदक्कॆ तप्पिदन् ई-कल्लम् किळ्तम्
 
-स्वस्ति श्रीमतु शन्तर-मुरय्यगॆ . . . . . .सि कट्टिद कॆरॆ मुर (थॆ इन्स्च्रिप्तिऒन् इस् मुच् ऎफ़्फ़चॆद् अफ़्तॆर् थिस्).
+स्वस्ति श्रीमतु शन्तर-मुरय्यगॆ . . . . . .सि कट्टिद कॆरॆ मुर (the inscription is muc effaced after this).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

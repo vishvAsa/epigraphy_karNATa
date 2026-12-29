@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री ॥ प्ड़्-
+स्वस्ति श्री ॥ पृ-
 
 थिवीसागर-
 
